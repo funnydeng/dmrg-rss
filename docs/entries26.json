@@ -1,6 +1,86 @@
 {
-  "last_updated": "2026-12-01T01:27:09.244945+00:00",
+  "last_updated": "2026-12-02T10:30:20.308549+00:00",
   "entries": {
+    "e8ad7ba7615df5b6c6f9669b80cf5b78": {
+      "id": "e8ad7ba7615df5b6c6f9669b80cf5b78",
+      "link": "http://arxiv.org/abs/2611.37958",
+      "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
+      "abstract": "Fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. In this work, we challenge this convention by considering a topologically trivial band at filling $ν=\\frac{1}{3}$. In the flat-band limit, we obtain an exact FCI ground state with $σ_{xy}=-\\frac{2e^2}{3h}$. By tuning the dispersion of the parent band, we identify a topological phase transition to another FCI with $σ_{xy}=\\frac{e^2}{3h}$ using exact diagonalization (ED) and density matrix renormalization group (DMRG). At the transition point, an emergent spinless Dirac fermion coexists with a topologically ordered background. Through spectral function calculations, we show that the Dirac fermion is formed by the physical electron $c$ and an emergent dark fermion $ψ$. Doping away from this critical point by either electron or hole gives rise to a fractionalized Fermi liquid (FL$^*$) phase with a small Fermi surface.",
+      "pubdate": "Fri, 27 Nov 2026 18:59:59 +0000",
+      "authors": "Boran Zhou, Ya-Hui Zhang"
+    },
+    "0e4c8b9378648e2a78eef72edcccea64": {
+      "id": "0e4c8b9378648e2a78eef72edcccea64",
+      "link": "http://arxiv.org/abs/2611.37950",
+      "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
+      "abstract": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary. On quantum computers, the measurement can be implemented for any Rényi order using fermionic Fourier transforms and parity-controlled flux operators. For the Rényi-2 entropy, simple circuits of Hadamard and CNOT gates suffice, and we describe similar custom circuits for the Rényi-3 and Rényi-4 entropies. We substantiate a time-complexity advantage for the replica-based scheme over state tomography as well as classical shadows with uniform local Pauli measurements.",
+      "pubdate": "Fri, 27 Nov 2026 18:59:10 +0000",
+      "authors": "Thomas Barthel"
+    },
+    "36ef3cf93c49879f334bf4cc502e2d8e": {
+      "id": "36ef3cf93c49879f334bf4cc502e2d8e",
+      "link": "http://arxiv.org/abs/2611.37788",
+      "title": "Chern Insulators as Fixed Points of Entanglement Renormalization",
+      "abstract": "We develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Unlike conventional entanglement renormalization, zipper entanglement renormalization employs disentangling unitaries, referred to as zipper unitaries, with exponentially decaying spatial tails. These unitaries disentangle exponentially localized occupied and empty modes into a product-state sector while preserving the nontrivial topology in the remaining courier sector. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow. We further show that once a representative fixed-point is obtained, other states within the same gapped phase can be realized as fixed points through suitably chosen zipper unitaries. This fixed-point structure enables scale-invariant state reconstruction, in which the same momentum-dependent unitary transformation is reused across RG scales through Brillouin-zone downsampling. We demonstrate this construction for the Qi--Wu--Zhang model on the square lattice and the Haldane model on the honeycomb lattice. In both cases, the target Chern-insulator ground states are reconstructed with errors approaching machine precision, faithfully reproducing their exponentially decaying real-space correlations. However, this exponential decay of correlations is highly sensitive to small perturbations in the reconstruction and is not faithfully reproduced by the approximate tensor-network representations considered here, even with the layered structure of zipper entanglement renormalization.",
+      "pubdate": "Fri, 27 Nov 2026 17:22:01 +0000",
+      "authors": "Hing Nin Chan, Wenqing Xie, Sing Lam Wong, Hoi Chun Po"
+    },
+    "fc465b55edd0b5e778d89f6d42e0a48a": {
+      "id": "fc465b55edd0b5e778d89f6d42e0a48a",
+      "link": "http://arxiv.org/abs/2611.37370",
+      "title": "portc: Parallel Out-of-Core Randomized Tensor-Network Compression",
+      "abstract": "We present portc, an open-source multi-GPU and out-of-core implementation of successive randomized compression (SRC) that extends randomized tensor-train rounding to stacks of several tensor trains without forming their full product. Partitioning the structured random projections distributes contractions and orthogonalization across GPUs while staging intermediates across device memory, host memory and disk, supported by an analytical cost model and an exact compression-error identity. On a 50-site stack compressed from bond dimension 256000 to 2000, portc achieves speed-ups over a single device of 3.8x on four NVLink-connected GH200s and 5.8x on eight PCIe-connected RTX PRO 6000 cards. A Heisenberg-picture simulation of a 127-qubit kicked Ising circuit reaches operator bond dimension 8192, to our knowledge the largest reported for a matrix-product simulation of this circuit, illustrating both norm-loss diagnostics and the limits of a one-dimensional ansatz. Overall, the structure of SRC enables large tensor-train contractions to be distributed across devices and memory hierarchies with quantitatively predictable performance, while the experiments clarify when stacked compression improves the accuracy-cost trade-off over pairwise compression.",
+      "pubdate": "Fri, 27 Nov 2026 12:42:49 +0000",
+      "authors": "Ramón L. Panadés-Barrueta, Davide Materia, Matteo A. C. Rossi, Roberto Di Remigio Eikås"
+    },
+    "d5b1437c7fc71ef410473a63c5d9de1f": {
+      "id": "d5b1437c7fc71ef410473a63c5d9de1f",
+      "link": "http://arxiv.org/abs/2611.36462",
+      "title": "Fermionic Gaussian Uniatry Network",
+      "abstract": "We introduce fermionic Gaussian unitary networks as variational ansatz for fermionic Gaussian unitaries. Unlike circuit-based constructions, these networks allow directed loops while preserving global unitarity up to an overall normalization factor. We derive contraction rules that operate entirely at the single-particle level, using orthogonal matrices in the Majorana basis or unitary matrices in the particle-number-conserving case. For translation-invariant networks, the contraction decomposes into independent momentum sectors, enabling efficient variational optimization over the Brillouin zone. We demonstrate the expressive power of the ansatz by transforming product states into approximations of free-fermion ground states, including those of the Qi--Wu--Zhang model and a one-dimensional metal. For the latter, we introduce a scale-invariant layered architecture that applies the same unitary network at successive scales to approximate gapless states at increasing system sizes. We further investigate real-time evolution under quadratic Hamiltonians and find that unitary networks are particularly well suited to flat-band dynamics, where entanglement growth is typically suppressed. By converting optimized Gaussian tensors into their many-body representations and combining them with on-site interaction gates, we extend the construction to interacting dynamics. We demonstrate this approach for the one-dimensional Hubbard model and benchmark its accuracy against time-evolving block decimation (TEBD).",
+      "pubdate": "Thu, 26 Nov 2026 17:48:34 +0000",
+      "authors": "Wenqing Xie, Seishiro Ono, Hoi Chun Po"
+    },
+    "355c0b92ea4fec3715090f827ded52b2": {
+      "id": "355c0b92ea4fec3715090f827ded52b2",
+      "link": "http://arxiv.org/abs/2611.36391",
+      "title": "ConCorD: A Compiler for Constructing Lattice QCD Correlators in Distillation",
+      "abstract": "We present ConCorD, a Python package that computes Euclidean correlation matrices of hadron operators in the distillation framework from a quark-level description of the operator basis. The ConCorD workflow consists of two stages, compile and run. In the compile stage, the user-provided operator basis is used to build a symbolic representation of the requested correlation matrix, whose Wick contractions are encoded as tensor-contraction graphs. The result is a portable plan, already reduced algebraically and optimized to a limited extent numerically, which by default depends neither on numerical data nor on the hardware. An intermediate optional stage aids in inspecting operational cost and memory requirements on a given hardware, before any numerical data are read. In the run stage, the required numerical inputs are loaded and the requested correlation matrix is evaluated. Correlation matrices evaluated using ConCorD have been validated for basic mesons and baryons, derivative and transported meson operators, two-meson systems, diquark-antidiquark tetraquarks, baryon-meson systems, dibaryons and the triton, using external independent contraction codes and exact flavor identities. Three-point functions with flavor-changing point currents are supported and are validated with externally supplied generalized perambulators. All validation tests agree to a relative precision of about $10^{-14}$ or better, except for local mesons at rest, which agree to the precision with which the stored distillation modes are orthonormal.",
+      "pubdate": "Thu, 26 Nov 2026 17:02:08 +0000",
+      "authors": "Tanishk Shrimal, M. Padmanath"
+    },
+    "7e8be39f6044c075f4abc6681e683958": {
+      "id": "7e8be39f6044c075f4abc6681e683958",
+      "link": "http://arxiv.org/abs/2611.36282",
+      "title": "Spatial extent and entanglement of the Kondo cloud around multiorbital impurities",
+      "abstract": "Although the Kondo effect has been studied for decades, the real-space structure and entanglement of the screening cloud remain largely unexplored for multiorbital impurities with Hund's coupling. Using the density matrix renormalization group (DMRG), we study a two-orbital, two-channel Anderson impurity model in which Hund's coupling stabilizes a spin-1 moment. A single-ion anisotropy $D$ drives a topological quantum phase transition between a usual Fermi liquid and a non-Landau Fermi liquid (NLFL). In the Kondo phase, as for a spin-1/2 impurity, a single length controls how the screening cloud fits into a finite system. A natural-orbital analysis reveals two effective screening orbitals, one per channel, whose spatial extent changes across the phase diagram, so that deep in each phase the ground state is captured by a few degrees of freedom. The von Neumann entropy between the two channels, each with its impurity orbital, takes the values $\\ln 2$ for easy-axis anisotropy, where the usual Fermi liquid is reached through a fourth-order Kondo effect, and $\\ln 4$ in the NLFL phase, and distinguishes the two Fermi liquids even where the spin correlations between the two screening orbitals, one per channel, are nearly indistinguishable. Finally, we show that a magnetic field comparable to the anisotropy reactivates the entanglement between the impurity and the conduction channels, at the expense of the interchannel entanglement, and that the entanglement of the Kondo singlet is robust against charge fluctuations as long as two-electron states dominate the impurity occupancy. These results establish entanglement as a probe of multiorbital Kondo impurities that resolves ground states indistinguishable through their spin correlations.",
+      "pubdate": "Thu, 26 Nov 2026 15:51:59 +0000",
+      "authors": "Adelina A. Orlandini, Germán G. Blesio, Claudio J. Gazza, Luis O. Manuel"
+    },
+    "2b4c316d79e3dc7352c5b3b47479ea09": {
+      "id": "2b4c316d79e3dc7352c5b3b47479ea09",
+      "link": "http://arxiv.org/abs/2611.35323",
+      "title": "Complementary-gap post-selection in the surface code under depolarizing noise",
+      "abstract": "Optimal post-selection ranks syndromes by the posterior of the most likely class, while matching decoders rank them by the complementary gap. We show that for the rotated surface code under code-capacity depolarizing noise, the gap of independent X and Z matching at distance 11 and half acceptance leaves a failure rate $310$ times the optimum at $p=0.08$, $51$ times at $p=0.11$ and about $1300$ times at $p=0.05$, against $5.4$ under uncorrelated X and Z noise with the marginal rates of $p=0.08$. We compute every class posterior by boundary matrix-product-state contraction of four stabilizer cosets. Ranked by this posterior, the matching decision is within 1.2% of optimal up to half acceptance, so the loss lies in ranking. Reweighting for Y errors removes about half of the logarithmic loss, but its gap leaves a factor $10$ to $23$ averaged over acceptance, against about $3$ under uncorrelated noise. At $p=0.08$ the acceptance-averaged loss of the independent gap grows with distance up to $d=13$.",
+      "pubdate": "Wed, 25 Nov 2026 23:39:40 +0000",
+      "authors": "Tushar Pandey"
+    },
+    "8de66fe2881b83d3e494932ae5be7cf2": {
+      "id": "8de66fe2881b83d3e494932ae5be7cf2",
+      "link": "http://arxiv.org/abs/2611.35237",
+      "title": "Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory",
+      "abstract": "Monte Carlo sampling of the Euclidean path integral is a powerful technique for computing static properties of lattice gauge theories, but it fails in the presence of a chemical potential for fermions and/or topological terms, where the Boltzmann weight becomes complex --- the sign problem. Tensor-network-based variational approaches avoid the sign problem, give access to real-time dynamics, and can enforce gauge invariance exactly. However, contracting tensor network states in two or more spatial dimensions is exponentially costly unless one imposes further restrictions, such as Gaussianity, on the tensors. Gauged Gaussian Projected Entangled Pair States (GGPEPS) offer a hybrid method where the computation of expectation values reduces to sign-free Monte Carlo sampling over gauge-field configurations combined with Gaussian tensor network contractions over the matter fields, both of which scale polynomially with system size and dimension. Here we apply GGPEPS to a $\\mathbb{Z}_2$ lattice gauge theory coupled to dynamical fermions at finite chemical potential in 2+1 dimensions, in a regime where conventional Monte Carlo suffers from a sign problem. Apart from the well-known confinement-deconfinement transition, we identify a phase at large chemical potential where string breaking happens in the presence of many background charges. These results provide the first demonstration that GGPEPS give a scalable route into sign-problem-afflicted regimes of lattice gauge theories.",
+      "pubdate": "Wed, 25 Nov 2026 21:19:46 +0000",
+      "authors": "Ariel Kelman, Gertian Roose, Patrick Emonts, Erez Zohar"
+    },
+    "a166dd5bc077859dcb5f1b4634b0a9bd": {
+      "id": "a166dd5bc077859dcb5f1b4634b0a9bd",
+      "link": "http://arxiv.org/abs/2611.35116",
+      "title": "Learning quantum functions using tensor cross interpolation",
+      "abstract": "We consider the problem of learning efficient classical representations of quantum functions, which provide an abstract representation of a wide variety of classically controlled quantum processes. Relevant examples include Hamiltonian simulators, which can be thought of as functions from Hamiltonian parameters to expectation values of a time-evolved state, or trained variational QML models, which are functions from circuit parameters to expectation values with respect to the output state of the circuit. We show that in many practically relevant cases, such quantum functions admit a tensor network representation, in terms of local function dictionaries that can be inferred from the parameter-dependent quantum gates. We then introduce and analyze an algorithm for learning efficient classical representations of such functions that we call function tensor cross interpolation. This algorithm builds on the recently developed technique of tensor cross interpolation, by lifting it to the setting of function dictionaries. To showcase the effectiveness of this learning algorithm, we provide a wide variety of numerical examples covering synthetic data, Hamiltonian simulators and quantum machine learning models.",
+      "pubdate": "Wed, 25 Nov 2026 19:00:31 +0000",
+      "authors": "Seongwook Shin, Ryan Sweke, Jens Eisert"
+    },
     "b6c0a3fafcbc2ea51c4bdc4e8451e1f5": {
       "id": "b6c0a3fafcbc2ea51c4bdc4e8451e1f5",
       "link": "http://arxiv.org/abs/2611.34768",
@@ -12297,85 +12377,197 @@
       "pubdate": "Sat, 20 Dec 2025 17:24:57 +0000",
       "authors": "Lucas Arenstein, Michael Kastoryano"
     },
-    "e8ad7ba7615df5b6c6f9669b80cf5b78": {
-      "id": "e8ad7ba7615df5b6c6f9669b80cf5b78",
-      "link": "http://arxiv.org/abs/2611.37958",
-      "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
-      "abstract": "Fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. In this work, we challenge this convention by considering a topologically trivial band at filling $ν=\\frac{1}{3}$. In the flat-band limit, we obtain an exact FCI ground state with $σ_{xy}=-\\frac{2e^2}{3h}$. By tuning the dispersion of the parent band, we identify a topological phase transition to another FCI with $σ_{xy}=\\frac{e^2}{3h}$ using exact diagonalization (ED) and density matrix renormalization group (DMRG). At the transition point, an emergent spinless Dirac fermion coexists with a topologically ordered background. Through spectral function calculations, we show that the Dirac fermion is formed by the physical electron $c$ and an emergent dark fermion $ψ$. Doping away from this critical point by either electron or hole gives rise to a fractionalized Fermi liquid (FL$^*$) phase with a small Fermi surface.",
-      "pubdate": "Fri, 27 Nov 2026 18:59:59 +0000",
-      "authors": "Boran Zhou, Ya-Hui Zhang"
+    "b3f3ee635c9c37ab6d427510a32d2117": {
+      "id": "b3f3ee635c9c37ab6d427510a32d2117",
+      "link": "http://arxiv.org/abs/2612.02449",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "0e4c8b9378648e2a78eef72edcccea64": {
-      "id": "0e4c8b9378648e2a78eef72edcccea64",
-      "link": "http://arxiv.org/abs/2611.37950",
-      "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
-      "abstract": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary. On quantum computers, the measurement can be implemented for any Rényi order using fermionic Fourier transforms and parity-controlled flux operators. For the Rényi-2 entropy, simple circuits of Hadamard and CNOT gates suffice, and we describe similar custom circuits for the Rényi-3 and Rényi-4 entropies. We substantiate a time-complexity advantage for the replica-based scheme over state tomography as well as classical shadows with uniform local Pauli measurements.",
-      "pubdate": "Fri, 27 Nov 2026 18:59:10 +0000",
-      "authors": "Thomas Barthel"
+    "6542ddb99d8257f913b31b901fd7c829": {
+      "id": "6542ddb99d8257f913b31b901fd7c829",
+      "link": "http://arxiv.org/abs/2612.02441",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "36ef3cf93c49879f334bf4cc502e2d8e": {
-      "id": "36ef3cf93c49879f334bf4cc502e2d8e",
-      "link": "http://arxiv.org/abs/2611.37788",
-      "title": "Chern Insulators as Fixed Points of Entanglement Renormalization",
-      "abstract": "We develop a modified formulation of zipper entanglement renormalization for gapped free-fermion systems that enables exact state factorization. Unlike conventional entanglement renormalization, zipper entanglement renormalization employs disentangling unitaries, referred to as zipper unitaries, with exponentially decaying spatial tails. These unitaries disentangle exponentially localized occupied and empty modes into a product-state sector while preserving the nontrivial topology in the remaining courier sector. Applying zipper entanglement renormalization to Chern insulators, we find numerically that repeated renormalization iterations converge to nontrivial fixed points with finite, nonzero correlation lengths, while preserving the Chern number throughout the flow. We further show that once a representative fixed-point is obtained, other states within the same gapped phase can be realized as fixed points through suitably chosen zipper unitaries. This fixed-point structure enables scale-invariant state reconstruction, in which the same momentum-dependent unitary transformation is reused across RG scales through Brillouin-zone downsampling. We demonstrate this construction for the Qi--Wu--Zhang model on the square lattice and the Haldane model on the honeycomb lattice. In both cases, the target Chern-insulator ground states are reconstructed with errors approaching machine precision, faithfully reproducing their exponentially decaying real-space correlations. However, this exponential decay of correlations is highly sensitive to small perturbations in the reconstruction and is not faithfully reproduced by the approximate tensor-network representations considered here, even with the layered structure of zipper entanglement renormalization.",
-      "pubdate": "Fri, 27 Nov 2026 17:22:01 +0000",
-      "authors": "Hing Nin Chan, Wenqing Xie, Sing Lam Wong, Hoi Chun Po"
+    "98042885bc9da2cabba7174e63f4d454": {
+      "id": "98042885bc9da2cabba7174e63f4d454",
+      "link": "http://arxiv.org/abs/2612.01758",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "fc465b55edd0b5e778d89f6d42e0a48a": {
-      "id": "fc465b55edd0b5e778d89f6d42e0a48a",
-      "link": "http://arxiv.org/abs/2611.37370",
-      "title": "portc: Parallel Out-of-Core Randomized Tensor-Network Compression",
-      "abstract": "We present portc, an open-source multi-GPU and out-of-core implementation of successive randomized compression (SRC) that extends randomized tensor-train rounding to stacks of several tensor trains without forming their full product. Partitioning the structured random projections distributes contractions and orthogonalization across GPUs while staging intermediates across device memory, host memory and disk, supported by an analytical cost model and an exact compression-error identity. On a 50-site stack compressed from bond dimension 256000 to 2000, portc achieves speed-ups over a single device of 3.8x on four NVLink-connected GH200s and 5.8x on eight PCIe-connected RTX PRO 6000 cards. A Heisenberg-picture simulation of a 127-qubit kicked Ising circuit reaches operator bond dimension 8192, to our knowledge the largest reported for a matrix-product simulation of this circuit, illustrating both norm-loss diagnostics and the limits of a one-dimensional ansatz. Overall, the structure of SRC enables large tensor-train contractions to be distributed across devices and memory hierarchies with quantitatively predictable performance, while the experiments clarify when stacked compression improves the accuracy-cost trade-off over pairwise compression.",
-      "pubdate": "Fri, 27 Nov 2026 12:42:49 +0000",
-      "authors": "Ramón L. Panadés-Barrueta, Davide Materia, Matteo A. C. Rossi, Roberto Di Remigio Eikås"
+    "f668cfc7a71d9fa7372981f6b389b178": {
+      "id": "f668cfc7a71d9fa7372981f6b389b178",
+      "link": "http://arxiv.org/abs/2612.01220",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "d5b1437c7fc71ef410473a63c5d9de1f": {
-      "id": "d5b1437c7fc71ef410473a63c5d9de1f",
-      "link": "http://arxiv.org/abs/2611.36462",
-      "title": "Fermionic Gaussian Uniatry Network",
-      "abstract": "We introduce fermionic Gaussian unitary networks as variational ansatz for fermionic Gaussian unitaries. Unlike circuit-based constructions, these networks allow directed loops while preserving global unitarity up to an overall normalization factor. We derive contraction rules that operate entirely at the single-particle level, using orthogonal matrices in the Majorana basis or unitary matrices in the particle-number-conserving case. For translation-invariant networks, the contraction decomposes into independent momentum sectors, enabling efficient variational optimization over the Brillouin zone. We demonstrate the expressive power of the ansatz by transforming product states into approximations of free-fermion ground states, including those of the Qi--Wu--Zhang model and a one-dimensional metal. For the latter, we introduce a scale-invariant layered architecture that applies the same unitary network at successive scales to approximate gapless states at increasing system sizes. We further investigate real-time evolution under quadratic Hamiltonians and find that unitary networks are particularly well suited to flat-band dynamics, where entanglement growth is typically suppressed. By converting optimized Gaussian tensors into their many-body representations and combining them with on-site interaction gates, we extend the construction to interacting dynamics. We demonstrate this approach for the one-dimensional Hubbard model and benchmark its accuracy against time-evolving block decimation (TEBD).",
-      "pubdate": "Thu, 26 Nov 2026 17:48:34 +0000",
-      "authors": "Wenqing Xie, Seishiro Ono, Hoi Chun Po"
+    "cc17390ed06fbbef7d8cf8c2d9d5df46": {
+      "id": "cc17390ed06fbbef7d8cf8c2d9d5df46",
+      "link": "http://arxiv.org/abs/2612.01208",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "355c0b92ea4fec3715090f827ded52b2": {
-      "id": "355c0b92ea4fec3715090f827ded52b2",
-      "link": "http://arxiv.org/abs/2611.36391",
-      "title": "ConCorD: A Compiler for Constructing Lattice QCD Correlators in Distillation",
-      "abstract": "We present ConCorD, a Python package that computes Euclidean correlation matrices of hadron operators in the distillation framework from a quark-level description of the operator basis. The ConCorD workflow consists of two stages, compile and run. In the compile stage, the user-provided operator basis is used to build a symbolic representation of the requested correlation matrix, whose Wick contractions are encoded as tensor-contraction graphs. The result is a portable plan, already reduced algebraically and optimized to a limited extent numerically, which by default depends neither on numerical data nor on the hardware. An intermediate optional stage aids in inspecting operational cost and memory requirements on a given hardware, before any numerical data are read. In the run stage, the required numerical inputs are loaded and the requested correlation matrix is evaluated. Correlation matrices evaluated using ConCorD have been validated for basic mesons and baryons, derivative and transported meson operators, two-meson systems, diquark-antidiquark tetraquarks, baryon-meson systems, dibaryons and the triton, using external independent contraction codes and exact flavor identities. Three-point functions with flavor-changing point currents are supported and are validated with externally supplied generalized perambulators. All validation tests agree to a relative precision of about $10^{-14}$ or better, except for local mesons at rest, which agree to the precision with which the stored distillation modes are orthonormal.",
-      "pubdate": "Thu, 26 Nov 2026 17:02:08 +0000",
-      "authors": "Tanishk Shrimal, M. Padmanath"
+    "5068e8e41d34f47c32f9b1861480c899": {
+      "id": "5068e8e41d34f47c32f9b1861480c899",
+      "link": "http://arxiv.org/abs/2612.00999",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "7e8be39f6044c075f4abc6681e683958": {
-      "id": "7e8be39f6044c075f4abc6681e683958",
-      "link": "http://arxiv.org/abs/2611.36282",
-      "title": "Spatial extent and entanglement of the Kondo cloud around multiorbital impurities",
-      "abstract": "Although the Kondo effect has been studied for decades, the real-space structure and entanglement of the screening cloud remain largely unexplored for multiorbital impurities with Hund's coupling. Using the density matrix renormalization group (DMRG), we study a two-orbital, two-channel Anderson impurity model in which Hund's coupling stabilizes a spin-1 moment. A single-ion anisotropy $D$ drives a topological quantum phase transition between a usual Fermi liquid and a non-Landau Fermi liquid (NLFL). In the Kondo phase, as for a spin-1/2 impurity, a single length controls how the screening cloud fits into a finite system. A natural-orbital analysis reveals two effective screening orbitals, one per channel, whose spatial extent changes across the phase diagram, so that deep in each phase the ground state is captured by a few degrees of freedom. The von Neumann entropy between the two channels, each with its impurity orbital, takes the values $\\ln 2$ for easy-axis anisotropy, where the usual Fermi liquid is reached through a fourth-order Kondo effect, and $\\ln 4$ in the NLFL phase, and distinguishes the two Fermi liquids even where the spin correlations between the two screening orbitals, one per channel, are nearly indistinguishable. Finally, we show that a magnetic field comparable to the anisotropy reactivates the entanglement between the impurity and the conduction channels, at the expense of the interchannel entanglement, and that the entanglement of the Kondo singlet is robust against charge fluctuations as long as two-electron states dominate the impurity occupancy. These results establish entanglement as a probe of multiorbital Kondo impurities that resolves ground states indistinguishable through their spin correlations.",
-      "pubdate": "Thu, 26 Nov 2026 15:51:59 +0000",
-      "authors": "Adelina A. Orlandini, Germán G. Blesio, Claudio J. Gazza, Luis O. Manuel"
+    "8af46b0ebc68d0e8bf005135f30065af": {
+      "id": "8af46b0ebc68d0e8bf005135f30065af",
+      "link": "http://arxiv.org/abs/2612.00412",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "2b4c316d79e3dc7352c5b3b47479ea09": {
-      "id": "2b4c316d79e3dc7352c5b3b47479ea09",
-      "link": "http://arxiv.org/abs/2611.35323",
-      "title": "Complementary-gap post-selection in the surface code under depolarizing noise",
-      "abstract": "Optimal post-selection ranks syndromes by the posterior of the most likely class, while matching decoders rank them by the complementary gap. We show that for the rotated surface code under code-capacity depolarizing noise, the gap of independent X and Z matching at distance 11 and half acceptance leaves a failure rate $310$ times the optimum at $p=0.08$, $51$ times at $p=0.11$ and about $1300$ times at $p=0.05$, against $5.4$ under uncorrelated X and Z noise with the marginal rates of $p=0.08$. We compute every class posterior by boundary matrix-product-state contraction of four stabilizer cosets. Ranked by this posterior, the matching decision is within 1.2% of optimal up to half acceptance, so the loss lies in ranking. Reweighting for Y errors removes about half of the logarithmic loss, but its gap leaves a factor $10$ to $23$ averaged over acceptance, against about $3$ under uncorrelated noise. At $p=0.08$ the acceptance-averaged loss of the independent gap grows with distance up to $d=13$.",
-      "pubdate": "Wed, 25 Nov 2026 23:39:40 +0000",
-      "authors": "Tushar Pandey"
+    "2745c2f91d94557b081bbad3c1d9005e": {
+      "id": "2745c2f91d94557b081bbad3c1d9005e",
+      "link": "http://arxiv.org/abs/2611.41854",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "8de66fe2881b83d3e494932ae5be7cf2": {
-      "id": "8de66fe2881b83d3e494932ae5be7cf2",
-      "link": "http://arxiv.org/abs/2611.35237",
-      "title": "Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory",
-      "abstract": "Monte Carlo sampling of the Euclidean path integral is a powerful technique for computing static properties of lattice gauge theories, but it fails in the presence of a chemical potential for fermions and/or topological terms, where the Boltzmann weight becomes complex --- the sign problem. Tensor-network-based variational approaches avoid the sign problem, give access to real-time dynamics, and can enforce gauge invariance exactly. However, contracting tensor network states in two or more spatial dimensions is exponentially costly unless one imposes further restrictions, such as Gaussianity, on the tensors. Gauged Gaussian Projected Entangled Pair States (GGPEPS) offer a hybrid method where the computation of expectation values reduces to sign-free Monte Carlo sampling over gauge-field configurations combined with Gaussian tensor network contractions over the matter fields, both of which scale polynomially with system size and dimension. Here we apply GGPEPS to a $\\mathbb{Z}_2$ lattice gauge theory coupled to dynamical fermions at finite chemical potential in 2+1 dimensions, in a regime where conventional Monte Carlo suffers from a sign problem. Apart from the well-known confinement-deconfinement transition, we identify a phase at large chemical potential where string breaking happens in the presence of many background charges. These results provide the first demonstration that GGPEPS give a scalable route into sign-problem-afflicted regimes of lattice gauge theories.",
-      "pubdate": "Wed, 25 Nov 2026 21:19:46 +0000",
-      "authors": "Ariel Kelman, Gertian Roose, Patrick Emonts, Erez Zohar"
+    "602225001a4eb1dc89559c49203a9f1f": {
+      "id": "602225001a4eb1dc89559c49203a9f1f",
+      "link": "http://arxiv.org/abs/2611.41837",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     },
-    "a166dd5bc077859dcb5f1b4634b0a9bd": {
-      "id": "a166dd5bc077859dcb5f1b4634b0a9bd",
-      "link": "http://arxiv.org/abs/2611.35116",
-      "title": "Learning quantum functions using tensor cross interpolation",
-      "abstract": "We consider the problem of learning efficient classical representations of quantum functions, which provide an abstract representation of a wide variety of classically controlled quantum processes. Relevant examples include Hamiltonian simulators, which can be thought of as functions from Hamiltonian parameters to expectation values of a time-evolved state, or trained variational QML models, which are functions from circuit parameters to expectation values with respect to the output state of the circuit. We show that in many practically relevant cases, such quantum functions admit a tensor network representation, in terms of local function dictionaries that can be inferred from the parameter-dependent quantum gates. We then introduce and analyze an algorithm for learning efficient classical representations of such functions that we call function tensor cross interpolation. This algorithm builds on the recently developed technique of tensor cross interpolation, by lifting it to the setting of function dictionaries. To showcase the effectiveness of this learning algorithm, we provide a wide variety of numerical examples covering synthetic data, Hamiltonian simulators and quantum machine learning models.",
-      "pubdate": "Wed, 25 Nov 2026 19:00:31 +0000",
-      "authors": "Seongwook Shin, Ryan Sweke, Jens Eisert"
+    "9dbc1b3aefd3f84670d82fa0a7e712bd": {
+      "id": "9dbc1b3aefd3f84670d82fa0a7e712bd",
+      "link": "http://arxiv.org/abs/2611.41818",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "71af1739c0ed966ca166b9268922d81f": {
+      "id": "71af1739c0ed966ca166b9268922d81f",
+      "link": "http://arxiv.org/abs/2611.41767",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "132f60700c016f211db06a0d7009951d": {
+      "id": "132f60700c016f211db06a0d7009951d",
+      "link": "http://arxiv.org/abs/2611.41738",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "d1c8550c401e3581d8093af46657127b": {
+      "id": "d1c8550c401e3581d8093af46657127b",
+      "link": "http://arxiv.org/abs/2611.41648",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "a96d5cbeb3961c96a50cd33d2021382b": {
+      "id": "a96d5cbeb3961c96a50cd33d2021382b",
+      "link": "http://arxiv.org/abs/2611.41410",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "949e0782d6265cd8e2e144a80e4d22c1": {
+      "id": "949e0782d6265cd8e2e144a80e4d22c1",
+      "link": "http://arxiv.org/abs/2611.41358",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "01ff8b4be211a65da0d10b644b920c91": {
+      "id": "01ff8b4be211a65da0d10b644b920c91",
+      "link": "http://arxiv.org/abs/2611.41082",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "4bf676b50b4eeeb944bca1629522c1a8": {
+      "id": "4bf676b50b4eeeb944bca1629522c1a8",
+      "link": "http://arxiv.org/abs/2611.40851",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "e46bef3d2a700e899e3a2b8b8de44ea1": {
+      "id": "e46bef3d2a700e899e3a2b8b8de44ea1",
+      "link": "http://arxiv.org/abs/2611.40656",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "d14c3a7bfda64530a8af5d6a43bd37e6": {
+      "id": "d14c3a7bfda64530a8af5d6a43bd37e6",
+      "link": "http://arxiv.org/abs/2611.40425",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "51294d1b36a1545e0cc000dae09a9aff": {
+      "id": "51294d1b36a1545e0cc000dae09a9aff",
+      "link": "http://arxiv.org/abs/2611.40020",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "c414603fd1085c09f887185099d877c2": {
+      "id": "c414603fd1085c09f887185099d877c2",
+      "link": "http://arxiv.org/abs/2611.39780",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "420bc1e2a1061c16add2463877e6bf3c": {
+      "id": "420bc1e2a1061c16add2463877e6bf3c",
+      "link": "http://arxiv.org/abs/2611.39275",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "8fd083c7790366f9438b0d7958f43ff9": {
+      "id": "8fd083c7790366f9438b0d7958f43ff9",
+      "link": "http://arxiv.org/abs/2611.39017",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
+    },
+    "2e417c40035578b9017a3ff361e3e7ad": {
+      "id": "2e417c40035578b9017a3ff361e3e7ad",
+      "link": "http://arxiv.org/abs/2611.38807",
+      "title": "",
+      "abstract": "",
+      "pubdate": null,
+      "authors": ""
     }
   }
 }

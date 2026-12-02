@@ -1,55 +1,279 @@
-2026-12-01 01:27:07,626 [INFO] === DMRG RSS Application Initialized ===
-2026-12-01 01:27:07,626 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
-2026-12-01 01:27:07,626 [INFO] All application components initialized successfully
-2026-12-01 01:27:07,626 [INFO] === DMRG RSS Full Sync Started ===
-2026-12-01 01:27:07,626 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
-2026-12-01 01:27:08,678 [INFO] Successfully fetched page, size: 395982 bytes
-2026-12-01 01:27:08,852 [INFO] Found 1557 bold tags to check
-2026-12-01 01:27:08,853 [INFO] Processed 200 bold tags, found 192 arXiv links so far
-2026-12-01 01:27:08,855 [INFO] Processed 400 bold tags, found 392 arXiv links so far
-2026-12-01 01:27:08,856 [INFO] Processed 600 bold tags, found 592 arXiv links so far
-2026-12-01 01:27:08,858 [INFO] Processed 800 bold tags, found 792 arXiv links so far
-2026-12-01 01:27:08,860 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
-2026-12-01 01:27:08,861 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
-2026-12-01 01:27:08,863 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
-2026-12-01 01:27:08,864 [INFO] Total arXiv entries found: 1548
-2026-12-01 01:27:08,865 [INFO] Source page detected as year 2026
-2026-12-01 01:27:08,880 [INFO] Loaded 1537 entries from cache: docs/entries26.json (last updated: 2026-11-30T07:06:11.999852+00:00)
-2026-12-01 01:27:08,880 [INFO] DMRG page entries: 1547
-2026-12-01 01:27:08,880 [INFO] JSON cache entries: 1537
-2026-12-01 01:27:08,882 [INFO] Entries analysis: 1537 complete, 10 need fetching
-2026-12-01 01:27:08,882 [INFO] Fetching arXiv batch 1 (10 ids, attempt 1)
-2026-12-01 01:27:09,244 [INFO] arXiv batch fetch: 10/10 papers retrieved
-2026-12-01 01:27:09,244 [INFO] Final sync result: 1547 total entries
-2026-12-01 01:27:09,244 [INFO] - 1537 existing complete entries
-2026-12-01 01:27:09,244 [INFO] - 10 newly fetched/updated entries
-2026-12-01 01:27:09,262 [INFO] Saved 1547 entries to cache: docs/entries26.json
-2026-12-01 01:27:09,266 [INFO] Generating RSS with 1547 entries (newest first)
-2026-12-01 01:27:10,378 [INFO] Entry 1 date: Fri, 27 Nov 2026 18:59:59
-2026-12-01 01:27:10,379 [INFO] Entry 2 date: Fri, 27 Nov 2026 18:59:10
-2026-12-01 01:27:10,380 [INFO] Entry 3 date: Fri, 27 Nov 2026 17:22:01
-2026-12-01 01:27:11,710 [INFO] RSS successfully written to docs/condmat26.xml
-2026-12-01 01:27:11,710 [INFO] File size: 4046563 bytes, entries added: 1547
-2026-12-01 01:27:11,710 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-01 01:27:11,718 [INFO] Generating RSS with 1547 entries (newest first)
-2026-12-01 01:27:12,818 [INFO] Entry 1 date: Fri, 27 Nov 2026 18:59:59
-2026-12-01 01:27:12,819 [INFO] Entry 2 date: Fri, 27 Nov 2026 18:59:10
-2026-12-01 01:27:12,820 [INFO] Entry 3 date: Fri, 27 Nov 2026 17:22:01
-2026-12-01 01:27:14,147 [INFO] RSS successfully written to docs/condmat.xml
-2026-12-01 01:27:14,147 [INFO] File size: 4046559 bytes, entries added: 1547
-2026-12-01 01:27:14,147 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-01 01:27:14,152 [INFO] Generating HTML with 1547 entries
-2026-12-01 01:27:14,157 [INFO] Sorted 1547 entries by publication date for HTML display
-2026-12-01 01:27:16,579 [INFO] HTML successfully written to docs/condmat26.html (6431226 bytes, RSS link: condmat26.xml)
-2026-12-01 01:27:16,590 [INFO] HTML successfully written to docs/condmat.html (6431224 bytes, RSS link: condmat.xml)
-2026-12-01 01:27:16,591 [INFO] HTML entries processed: 1547 (with LaTeX rendering)
-2026-12-01 01:27:16,593 [INFO] === Sync Statistics ===
-2026-12-01 01:27:16,593 [INFO] Total execution time: 8.97 seconds
-2026-12-01 01:27:16,593 [INFO] Archive year: 2026
-2026-12-01 01:27:16,593 [INFO] Total entries: 1547
-2026-12-01 01:27:16,593 [INFO] Cache entries: 1547
-2026-12-01 01:27:16,593 [INFO] === Full Sync Complete ===
-2026-12-01 01:27:16,593 [INFO] Generated versioned files:
-2026-12-01 01:27:16,593 [INFO]   RSS: docs/condmat26.xml
-2026-12-01 01:27:16,593 [INFO]   HTML: docs/condmat26.html
-2026-12-01 01:27:16,594 [INFO]   Cache: docs/entries26.json
+2026-12-02 10:24:56,215 [INFO] === DMRG RSS Application Initialized ===
+2026-12-02 10:24:56,215 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
+2026-12-02 10:24:56,215 [INFO] All application components initialized successfully
+2026-12-02 10:24:56,215 [INFO] === DMRG RSS Full Sync Started ===
+2026-12-02 10:24:56,215 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
+2026-12-02 10:24:57,661 [INFO] Successfully fetched page, size: 402079 bytes
+2026-12-02 10:24:57,848 [INFO] Found 1581 bold tags to check
+2026-12-02 10:24:57,851 [INFO] Processed 200 bold tags, found 192 arXiv links so far
+2026-12-02 10:24:57,853 [INFO] Processed 400 bold tags, found 392 arXiv links so far
+2026-12-02 10:24:57,855 [INFO] Processed 600 bold tags, found 592 arXiv links so far
+2026-12-02 10:24:57,858 [INFO] Processed 800 bold tags, found 792 arXiv links so far
+2026-12-02 10:24:57,860 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
+2026-12-02 10:24:57,862 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
+2026-12-02 10:24:57,865 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
+2026-12-02 10:24:57,867 [INFO] Total arXiv entries found: 1572
+2026-12-02 10:24:57,868 [INFO] Source page detected as year 2026
+2026-12-02 10:24:57,888 [INFO] Loaded 1547 entries from cache: docs/entries26.json (last updated: 2026-12-01T01:27:09.244945+00:00)
+2026-12-02 10:24:57,888 [INFO] DMRG page entries: 1571
+2026-12-02 10:24:57,888 [INFO] JSON cache entries: 1547
+2026-12-02 10:24:57,890 [INFO] Entries analysis: 1547 complete, 24 need fetching
+2026-12-02 10:24:57,891 [INFO] Fetching arXiv batch 1 (24 ids, attempt 1)
+2026-12-02 10:24:58,140 [WARNING] arXiv batch request failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449%2C2612.02441%2C2612.01758%2C2612.01220%2C2612.01208%2C2612.00999%2C2612.00412%2C2611.41854%2C2611.41837%2C2611.41818%2C2611.41767%2C2611.41738%2C2611.41648%2C2611.41410%2C2611.41358%2C2611.41082%2C2611.40851%2C2611.40656%2C2611.40425%2C2611.40020%2C2611.39780%2C2611.39275%2C2611.39017%2C2611.38807&max_results=24; retrying in 3s
+2026-12-02 10:25:01,140 [INFO] Fetching arXiv batch 1 (24 ids, attempt 2)
+2026-12-02 10:25:01,316 [WARNING] arXiv batch request failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449%2C2612.02441%2C2612.01758%2C2612.01220%2C2612.01208%2C2612.00999%2C2612.00412%2C2611.41854%2C2611.41837%2C2611.41818%2C2611.41767%2C2611.41738%2C2611.41648%2C2611.41410%2C2611.41358%2C2611.41082%2C2611.40851%2C2611.40656%2C2611.40425%2C2611.40020%2C2611.39780%2C2611.39275%2C2611.39017%2C2611.38807&max_results=24; retrying in 6s
+2026-12-02 10:25:07,317 [INFO] Fetching arXiv batch 1 (24 ids, attempt 3)
+2026-12-02 10:25:07,497 [WARNING] arXiv batch request failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449%2C2612.02441%2C2612.01758%2C2612.01220%2C2612.01208%2C2612.00999%2C2612.00412%2C2611.41854%2C2611.41837%2C2611.41818%2C2611.41767%2C2611.41738%2C2611.41648%2C2611.41410%2C2611.41358%2C2611.41082%2C2611.40851%2C2611.40656%2C2611.40425%2C2611.40020%2C2611.39780%2C2611.39275%2C2611.39017%2C2611.38807&max_results=24; retrying in 12s
+2026-12-02 10:25:19,497 [INFO] arXiv batch fetch: 0/24 papers retrieved
+2026-12-02 10:25:19,497 [INFO] Fetching details individually [1/24]: http://arxiv.org/abs/2612.02449
+2026-12-02 10:25:19,497 [INFO] Fetching arXiv details (attempt 1): 2612.02449
+2026-12-02 10:25:19,678 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.02449: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449
+2026-12-02 10:25:22,678 [INFO] Fetching arXiv details (attempt 2): 2612.02449
+2026-12-02 10:25:22,860 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.02449: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449
+2026-12-02 10:25:28,860 [INFO] Fetching arXiv details (attempt 3): 2612.02449
+2026-12-02 10:25:29,041 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.02449: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02449
+2026-12-02 10:25:29,041 [ERROR] All attempts failed for http://arxiv.org/abs/2612.02449
+2026-12-02 10:25:32,041 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.02449; will retry next run
+2026-12-02 10:25:32,041 [INFO] Fetching details individually [2/24]: http://arxiv.org/abs/2612.02441
+2026-12-02 10:25:32,041 [INFO] Fetching arXiv details (attempt 1): 2612.02441
+2026-12-02 10:25:32,220 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.02441: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02441
+2026-12-02 10:25:35,220 [INFO] Fetching arXiv details (attempt 2): 2612.02441
+2026-12-02 10:25:35,396 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.02441: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02441
+2026-12-02 10:25:41,396 [INFO] Fetching arXiv details (attempt 3): 2612.02441
+2026-12-02 10:25:41,575 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.02441: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.02441
+2026-12-02 10:25:41,575 [ERROR] All attempts failed for http://arxiv.org/abs/2612.02441
+2026-12-02 10:25:44,576 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.02441; will retry next run
+2026-12-02 10:25:44,576 [INFO] Fetching details individually [3/24]: http://arxiv.org/abs/2612.01758
+2026-12-02 10:25:44,576 [INFO] Fetching arXiv details (attempt 1): 2612.01758
+2026-12-02 10:25:44,752 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.01758: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01758
+2026-12-02 10:25:47,752 [INFO] Fetching arXiv details (attempt 2): 2612.01758
+2026-12-02 10:25:47,935 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.01758: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01758
+2026-12-02 10:25:53,936 [INFO] Fetching arXiv details (attempt 3): 2612.01758
+2026-12-02 10:25:54,115 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.01758: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01758
+2026-12-02 10:25:54,115 [ERROR] All attempts failed for http://arxiv.org/abs/2612.01758
+2026-12-02 10:25:57,115 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.01758; will retry next run
+2026-12-02 10:25:57,115 [INFO] Fetching details individually [4/24]: http://arxiv.org/abs/2612.01220
+2026-12-02 10:25:57,115 [INFO] Fetching arXiv details (attempt 1): 2612.01220
+2026-12-02 10:25:57,291 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.01220: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01220
+2026-12-02 10:26:00,291 [INFO] Fetching arXiv details (attempt 2): 2612.01220
+2026-12-02 10:26:00,470 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.01220: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01220
+2026-12-02 10:26:06,471 [INFO] Fetching arXiv details (attempt 3): 2612.01220
+2026-12-02 10:26:06,648 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.01220: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01220
+2026-12-02 10:26:06,649 [ERROR] All attempts failed for http://arxiv.org/abs/2612.01220
+2026-12-02 10:26:09,649 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.01220; will retry next run
+2026-12-02 10:26:09,649 [INFO] Fetching details individually [5/24]: http://arxiv.org/abs/2612.01208
+2026-12-02 10:26:09,649 [INFO] Fetching arXiv details (attempt 1): 2612.01208
+2026-12-02 10:26:09,831 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.01208: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01208
+2026-12-02 10:26:12,831 [INFO] Fetching arXiv details (attempt 2): 2612.01208
+2026-12-02 10:26:13,009 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.01208: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01208
+2026-12-02 10:26:19,009 [INFO] Fetching arXiv details (attempt 3): 2612.01208
+2026-12-02 10:26:19,186 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.01208: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.01208
+2026-12-02 10:26:19,186 [ERROR] All attempts failed for http://arxiv.org/abs/2612.01208
+2026-12-02 10:26:22,187 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.01208; will retry next run
+2026-12-02 10:26:22,187 [INFO] Fetching details individually [6/24]: http://arxiv.org/abs/2612.00999
+2026-12-02 10:26:22,187 [INFO] Fetching arXiv details (attempt 1): 2612.00999
+2026-12-02 10:26:22,365 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.00999: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00999
+2026-12-02 10:26:25,365 [INFO] Fetching arXiv details (attempt 2): 2612.00999
+2026-12-02 10:26:25,543 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.00999: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00999
+2026-12-02 10:26:31,543 [INFO] Fetching arXiv details (attempt 3): 2612.00999
+2026-12-02 10:26:31,721 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.00999: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00999
+2026-12-02 10:26:31,721 [ERROR] All attempts failed for http://arxiv.org/abs/2612.00999
+2026-12-02 10:26:34,722 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.00999; will retry next run
+2026-12-02 10:26:34,722 [INFO] Fetching details individually [7/24]: http://arxiv.org/abs/2612.00412
+2026-12-02 10:26:34,722 [INFO] Fetching arXiv details (attempt 1): 2612.00412
+2026-12-02 10:26:34,901 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.00412: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00412
+2026-12-02 10:26:37,901 [INFO] Fetching arXiv details (attempt 2): 2612.00412
+2026-12-02 10:26:38,079 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.00412: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00412
+2026-12-02 10:26:44,079 [INFO] Fetching arXiv details (attempt 3): 2612.00412
+2026-12-02 10:26:44,256 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.00412: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2612.00412
+2026-12-02 10:26:44,257 [ERROR] All attempts failed for http://arxiv.org/abs/2612.00412
+2026-12-02 10:26:47,257 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.00412; will retry next run
+2026-12-02 10:26:47,257 [INFO] Fetching details individually [8/24]: http://arxiv.org/abs/2611.41854
+2026-12-02 10:26:47,257 [INFO] Fetching arXiv details (attempt 1): 2611.41854
+2026-12-02 10:26:47,438 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41854: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41854
+2026-12-02 10:26:50,438 [INFO] Fetching arXiv details (attempt 2): 2611.41854
+2026-12-02 10:26:50,617 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41854: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41854
+2026-12-02 10:26:56,617 [INFO] Fetching arXiv details (attempt 3): 2611.41854
+2026-12-02 10:26:56,793 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41854: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41854
+2026-12-02 10:26:56,793 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41854
+2026-12-02 10:26:59,793 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41854; will retry next run
+2026-12-02 10:26:59,793 [INFO] Fetching details individually [9/24]: http://arxiv.org/abs/2611.41837
+2026-12-02 10:26:59,793 [INFO] Fetching arXiv details (attempt 1): 2611.41837
+2026-12-02 10:26:59,973 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41837: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41837
+2026-12-02 10:27:02,973 [INFO] Fetching arXiv details (attempt 2): 2611.41837
+2026-12-02 10:27:03,151 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41837: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41837
+2026-12-02 10:27:09,151 [INFO] Fetching arXiv details (attempt 3): 2611.41837
+2026-12-02 10:27:09,328 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41837: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41837
+2026-12-02 10:27:09,328 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41837
+2026-12-02 10:27:12,328 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41837; will retry next run
+2026-12-02 10:27:12,328 [INFO] Fetching details individually [10/24]: http://arxiv.org/abs/2611.41818
+2026-12-02 10:27:12,328 [INFO] Fetching arXiv details (attempt 1): 2611.41818
+2026-12-02 10:27:12,505 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41818: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41818
+2026-12-02 10:27:15,506 [INFO] Fetching arXiv details (attempt 2): 2611.41818
+2026-12-02 10:27:15,684 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41818: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41818
+2026-12-02 10:27:21,684 [INFO] Fetching arXiv details (attempt 3): 2611.41818
+2026-12-02 10:27:21,863 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41818: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41818
+2026-12-02 10:27:21,863 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41818
+2026-12-02 10:27:24,864 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41818; will retry next run
+2026-12-02 10:27:24,864 [INFO] Fetching details individually [11/24]: http://arxiv.org/abs/2611.41767
+2026-12-02 10:27:24,864 [INFO] Fetching arXiv details (attempt 1): 2611.41767
+2026-12-02 10:27:25,041 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41767: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41767
+2026-12-02 10:27:28,042 [INFO] Fetching arXiv details (attempt 2): 2611.41767
+2026-12-02 10:27:28,222 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41767: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41767
+2026-12-02 10:27:34,222 [INFO] Fetching arXiv details (attempt 3): 2611.41767
+2026-12-02 10:27:34,404 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41767: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41767
+2026-12-02 10:27:34,404 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41767
+2026-12-02 10:27:37,404 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41767; will retry next run
+2026-12-02 10:27:37,404 [INFO] Fetching details individually [12/24]: http://arxiv.org/abs/2611.41738
+2026-12-02 10:27:37,404 [INFO] Fetching arXiv details (attempt 1): 2611.41738
+2026-12-02 10:27:37,581 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41738: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41738
+2026-12-02 10:27:40,582 [INFO] Fetching arXiv details (attempt 2): 2611.41738
+2026-12-02 10:27:40,760 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41738: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41738
+2026-12-02 10:27:46,760 [INFO] Fetching arXiv details (attempt 3): 2611.41738
+2026-12-02 10:27:46,941 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41738: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41738
+2026-12-02 10:27:46,942 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41738
+2026-12-02 10:27:49,942 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41738; will retry next run
+2026-12-02 10:27:49,942 [INFO] Fetching details individually [13/24]: http://arxiv.org/abs/2611.41648
+2026-12-02 10:27:49,942 [INFO] Fetching arXiv details (attempt 1): 2611.41648
+2026-12-02 10:27:50,120 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41648: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41648
+2026-12-02 10:27:53,120 [INFO] Fetching arXiv details (attempt 2): 2611.41648
+2026-12-02 10:27:53,300 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41648: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41648
+2026-12-02 10:27:59,300 [INFO] Fetching arXiv details (attempt 3): 2611.41648
+2026-12-02 10:27:59,459 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41648: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41648
+2026-12-02 10:27:59,459 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41648
+2026-12-02 10:28:02,460 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41648; will retry next run
+2026-12-02 10:28:02,460 [INFO] Fetching details individually [14/24]: http://arxiv.org/abs/2611.41410
+2026-12-02 10:28:02,460 [INFO] Fetching arXiv details (attempt 1): 2611.41410
+2026-12-02 10:28:02,636 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41410: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41410
+2026-12-02 10:28:05,636 [INFO] Fetching arXiv details (attempt 2): 2611.41410
+2026-12-02 10:28:05,818 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41410: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41410
+2026-12-02 10:28:11,818 [INFO] Fetching arXiv details (attempt 3): 2611.41410
+2026-12-02 10:28:11,995 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41410: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41410
+2026-12-02 10:28:11,995 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41410
+2026-12-02 10:28:14,996 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41410; will retry next run
+2026-12-02 10:28:14,996 [INFO] Fetching details individually [15/24]: http://arxiv.org/abs/2611.41358
+2026-12-02 10:28:14,996 [INFO] Fetching arXiv details (attempt 1): 2611.41358
+2026-12-02 10:28:15,173 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41358: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41358
+2026-12-02 10:28:18,174 [INFO] Fetching arXiv details (attempt 2): 2611.41358
+2026-12-02 10:28:18,350 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41358: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41358
+2026-12-02 10:28:24,350 [INFO] Fetching arXiv details (attempt 3): 2611.41358
+2026-12-02 10:28:24,527 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41358: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41358
+2026-12-02 10:28:24,527 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41358
+2026-12-02 10:28:27,527 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41358; will retry next run
+2026-12-02 10:28:27,527 [INFO] Fetching details individually [16/24]: http://arxiv.org/abs/2611.41082
+2026-12-02 10:28:27,527 [INFO] Fetching arXiv details (attempt 1): 2611.41082
+2026-12-02 10:28:27,706 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.41082: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41082
+2026-12-02 10:28:30,706 [INFO] Fetching arXiv details (attempt 2): 2611.41082
+2026-12-02 10:28:30,883 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.41082: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41082
+2026-12-02 10:28:36,883 [INFO] Fetching arXiv details (attempt 3): 2611.41082
+2026-12-02 10:28:37,062 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.41082: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.41082
+2026-12-02 10:28:37,062 [ERROR] All attempts failed for http://arxiv.org/abs/2611.41082
+2026-12-02 10:28:40,062 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.41082; will retry next run
+2026-12-02 10:28:40,062 [INFO] Fetching details individually [17/24]: http://arxiv.org/abs/2611.40851
+2026-12-02 10:28:40,062 [INFO] Fetching arXiv details (attempt 1): 2611.40851
+2026-12-02 10:28:40,237 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.40851: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40851
+2026-12-02 10:28:43,237 [INFO] Fetching arXiv details (attempt 2): 2611.40851
+2026-12-02 10:28:43,412 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.40851: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40851
+2026-12-02 10:28:49,413 [INFO] Fetching arXiv details (attempt 3): 2611.40851
+2026-12-02 10:28:49,595 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.40851: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40851
+2026-12-02 10:28:49,595 [ERROR] All attempts failed for http://arxiv.org/abs/2611.40851
+2026-12-02 10:28:52,595 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.40851; will retry next run
+2026-12-02 10:28:52,595 [INFO] Fetching details individually [18/24]: http://arxiv.org/abs/2611.40656
+2026-12-02 10:28:52,595 [INFO] Fetching arXiv details (attempt 1): 2611.40656
+2026-12-02 10:28:52,775 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.40656: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40656
+2026-12-02 10:28:55,775 [INFO] Fetching arXiv details (attempt 2): 2611.40656
+2026-12-02 10:28:55,951 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.40656: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40656
+2026-12-02 10:29:01,951 [INFO] Fetching arXiv details (attempt 3): 2611.40656
+2026-12-02 10:29:02,129 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.40656: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40656
+2026-12-02 10:29:02,129 [ERROR] All attempts failed for http://arxiv.org/abs/2611.40656
+2026-12-02 10:29:05,129 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.40656; will retry next run
+2026-12-02 10:29:05,129 [INFO] Fetching details individually [19/24]: http://arxiv.org/abs/2611.40425
+2026-12-02 10:29:05,129 [INFO] Fetching arXiv details (attempt 1): 2611.40425
+2026-12-02 10:29:05,302 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.40425: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40425
+2026-12-02 10:29:08,302 [INFO] Fetching arXiv details (attempt 2): 2611.40425
+2026-12-02 10:29:08,480 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.40425: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40425
+2026-12-02 10:29:14,481 [INFO] Fetching arXiv details (attempt 3): 2611.40425
+2026-12-02 10:29:14,658 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.40425: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40425
+2026-12-02 10:29:14,658 [ERROR] All attempts failed for http://arxiv.org/abs/2611.40425
+2026-12-02 10:29:17,658 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.40425; will retry next run
+2026-12-02 10:29:17,659 [INFO] Fetching details individually [20/24]: http://arxiv.org/abs/2611.40020
+2026-12-02 10:29:17,659 [INFO] Fetching arXiv details (attempt 1): 2611.40020
+2026-12-02 10:29:17,844 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.40020: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40020
+2026-12-02 10:29:20,844 [INFO] Fetching arXiv details (attempt 2): 2611.40020
+2026-12-02 10:29:21,020 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.40020: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40020
+2026-12-02 10:29:27,020 [INFO] Fetching arXiv details (attempt 3): 2611.40020
+2026-12-02 10:29:27,197 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.40020: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.40020
+2026-12-02 10:29:27,197 [ERROR] All attempts failed for http://arxiv.org/abs/2611.40020
+2026-12-02 10:29:30,197 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.40020; will retry next run
+2026-12-02 10:29:30,197 [INFO] Fetching details individually [21/24]: http://arxiv.org/abs/2611.39780
+2026-12-02 10:29:30,197 [INFO] Fetching arXiv details (attempt 1): 2611.39780
+2026-12-02 10:29:30,380 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.39780: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39780
+2026-12-02 10:29:33,380 [INFO] Fetching arXiv details (attempt 2): 2611.39780
+2026-12-02 10:29:33,538 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.39780: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39780
+2026-12-02 10:29:39,538 [INFO] Fetching arXiv details (attempt 3): 2611.39780
+2026-12-02 10:29:39,716 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.39780: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39780
+2026-12-02 10:29:39,716 [ERROR] All attempts failed for http://arxiv.org/abs/2611.39780
+2026-12-02 10:29:42,716 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.39780; will retry next run
+2026-12-02 10:29:42,717 [INFO] Fetching details individually [22/24]: http://arxiv.org/abs/2611.39275
+2026-12-02 10:29:42,717 [INFO] Fetching arXiv details (attempt 1): 2611.39275
+2026-12-02 10:29:42,893 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.39275: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39275
+2026-12-02 10:29:45,894 [INFO] Fetching arXiv details (attempt 2): 2611.39275
+2026-12-02 10:29:46,072 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.39275: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39275
+2026-12-02 10:29:52,072 [INFO] Fetching arXiv details (attempt 3): 2611.39275
+2026-12-02 10:29:52,250 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.39275: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39275
+2026-12-02 10:29:52,250 [ERROR] All attempts failed for http://arxiv.org/abs/2611.39275
+2026-12-02 10:29:55,251 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.39275; will retry next run
+2026-12-02 10:29:55,251 [INFO] Fetching details individually [23/24]: http://arxiv.org/abs/2611.39017
+2026-12-02 10:29:55,251 [INFO] Fetching arXiv details (attempt 1): 2611.39017
+2026-12-02 10:29:55,429 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.39017: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39017
+2026-12-02 10:29:58,429 [INFO] Fetching arXiv details (attempt 2): 2611.39017
+2026-12-02 10:29:58,606 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.39017: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39017
+2026-12-02 10:30:04,607 [INFO] Fetching arXiv details (attempt 3): 2611.39017
+2026-12-02 10:30:04,790 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.39017: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.39017
+2026-12-02 10:30:04,790 [ERROR] All attempts failed for http://arxiv.org/abs/2611.39017
+2026-12-02 10:30:07,790 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.39017; will retry next run
+2026-12-02 10:30:07,791 [INFO] Fetching details individually [24/24]: http://arxiv.org/abs/2611.38807
+2026-12-02 10:30:07,791 [INFO] Fetching arXiv details (attempt 1): 2611.38807
+2026-12-02 10:30:07,969 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2611.38807: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.38807
+2026-12-02 10:30:10,969 [INFO] Fetching arXiv details (attempt 2): 2611.38807
+2026-12-02 10:30:11,129 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2611.38807: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.38807
+2026-12-02 10:30:17,129 [INFO] Fetching arXiv details (attempt 3): 2611.38807
+2026-12-02 10:30:17,307 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2611.38807: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?id_list=2611.38807
+2026-12-02 10:30:17,307 [ERROR] All attempts failed for http://arxiv.org/abs/2611.38807
+2026-12-02 10:30:20,307 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2611.38807; will retry next run
+2026-12-02 10:30:20,308 [INFO] Final sync result: 1571 total entries
+2026-12-02 10:30:20,308 [INFO] - 1547 existing complete entries
+2026-12-02 10:30:20,308 [INFO] - 24 newly fetched/updated entries
+2026-12-02 10:30:20,351 [INFO] Saved 1571 entries to cache: docs/entries26.json
+2026-12-02 10:30:20,353 [WARNING] RSS: skipping 24 entries with incomplete metadata
+2026-12-02 10:30:20,358 [INFO] Generating RSS with 1547 entries (newest first)
+2026-12-02 10:30:21,830 [INFO] Entry 1 date: Fri, 27 Nov 2026 18:59:59
+2026-12-02 10:30:21,831 [INFO] Entry 2 date: Fri, 27 Nov 2026 18:59:10
+2026-12-02 10:30:21,833 [INFO] Entry 3 date: Fri, 27 Nov 2026 17:22:01
+2026-12-02 10:30:23,625 [INFO] RSS successfully written to docs/condmat26.xml
+2026-12-02 10:30:23,625 [INFO] File size: 4046563 bytes, entries added: 1547
+2026-12-02 10:30:23,625 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-02 10:30:23,631 [WARNING] RSS: skipping 24 entries with incomplete metadata
+2026-12-02 10:30:23,636 [INFO] Generating RSS with 1547 entries (newest first)
+2026-12-02 10:30:25,118 [INFO] Entry 1 date: Fri, 27 Nov 2026 18:59:59
+2026-12-02 10:30:25,120 [INFO] Entry 2 date: Fri, 27 Nov 2026 18:59:10
+2026-12-02 10:30:25,121 [INFO] Entry 3 date: Fri, 27 Nov 2026 17:22:01
+2026-12-02 10:30:26,952 [INFO] RSS successfully written to docs/condmat.xml
+2026-12-02 10:30:26,952 [INFO] File size: 4046559 bytes, entries added: 1547
+2026-12-02 10:30:26,952 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-02 10:30:26,956 [INFO] Generating HTML with 1571 entries
+2026-12-02 10:30:26,958 [WARNING] HTML generation using 1547 complete entries, skipping 24 incomplete entries
+2026-12-02 10:30:26,963 [INFO] Sorted 1547 entries by publication date for HTML display
+2026-12-02 10:30:30,242 [INFO] HTML successfully written to docs/condmat26.html (6431271 bytes, RSS link: condmat26.xml)
+2026-12-02 10:30:30,277 [INFO] HTML successfully written to docs/condmat.html (6431269 bytes, RSS link: condmat.xml)
+2026-12-02 10:30:30,277 [INFO] HTML entries processed: 1547 (with LaTeX rendering)
+2026-12-02 10:30:30,280 [INFO] === Sync Statistics ===
+2026-12-02 10:30:30,280 [INFO] Total execution time: 334.06 seconds
+2026-12-02 10:30:30,280 [INFO] Archive year: 2026
+2026-12-02 10:30:30,280 [INFO] Total entries: 1571
+2026-12-02 10:30:30,280 [INFO] Cache entries: 1571
+2026-12-02 10:30:30,280 [INFO] === Full Sync Complete ===
+2026-12-02 10:30:30,280 [INFO] Generated versioned files:
+2026-12-02 10:30:30,280 [INFO]   RSS: docs/condmat26.xml
+2026-12-02 10:30:30,280 [INFO]   HTML: docs/condmat26.html
+2026-12-02 10:30:30,280 [INFO]   Cache: docs/entries26.json
