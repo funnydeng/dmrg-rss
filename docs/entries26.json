@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-05T06:48:34.312609+00:00",
+  "last_updated": "2026-12-05T20:04:42.975713+00:00",
   "entries": {
+    "391941bc4c4cda0056754b1f72888b84": {
+      "id": "391941bc4c4cda0056754b1f72888b84",
+      "link": "http://arxiv.org/abs/2612.06317",
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+      "pubdate": "Thu, 03 Dec 2026 18:59:48 +0000",
+      "authors": "Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim, Moon Jip Park"
+    },
     "fe3be4aa1f0e3130ff4b11ab88a3e986": {
       "id": "fe3be4aa1f0e3130ff4b11ab88a3e986",
       "link": "http://arxiv.org/abs/2612.06309",
@@ -41,6 +49,46 @@
       "pubdate": "Thu, 03 Dec 2026 18:05:02 +0000",
       "authors": "Manuel S. Rudolph, Zoë Holmes"
     },
+    "103fc97614198dfc6930fbe19a5ee6ce": {
+      "id": "103fc97614198dfc6930fbe19a5ee6ce",
+      "link": "http://arxiv.org/abs/2612.06071",
+      "title": "Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale",
+      "abstract": "We provide a software package that, within a tensor network formalism, unifies state preparation, circuit compilation, and the optimization of a locally purified density operator's representation complexity. By providing a unified framework, we are able to quickly evaluate the performance of a wide class of different subroutines and profile their performance in each application area. We describe our software framework, including the salient algorithms involved, and provide empirical scaling results in all three application areas. We also describe future open research directions that will extend the space of applications as well as improve performance.",
+      "pubdate": "Thu, 03 Dec 2026 16:59:55 +0000",
+      "authors": "Amit Jamadagni, Eugene Dumitrescu"
+    },
+    "550655e2cc937336740ffced18eb6a99": {
+      "id": "550655e2cc937336740ffced18eb6a99",
+      "link": "http://arxiv.org/abs/2612.06048",
+      "title": "Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition",
+      "abstract": "We consider the problem of incrementally updating the Tensor Train (TT) decomposition of tensors in the streaming setting, without forming the full tensor. This paper proposes two new randomized algorithms for processing tensors in batches: a fixed-rank method and an adaptive one. In comparison to existing methods, our algorithms rather than only expanding the basis, they can also change it, allowing for lower TT ranks and reducing the loss of orthogonality. We introduce a new partial contractions algorithm for sketching tensors not given in TT format. The main application is to Dynamic Mode Decomposition (DMD), which, combined with our method, results in streaming Tensor Train Dynamic Mode Decomposition (sTT-DMD). Unlike its matrix counterpart, sTT-DMD can efficiently process high-dimensional snapshots that are too large for matrix based streaming DMD. Using snapshots from 2D and 3D simulations, we show the speedup achieved by sTT-DMD. For the 3D case, we show that the matrix streaming DMD methods exceed a $10^{3}$ second time limit when 1000 or more snapshots are considered in the accumulation matrix. In contrast, sTT-DMD is able to process snapshot sets for moderately sized batches in a streaming way and yields consistently low residuals. We show the performance of our fixed-rank and adaptive methods with numerical experiments, including tensors obtained by sampling multivariate functions on tensor-product grids. Compared to existing streaming Tensor Train approaches, our adaptive algorithm achieves up to $20\\times$ speedup and $80-100 \\times$ higher compression compared to TT-ICE while obtaining the desired level of accuracy. Our fixed-rank method obtains around $8\\times$ speedup while keeping the relative error several orders of magnitude lower than other algorithms.",
+      "pubdate": "Thu, 03 Dec 2026 16:47:15 +0000",
+      "authors": "Mariana Martínez Aguilar, Hussam Al Daas, Laura Grigori"
+    },
+    "0b86c9344b30fea6cf59e6e6d34723cd": {
+      "id": "0b86c9344b30fea6cf59e6e6d34723cd",
+      "link": "http://arxiv.org/abs/2612.05902",
+      "title": "Edge Fluctuations in Quantum Spin Chains",
+      "abstract": "We study edge fluctuations in the free expansion of a Bernoulli reservoir with particle density $0\\leqν\\leq1$ into the vacuum of the XXZ spin chain. We construct extended annihilation operators that reduce to Jordan--Wigner fermions in the free-fermion limit and retain one-particle dynamics in the presence of interactions. An inclusion--exclusion decomposition of edge counting probabilities in terms of these operators yields contour-integral formulas for the time-dependent decomposition coefficients. Exploiting the underlying integrable structure, we express the static reservoir correlations in terms of a filling-dependent generalization of the Gaudin--Izergin--Korepin determinant. Asymptotic analysis of the resulting representation reveals two qualitatively distinct fluctuation regimes. For partially filled reservoirs ($0<ν<1$), typical edge fluctuations occur on the $t^{1/3}$ scale and are governed by a thinned Airy point process. Remarkably, the thinning parameter changes discontinuously from the mean $ν$ of the initial Bernoulli occupations at the free-fermion point ($Δ=0$) to their variance $ν(1-ν)$ for any fixed nonzero anisotropy. We resolve the crossover between the free and interacting thinning regimes on the time scale $t\\simΔ^{-6}$ in terms of a weighted Airy kernel. For the pure domain wall ($ν=1$), interactions render the $t^{1/3}$ edge asymptotically empty. We derive a hierarchy of rare-particle fluctuations, whereby the probability of finding at least $n$ particles in this region decays as $t^{-n^2/3}$ with anisotropy-independent scaling functions. The rightmost particle instead exhibits ballistic-scale fluctuations, for which we obtain a Fredholm determinant representation on an outer interval of ballistic rays. Our analytic edge predictions are corroborated by tensor-network simulations.",
+      "pubdate": "Thu, 03 Dec 2026 15:24:16 +0000",
+      "authors": "Žiga Krajnik"
+    },
+    "a8614663bc1581a35dcd5107aa4948f1": {
+      "id": "a8614663bc1581a35dcd5107aa4948f1",
+      "link": "http://arxiv.org/abs/2612.05901",
+      "title": "From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications",
+      "abstract": "The code states of a topological quantum code can be written as a tensor network on its Tanner graph. For the toric code, this network is already a projected entangled-pair state (PEPS), with one tensor per unit cell that is joined only to its nearest neighbors. For bivariate bicycle (BB) codes, candidates for quantum memories with a high encoding rate, it is not, because their checks reach several cells away. Here we construct an explicit PEPS, the Steiner PEPS, for the logical computational basis states of every BB code. Its tensor is read off from the two polynomials that define the code and is the same on every torus; for the [[144,12,12]] gross code, its bond dimension is 8, the smallest that the entanglement of the code state allows on large tori. With bonds this small, a transfer matrix contracts the PEPS exactly, and maximum-likelihood decoding gives the optimal logical error rate of the gross code under bit-flip noise, a ground truth for practical decoders. Relations among the checks are dual to the anyon charges of the code and become virtual symmetries of the tensor and of the transfer matrix as well. This reduces the cost of the decoding. The same contraction applies to coherent errors. Moreover, the PEPS construction extends to topological Calderbank-Shor-Steane codes in any dimension.",
+      "pubdate": "Thu, 03 Dec 2026 15:23:55 +0000",
+      "authors": "Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu"
+    },
+    "fa05f097a020ce8d0a6d46ed74ce6c8c": {
+      "id": "fa05f097a020ce8d0a6d46ed74ce6c8c",
+      "link": "http://arxiv.org/abs/2612.05603",
+      "title": "Stabilizer tensor networks: advantages and limitations",
+      "abstract": "Stabilizer tensor networks (STNs), such as the widely studied Clifford-augmented matrix product states (CAMPS), combine Clifford optimization with tensor network compression to efficiently represent many-body quantum states. Here, we introduce the nonstabilizer entanglement width (NsEW), based on which we develop a systematic theory for characterizing the optimal bond dimension of STN representations on a rigorous resource-theoretic footing, establishing tractable lower and upper bounds in terms of stabilizer Rényi entropies and nullity. Through applications to a range of models of interest in quantum computation and many-body physics, we demonstrate how NsEW provides a versatile framework for rigorously characterizing the power and limitations of STNs. We prove that CAMPS achieve polynomial bond dimension, exponentially outperforming conventional MPS, for quantum low-density parity-check codes under coherent noise and the two-dimensional critical Wen-plaquette ground state. Conversely, we prove that random Clifford+$T$ circuits above a linear $T$-gate threshold, randomly driven Ising chains, and explicit hypergraph states require exponential bond dimensions, establishing fundamental limitations of STNs in quantum circuit and many-body simulation.",
+      "pubdate": "Thu, 03 Dec 2026 12:47:50 +0000",
+      "authors": "Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu"
+    },
     "f317e83611fdffcd160ba626d1116d47": {
       "id": "f317e83611fdffcd160ba626d1116d47",
       "link": "http://arxiv.org/abs/2612.05598",
@@ -49,6 +97,14 @@
       "pubdate": "Thu, 03 Dec 2026 12:43:09 +0000",
       "authors": "Chiheb Ben Hammouda, Maksim Chupin, Raul Tempone"
     },
+    "4d4e442c81f60b23350e23d2e1958f1b": {
+      "id": "4d4e442c81f60b23350e23d2e1958f1b",
+      "link": "http://arxiv.org/abs/2612.05534",
+      "title": "A noise-robust implementation of time-reversal Krylov quantum diagonalization",
+      "abstract": "Krylov quantum diagonalization methods have emerged as a promising use case for quantum computers. However, many existing implementations pose challenges on near-term quantum hardware due to their instability in noisy settings and the need for controlled operations. We implement the recently developed Krylov Time Reversal (KTR) algorithm on ibm_basquecountry and develop efficient, data-driven thresholding and denoising techniques that considerably improve the method's quality and stability in realistic settings. Moreover, these approaches extend to any KQD algorithm for ground state energy estimation. The resulting algorithm achieves a relative ground-state energy precision of $6.5 \\cdot 10^{-3}$ and $9.3\\cdot10^{-2}$ with respect to DMRG for a spin lattice gauge theory with 35 and 55 qubits, respectively.",
+      "pubdate": "Thu, 03 Dec 2026 11:51:59 +0000",
+      "authors": "Jesús Cobos, Adam Byrne, Joana Fraxanet, Nicola Mariella, Enrique Rico, Sergiy Zhuk"
+    },
     "944b3a10188deea06b8a036a803a8c48": {
       "id": "944b3a10188deea06b8a036a803a8c48",
       "link": "http://arxiv.org/abs/2612.04912",
@@ -56,6 +112,46 @@
       "abstract": "Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have been developed for high-dimensional discrete distributions, while their extension to continuous distributions remains less explored. We propose Born-FTT, a continuous quantum-inspired density estimation framework that represents a wavefunction as a neural functional tensor train (FTT), whose TT-core functions are parameterized by neural networks. The density is obtained by Born's rule: squaring the FTT representation and dividing by a normalization factor. This guarantees nonnegativity, tractable normalization, direct sampling and calculations of marginal distributions. We establish a Jensen-Shannon divergence bound that explicitly captures the dependence on the FTT rank, dimension, and smoothness through its TT-truncation term, along with an arbitrarily small network-approximation term. Experiments on density estimation, real-world data, PDEs, and statistical mechanics show that Born-FTT achieves competitive performance compared against related generative models.",
       "pubdate": "Thu, 03 Dec 2026 03:34:46 +0000",
       "authors": "Yani Feng"
+    },
+    "39b0cf57fe7927d45fd7a6c59934a3ac": {
+      "id": "39b0cf57fe7927d45fd7a6c59934a3ac",
+      "link": "http://arxiv.org/abs/2612.04696",
+      "title": "Correlation functions of critical loop models",
+      "abstract": "We construct the correlation functions of critical loop models. We conjecture that in the continuum limit, they can be expanded into infinite sums of conformal blocks, whose coefficients are products of three-point structure constants and fusion diagrams in an infinite modular tensor category. We give a closed-form formula for the three-point structure constants, and explicitly evaluate the fusion diagrams in a few examples. Our approach combines conformal bootstrap techniques, and algebraic techniques inspired by the lattice discretisations of the CFT. We test our construction by comparing our results to numerical transfer matrix calculations, and to numerical bootstrap results. We provide a pedagogical introduction to loop models: mapping between 2D loop models and 1+1D quantum spin chains, representation theory of the Temperley--Lieb algebra, Deligne construction of the representations of the classical groups $O(n)$, $U(n)$ and $S_Q$, and derivation of the critical exponents by the Coulomb gas technique.",
+      "pubdate": "Wed, 02 Dec 2026 22:29:08 +0000",
+      "authors": "Paul Roux"
+    },
+    "7a923fcc33e2b5b73af89017f2823bb5": {
+      "id": "7a923fcc33e2b5b73af89017f2823bb5",
+      "link": "http://arxiv.org/abs/2612.04667",
+      "title": "The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry",
+      "abstract": "Hamiltonian decoded quantum interferometry (HDQI) prepares a purification of the state $ρ_{\\mathcal{P}_{\\ell}}(H)=\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)/\\mathrm{Tr}\\left(\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)\\right)$ for a Hamiltonian $H$ and a polynomial $\\mathcal{P}_{\\ell}$ of degree $\\ell$, given a condition on the structure of $H$ and quantum access to a state that contains information on both the Hamiltonian and the polynomial, called HDQI's pilot state. It is important to identify physical quantities and Hamiltonians for which HDQI offers an advantage over classical computational methods. We examine the reach of classical algorithms working under conditions analogous to those of HDQI. To this end, we find conditions under which expectation values in the output state of HDQI reduce to inner products which can be evaluated efficiently classically, involving classical approximate representations of the pilot state. We use this to perform physically motivated tasks, such as computation of expectation values, time dependent correlation functions and bit string sampling from states of the form $ρ_{\\mathcal{P}_{\\ell}}(H)$. We also find new types of Hamiltonians, defined by a condition on their anticommutation graph, for which the pilot state corresponding to $\\mathcal P_\\ell$ is a matrix product state with bond dimension $\\ell+1$. We show that these Hamiltonians define a class which generalizes the two known classes of Hamiltonians amenable to HDQI. These results allow us to narrow down the conditions under which HDQI may have a quantum advantage.",
+      "pubdate": "Wed, 02 Dec 2026 21:47:52 +0000",
+      "authors": "Nadav Carmel, Netanel H. Lindner"
+    },
+    "7e2ef17e9e8d84d964b7641ee80538a8": {
+      "id": "7e2ef17e9e8d84d964b7641ee80538a8",
+      "link": "http://arxiv.org/abs/2612.04521",
+      "title": "Large scale variational preparation of MPS with optimal depth scaling in correlation length",
+      "abstract": "We propose a classical variational algorithm to approximately compile a quantum many-body state of finite correlation length $ξ$, represented as a matrix product state (MPS), into a shallow-depth quantum circuit of two-qubit gates. The algorithm truncates the prepared state at every intermediate depth, making the cost function efficiently computable but non-linear. To compute the non-trivial gradient, we implement automatic differentiation rules. We study spin chains of up to $300$ sites, and find the depths of the circuits to be consistent with the optimal $\\tilde O(ξ)$ scaling. An explicit dependence on the bond dimension of the MPS representing the state is excluded.",
+      "pubdate": "Wed, 02 Dec 2026 19:00:35 +0000",
+      "authors": "Riccardo Cioli, David Aram Korbany"
+    },
+    "3ecf193d444e6c6a301c32be582d7703": {
+      "id": "3ecf193d444e6c6a301c32be582d7703",
+      "link": "http://arxiv.org/abs/2612.04489",
+      "title": "Programmable Frustrated XY Magnets on a Superconducting Quantum Processor",
+      "abstract": "Frustrated magnets can host quantum spin liquids, yet observing them in crystals is challenging due to fixed couplings, disorder, and phonons. Superconducting processors can realize spin Hamiltonians, but nearest-neighbor wiring has so far largely limited them to XY models on square lattices. Here we propose far-detuned transmons as virtual interaction mediators, turning square-grid processors into programmable frustrated XY magnets that sweep continuously across square $J_1$--$J_2$, anisotropic triangular, and breathing-kagome lattices. Quasi-adiabatic ramps from digitally prepared singlet dimers reach low-energy states within experimental coherence times. We simulate dynamical susceptibilities along these sweeps, sharpening three open questions: (i) whether the square-to-triangular transition hosts a deconfined quantum critical point, (ii) whether continua above the magnons stem from multi-magnon scattering or 1D spinon remnants in anisotropic triangular systems, and (iii) whether the kagome lattice hosts a gapless or gapped spin liquid. Because ramp duration and conserved magnetization independently set temperature and effective field, $> 200$-transmon processors can distinguish these competing states via finite-temperature dynamics and calorimetry beyond the reach of 1D tensor networks for systems with $\\geq 48$ data qubits.",
+      "pubdate": "Wed, 02 Dec 2026 19:00:02 +0000",
+      "authors": "Andreas Feuerpfeil, Johannes Motruk, Dmitry Abanin, Nikita Astrakhantsev"
+    },
+    "6bd07b989911dc52d8b71579965903fc": {
+      "id": "6bd07b989911dc52d8b71579965903fc",
+      "link": "http://arxiv.org/abs/2612.04486",
+      "title": "Impurity Detection of Ground-State Phases in Two-Dimensional Quantum Magnets",
+      "abstract": "Single-spin impurities offer a local probe of quantum magnetism, with their coherence and entanglement to their hosts providing access to magnetic order and low-energy excitations. Motivated by rare-earth dopants that couple directly to neighboring host spins, we investigate a spin-1/2 impurity locally coupled to a two-dimensional quantum magnet on a square lattice, described by the transverse-field anisotropic XY model, encompassing the Ising and XX limits. Using density-matrix renormalization group and time evolution on tensor networks, we show that the impurity dynamics distinguish the host's ground-state phases through two complementary signatures. In the Ising limit, coherent oscillations in impurity magnetization identify the ferromagnetic phase, with the frequency directly tracking its order parameter. Near the quantum critical point, impurity-host entanglement instead peaks close to its maximal value. In the XX model, nearly maximal entanglement persists throughout the gapless easy-plane phase due to the presence of Goldstone modes. Remarkably, entanglement remains finite, but small, in the gapped XX paramagnet, where the impurity couples to magnon states, with its dynamics reflecting the magnon gap and band dispersion. We thus establish impurity-host entanglement in impurity-doped two-dimensional quantum magnets as a local dynamical signature of gaplessness, independent of whether it originates from quantum criticality or spontaneous continuous-symmetry breaking.",
+      "pubdate": "Wed, 02 Dec 2026 19:00:01 +0000",
+      "authors": "Mostafa Ali, Ceren B. Dag"
     },
     "d6f64746c3762170ff1c76628002439a": {
       "id": "d6f64746c3762170ff1c76628002439a",
@@ -80,6 +176,14 @@
       "abstract": "Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry. We evaluate the proposed method for polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals, using classical selected configuration interaction wave functions and QSCI wave functions with classically simulated sampling. We show that the proposed method can improve convergence by avoiding spin contamination, which can occur with random initial states, and can also achieve slightly lower variational energies than with an initial state based only on orbital occupation numbers. We also demonstrate a workflow that applies $N$-electron valence state second-order perturbation theory to QSCI-seeded DMRG. Our results suggest a promising quantum-classical hybrid strategy that combines near-term quantum devices with established classical methods such as DMRG and subsequent perturbation theory.",
       "pubdate": "Wed, 02 Dec 2026 13:16:18 +0000",
       "authors": "Yuya O. Nakagawa, Soichiro Nishio, Wataru Mizukami"
+    },
+    "51abc21684d74b1edf3411a93b3554b5": {
+      "id": "51abc21684d74b1edf3411a93b3554b5",
+      "link": "http://arxiv.org/abs/2612.03743",
+      "title": "Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise",
+      "abstract": "Low-frequency longitudinal fluctuations in superconducting qubits often combine a broadband Gaussian 1/f background with strongly coupled discrete two-level fluctuators generating non-Gaussian random telegraph noise (RTN). We develop a deterministic, non-perturbative matrix product state framework coupling hierarchical equations of motion (HEOM) for the 1/f background to a configuration-resolved stochastic Liouville equation (SLE) for RTN (HEOM-SLE), and extend it to a deterministic randomized benchmarking protocol (RB-HEOM) that computes sequence-averaged Clifford fidelities directly. Comparing composite 1/f+RTN environments against spectrally matched Gaussian Ornstein-Uhlenbeck (1/f+OU) benchmarks reveals that two-point spectral matching and separate-channel approximations fail in a strongly protocol-dependent manner under finite-duration pulses. In single-axis CPMG dynamical decoupling, full-channel Pauli transfer matrix (PTM) diagnostics show that RTN enhances coherent axis-tilt errors whereas matched OU induces stronger residual infidelity, yielding a negative non-Gaussian infidelity shift that is strongly suppressed by XY4 and reverses sign in the diagonal PTM elements at strong coupling. Conversely, under identical noise parameters, PhasedXZ Clifford RB exhibits a positive non-Gaussian infidelity shift: RB-HEOM closely matches the analytical Gaussian determinant benchmark of Brillant et al. [Phys. Rev. Lett. 135, 070601 (2025)] for 1/f+OU while revealing clear non-Gaussian deviations for 1/f+RTN. Resetting auxiliary density operators at each layer boundary suppresses this non-Gaussian contrast and eliminates non-exponential decay curvature, showing that cross-gate bath memory governs non-Gaussian error accumulation in randomized circuits.",
+      "pubdate": "Wed, 02 Dec 2026 12:34:19 +0000",
+      "authors": "Yinjia Chen, Qiang Shi"
     },
     "993d87410b5f7151846ab8ddca2df89c": {
       "id": "993d87410b5f7151846ab8ddca2df89c",
@@ -112,6 +216,14 @@
       "abstract": "In this paper we study the fusion properties of integrable models related to Temperley-Lieb algebras. These models are closely related to the XXZ model, although they do not necessarily admit a local description in terms of spins. Temperley-Lieb models arise under very general assumptions from anyonic spin chains based on fusion categories. We review the fusion procedure of R-matrices from a diagrammatic perspective and apply it to R-matrices built from fusion categories. This allows us to generate families of integrable anyonic spin chains analogous to higher spin XXZ chains.",
       "pubdate": "Tue, 01 Dec 2026 19:01:31 +0000",
       "authors": "Marius de Leeuw, Tommaso Franzini, Adolfo Holguin, Vera Posch"
+    },
+    "bd354c87641ba18a58bb6a62bb154edb": {
+      "id": "bd354c87641ba18a58bb6a62bb154edb",
+      "link": "http://arxiv.org/abs/2612.02594",
+      "title": "Solving quench dynamics one sweep at a time: an efficient algorithm for computing expectation values",
+      "abstract": "We present an efficient algorithm for computing time-dependent expectation values of local observables after a global quench in finite and infinite one-dimensional quantum many-body systems. We visualize the problem as a two-dimensional tensor network and contract it in the spatial direction, building left and right environments as temporal matrix product states, whose overlap yields the expectation value. Rather than compressing these states independently, we truncate over reduced transition matrices that encode information about the whole network contraction. By performing successive spatial sweeps, we iteratively refine the environments through alternating growth and compression. We benchmark our algorithm on a chaotic Ising chain, where it resolves the slow relaxation of local observables towards their thermal values at evolution times for which state-of-the-art tensor network methods are dominated by truncation errors. Our results demonstrate the potential of observable-dependent tensor network contractions to access dynamical regimes beyond the reach of conventional approaches.",
+      "pubdate": "Tue, 01 Dec 2026 19:00:08 +0000",
+      "authors": "Stefano Carignano, Jacopo De Nardis, Luca Tagliacozzo"
     },
     "b3f3ee635c9c37ab6d427510a32d2117": {
       "id": "b3f3ee635c9c37ab6d427510a32d2117",
@@ -12680,118 +12792,6 @@
       "abstract": "Pricing multi-asset options via the Black-Scholes PDE is limited by the curse of dimensionality: classical full-grid solvers scale exponentially in the number of underlyings and are effectively restricted to three assets. Practitioners typically rely on Monte Carlo methods for computing complex instrument involving multiple correlated underlyings. We show that quantized tensor trains (QTT) turn the d-asset Black-Scholes PDE into a tractable high-dimensional problem on a personal computer. We construct QTT representations of the operator, payoffs, and boundary conditions with ranks that scale polynomially in d and polylogarithmically in the grid size, and build two solvers: a time-stepping algorithm for European and American options and a space-time algorithm for European options. We compute full-grid prices and Greeks for correlated basket and max-min options in three to five dimensions with high accuracy. The methods introduced can comfortably be pushed to full-grid solutions on 10-15 underlyings, with further algorithmic optimization and more compute power.",
       "pubdate": "Sat, 20 Dec 2025 17:24:57 +0000",
       "authors": "Lucas Arenstein, Michael Kastoryano"
-    },
-    "391941bc4c4cda0056754b1f72888b84": {
-      "id": "391941bc4c4cda0056754b1f72888b84",
-      "link": "http://arxiv.org/abs/2612.06317",
-      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
-      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
-      "pubdate": "Thu, 03 Dec 2026 18:59:48 +0000",
-      "authors": "Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim, Moon Jip Park"
-    },
-    "103fc97614198dfc6930fbe19a5ee6ce": {
-      "id": "103fc97614198dfc6930fbe19a5ee6ce",
-      "link": "http://arxiv.org/abs/2612.06071",
-      "title": "Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale",
-      "abstract": "We provide a software package that, within a tensor network formalism, unifies state preparation, circuit compilation, and the optimization of a locally purified density operator's representation complexity. By providing a unified framework, we are able to quickly evaluate the performance of a wide class of different subroutines and profile their performance in each application area. We describe our software framework, including the salient algorithms involved, and provide empirical scaling results in all three application areas. We also describe future open research directions that will extend the space of applications as well as improve performance.",
-      "pubdate": "Thu, 03 Dec 2026 16:59:55 +0000",
-      "authors": "Amit Jamadagni, Eugene Dumitrescu"
-    },
-    "550655e2cc937336740ffced18eb6a99": {
-      "id": "550655e2cc937336740ffced18eb6a99",
-      "link": "http://arxiv.org/abs/2612.06048",
-      "title": "Randomized Incremental Tensor Train Decomposition with Applications to Dynamic Mode Decomposition",
-      "abstract": "We consider the problem of incrementally updating the Tensor Train (TT) decomposition of tensors in the streaming setting, without forming the full tensor. This paper proposes two new randomized algorithms for processing tensors in batches: a fixed-rank method and an adaptive one. In comparison to existing methods, our algorithms rather than only expanding the basis, they can also change it, allowing for lower TT ranks and reducing the loss of orthogonality. We introduce a new partial contractions algorithm for sketching tensors not given in TT format. The main application is to Dynamic Mode Decomposition (DMD), which, combined with our method, results in streaming Tensor Train Dynamic Mode Decomposition (sTT-DMD). Unlike its matrix counterpart, sTT-DMD can efficiently process high-dimensional snapshots that are too large for matrix based streaming DMD. Using snapshots from 2D and 3D simulations, we show the speedup achieved by sTT-DMD. For the 3D case, we show that the matrix streaming DMD methods exceed a $10^{3}$ second time limit when 1000 or more snapshots are considered in the accumulation matrix. In contrast, sTT-DMD is able to process snapshot sets for moderately sized batches in a streaming way and yields consistently low residuals. We show the performance of our fixed-rank and adaptive methods with numerical experiments, including tensors obtained by sampling multivariate functions on tensor-product grids. Compared to existing streaming Tensor Train approaches, our adaptive algorithm achieves up to $20\\times$ speedup and $80-100 \\times$ higher compression compared to TT-ICE while obtaining the desired level of accuracy. Our fixed-rank method obtains around $8\\times$ speedup while keeping the relative error several orders of magnitude lower than other algorithms.",
-      "pubdate": "Thu, 03 Dec 2026 16:47:15 +0000",
-      "authors": "Mariana Martínez Aguilar, Hussam Al Daas, Laura Grigori"
-    },
-    "0b86c9344b30fea6cf59e6e6d34723cd": {
-      "id": "0b86c9344b30fea6cf59e6e6d34723cd",
-      "link": "http://arxiv.org/abs/2612.05902",
-      "title": "Edge Fluctuations in Quantum Spin Chains",
-      "abstract": "We study edge fluctuations in the free expansion of a Bernoulli reservoir with particle density $0\\leqν\\leq1$ into the vacuum of the XXZ spin chain. We construct extended annihilation operators that reduce to Jordan--Wigner fermions in the free-fermion limit and retain one-particle dynamics in the presence of interactions. An inclusion--exclusion decomposition of edge counting probabilities in terms of these operators yields contour-integral formulas for the time-dependent decomposition coefficients. Exploiting the underlying integrable structure, we express the static reservoir correlations in terms of a filling-dependent generalization of the Gaudin--Izergin--Korepin determinant. Asymptotic analysis of the resulting representation reveals two qualitatively distinct fluctuation regimes. For partially filled reservoirs ($0<ν<1$), typical edge fluctuations occur on the $t^{1/3}$ scale and are governed by a thinned Airy point process. Remarkably, the thinning parameter changes discontinuously from the mean $ν$ of the initial Bernoulli occupations at the free-fermion point ($Δ=0$) to their variance $ν(1-ν)$ for any fixed nonzero anisotropy. We resolve the crossover between the free and interacting thinning regimes on the time scale $t\\simΔ^{-6}$ in terms of a weighted Airy kernel. For the pure domain wall ($ν=1$), interactions render the $t^{1/3}$ edge asymptotically empty. We derive a hierarchy of rare-particle fluctuations, whereby the probability of finding at least $n$ particles in this region decays as $t^{-n^2/3}$ with anisotropy-independent scaling functions. The rightmost particle instead exhibits ballistic-scale fluctuations, for which we obtain a Fredholm determinant representation on an outer interval of ballistic rays. Our analytic edge predictions are corroborated by tensor-network simulations.",
-      "pubdate": "Thu, 03 Dec 2026 15:24:16 +0000",
-      "authors": "Žiga Krajnik"
-    },
-    "a8614663bc1581a35dcd5107aa4948f1": {
-      "id": "a8614663bc1581a35dcd5107aa4948f1",
-      "link": "http://arxiv.org/abs/2612.05901",
-      "title": "From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications",
-      "abstract": "The code states of a topological quantum code can be written as a tensor network on its Tanner graph. For the toric code, this network is already a projected entangled-pair state (PEPS), with one tensor per unit cell that is joined only to its nearest neighbors. For bivariate bicycle (BB) codes, candidates for quantum memories with a high encoding rate, it is not, because their checks reach several cells away. Here we construct an explicit PEPS, the Steiner PEPS, for the logical computational basis states of every BB code. Its tensor is read off from the two polynomials that define the code and is the same on every torus; for the [[144,12,12]] gross code, its bond dimension is 8, the smallest that the entanglement of the code state allows on large tori. With bonds this small, a transfer matrix contracts the PEPS exactly, and maximum-likelihood decoding gives the optimal logical error rate of the gross code under bit-flip noise, a ground truth for practical decoders. Relations among the checks are dual to the anyon charges of the code and become virtual symmetries of the tensor and of the transfer matrix as well. This reduces the cost of the decoding. The same contraction applies to coherent errors. Moreover, the PEPS construction extends to topological Calderbank-Shor-Steane codes in any dimension.",
-      "pubdate": "Thu, 03 Dec 2026 15:23:55 +0000",
-      "authors": "Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu"
-    },
-    "fa05f097a020ce8d0a6d46ed74ce6c8c": {
-      "id": "fa05f097a020ce8d0a6d46ed74ce6c8c",
-      "link": "http://arxiv.org/abs/2612.05603",
-      "title": "Stabilizer tensor networks: advantages and limitations",
-      "abstract": "Stabilizer tensor networks (STNs), such as the widely studied Clifford-augmented matrix product states (CAMPS), combine Clifford optimization with tensor network compression to efficiently represent many-body quantum states. Here, we introduce the nonstabilizer entanglement width (NsEW), based on which we develop a systematic theory for characterizing the optimal bond dimension of STN representations on a rigorous resource-theoretic footing, establishing tractable lower and upper bounds in terms of stabilizer Rényi entropies and nullity. Through applications to a range of models of interest in quantum computation and many-body physics, we demonstrate how NsEW provides a versatile framework for rigorously characterizing the power and limitations of STNs. We prove that CAMPS achieve polynomial bond dimension, exponentially outperforming conventional MPS, for quantum low-density parity-check codes under coherent noise and the two-dimensional critical Wen-plaquette ground state. Conversely, we prove that random Clifford+$T$ circuits above a linear $T$-gate threshold, randomly driven Ising chains, and explicit hypergraph states require exponential bond dimensions, establishing fundamental limitations of STNs in quantum circuit and many-body simulation.",
-      "pubdate": "Thu, 03 Dec 2026 12:47:50 +0000",
-      "authors": "Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu"
-    },
-    "4d4e442c81f60b23350e23d2e1958f1b": {
-      "id": "4d4e442c81f60b23350e23d2e1958f1b",
-      "link": "http://arxiv.org/abs/2612.05534",
-      "title": "A noise-robust implementation of time-reversal Krylov quantum diagonalization",
-      "abstract": "Krylov quantum diagonalization methods have emerged as a promising use case for quantum computers. However, many existing implementations pose challenges on near-term quantum hardware due to their instability in noisy settings and the need for controlled operations. We implement the recently developed Krylov Time Reversal (KTR) algorithm on ibm_basquecountry and develop efficient, data-driven thresholding and denoising techniques that considerably improve the method's quality and stability in realistic settings. Moreover, these approaches extend to any KQD algorithm for ground state energy estimation. The resulting algorithm achieves a relative ground-state energy precision of $6.5 \\cdot 10^{-3}$ and $9.3\\cdot10^{-2}$ with respect to DMRG for a spin lattice gauge theory with 35 and 55 qubits, respectively.",
-      "pubdate": "Thu, 03 Dec 2026 11:51:59 +0000",
-      "authors": "Jesús Cobos, Adam Byrne, Joana Fraxanet, Nicola Mariella, Enrique Rico, Sergiy Zhuk"
-    },
-    "39b0cf57fe7927d45fd7a6c59934a3ac": {
-      "id": "39b0cf57fe7927d45fd7a6c59934a3ac",
-      "link": "http://arxiv.org/abs/2612.04696",
-      "title": "Correlation functions of critical loop models",
-      "abstract": "We construct the correlation functions of critical loop models. We conjecture that in the continuum limit, they can be expanded into infinite sums of conformal blocks, whose coefficients are products of three-point structure constants and fusion diagrams in an infinite modular tensor category. We give a closed-form formula for the three-point structure constants, and explicitly evaluate the fusion diagrams in a few examples. Our approach combines conformal bootstrap techniques, and algebraic techniques inspired by the lattice discretisations of the CFT. We test our construction by comparing our results to numerical transfer matrix calculations, and to numerical bootstrap results. We provide a pedagogical introduction to loop models: mapping between 2D loop models and 1+1D quantum spin chains, representation theory of the Temperley--Lieb algebra, Deligne construction of the representations of the classical groups $O(n)$, $U(n)$ and $S_Q$, and derivation of the critical exponents by the Coulomb gas technique.",
-      "pubdate": "Wed, 02 Dec 2026 22:29:08 +0000",
-      "authors": "Paul Roux"
-    },
-    "7a923fcc33e2b5b73af89017f2823bb5": {
-      "id": "7a923fcc33e2b5b73af89017f2823bb5",
-      "link": "http://arxiv.org/abs/2612.04667",
-      "title": "The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry",
-      "abstract": "Hamiltonian decoded quantum interferometry (HDQI) prepares a purification of the state $ρ_{\\mathcal{P}_{\\ell}}(H)=\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)/\\mathrm{Tr}\\left(\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)\\right)$ for a Hamiltonian $H$ and a polynomial $\\mathcal{P}_{\\ell}$ of degree $\\ell$, given a condition on the structure of $H$ and quantum access to a state that contains information on both the Hamiltonian and the polynomial, called HDQI's pilot state. It is important to identify physical quantities and Hamiltonians for which HDQI offers an advantage over classical computational methods. We examine the reach of classical algorithms working under conditions analogous to those of HDQI. To this end, we find conditions under which expectation values in the output state of HDQI reduce to inner products which can be evaluated efficiently classically, involving classical approximate representations of the pilot state. We use this to perform physically motivated tasks, such as computation of expectation values, time dependent correlation functions and bit string sampling from states of the form $ρ_{\\mathcal{P}_{\\ell}}(H)$. We also find new types of Hamiltonians, defined by a condition on their anticommutation graph, for which the pilot state corresponding to $\\mathcal P_\\ell$ is a matrix product state with bond dimension $\\ell+1$. We show that these Hamiltonians define a class which generalizes the two known classes of Hamiltonians amenable to HDQI. These results allow us to narrow down the conditions under which HDQI may have a quantum advantage.",
-      "pubdate": "Wed, 02 Dec 2026 21:47:52 +0000",
-      "authors": "Nadav Carmel, Netanel H. Lindner"
-    },
-    "7e2ef17e9e8d84d964b7641ee80538a8": {
-      "id": "7e2ef17e9e8d84d964b7641ee80538a8",
-      "link": "http://arxiv.org/abs/2612.04521",
-      "title": "Large scale variational preparation of MPS with optimal depth scaling in correlation length",
-      "abstract": "We propose a classical variational algorithm to approximately compile a quantum many-body state of finite correlation length $ξ$, represented as a matrix product state (MPS), into a shallow-depth quantum circuit of two-qubit gates. The algorithm truncates the prepared state at every intermediate depth, making the cost function efficiently computable but non-linear. To compute the non-trivial gradient, we implement automatic differentiation rules. We study spin chains of up to $300$ sites, and find the depths of the circuits to be consistent with the optimal $\\tilde O(ξ)$ scaling. An explicit dependence on the bond dimension of the MPS representing the state is excluded.",
-      "pubdate": "Wed, 02 Dec 2026 19:00:35 +0000",
-      "authors": "Riccardo Cioli, David Aram Korbany"
-    },
-    "3ecf193d444e6c6a301c32be582d7703": {
-      "id": "3ecf193d444e6c6a301c32be582d7703",
-      "link": "http://arxiv.org/abs/2612.04489",
-      "title": "Programmable Frustrated XY Magnets on a Superconducting Quantum Processor",
-      "abstract": "Frustrated magnets can host quantum spin liquids, yet observing them in crystals is challenging due to fixed couplings, disorder, and phonons. Superconducting processors can realize spin Hamiltonians, but nearest-neighbor wiring has so far largely limited them to XY models on square lattices. Here we propose far-detuned transmons as virtual interaction mediators, turning square-grid processors into programmable frustrated XY magnets that sweep continuously across square $J_1$--$J_2$, anisotropic triangular, and breathing-kagome lattices. Quasi-adiabatic ramps from digitally prepared singlet dimers reach low-energy states within experimental coherence times. We simulate dynamical susceptibilities along these sweeps, sharpening three open questions: (i) whether the square-to-triangular transition hosts a deconfined quantum critical point, (ii) whether continua above the magnons stem from multi-magnon scattering or 1D spinon remnants in anisotropic triangular systems, and (iii) whether the kagome lattice hosts a gapless or gapped spin liquid. Because ramp duration and conserved magnetization independently set temperature and effective field, $> 200$-transmon processors can distinguish these competing states via finite-temperature dynamics and calorimetry beyond the reach of 1D tensor networks for systems with $\\geq 48$ data qubits.",
-      "pubdate": "Wed, 02 Dec 2026 19:00:02 +0000",
-      "authors": "Andreas Feuerpfeil, Johannes Motruk, Dmitry Abanin, Nikita Astrakhantsev"
-    },
-    "6bd07b989911dc52d8b71579965903fc": {
-      "id": "6bd07b989911dc52d8b71579965903fc",
-      "link": "http://arxiv.org/abs/2612.04486",
-      "title": "Impurity Detection of Ground-State Phases in Two-Dimensional Quantum Magnets",
-      "abstract": "Single-spin impurities offer a local probe of quantum magnetism, with their coherence and entanglement to their hosts providing access to magnetic order and low-energy excitations. Motivated by rare-earth dopants that couple directly to neighboring host spins, we investigate a spin-1/2 impurity locally coupled to a two-dimensional quantum magnet on a square lattice, described by the transverse-field anisotropic XY model, encompassing the Ising and XX limits. Using density-matrix renormalization group and time evolution on tensor networks, we show that the impurity dynamics distinguish the host's ground-state phases through two complementary signatures. In the Ising limit, coherent oscillations in impurity magnetization identify the ferromagnetic phase, with the frequency directly tracking its order parameter. Near the quantum critical point, impurity-host entanglement instead peaks close to its maximal value. In the XX model, nearly maximal entanglement persists throughout the gapless easy-plane phase due to the presence of Goldstone modes. Remarkably, entanglement remains finite, but small, in the gapped XX paramagnet, where the impurity couples to magnon states, with its dynamics reflecting the magnon gap and band dispersion. We thus establish impurity-host entanglement in impurity-doped two-dimensional quantum magnets as a local dynamical signature of gaplessness, independent of whether it originates from quantum criticality or spontaneous continuous-symmetry breaking.",
-      "pubdate": "Wed, 02 Dec 2026 19:00:01 +0000",
-      "authors": "Mostafa Ali, Ceren B. Dag"
-    },
-    "51abc21684d74b1edf3411a93b3554b5": {
-      "id": "51abc21684d74b1edf3411a93b3554b5",
-      "link": "http://arxiv.org/abs/2612.03743",
-      "title": "Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise",
-      "abstract": "Low-frequency longitudinal fluctuations in superconducting qubits often combine a broadband Gaussian 1/f background with strongly coupled discrete two-level fluctuators generating non-Gaussian random telegraph noise (RTN). We develop a deterministic, non-perturbative matrix product state framework coupling hierarchical equations of motion (HEOM) for the 1/f background to a configuration-resolved stochastic Liouville equation (SLE) for RTN (HEOM-SLE), and extend it to a deterministic randomized benchmarking protocol (RB-HEOM) that computes sequence-averaged Clifford fidelities directly. Comparing composite 1/f+RTN environments against spectrally matched Gaussian Ornstein-Uhlenbeck (1/f+OU) benchmarks reveals that two-point spectral matching and separate-channel approximations fail in a strongly protocol-dependent manner under finite-duration pulses. In single-axis CPMG dynamical decoupling, full-channel Pauli transfer matrix (PTM) diagnostics show that RTN enhances coherent axis-tilt errors whereas matched OU induces stronger residual infidelity, yielding a negative non-Gaussian infidelity shift that is strongly suppressed by XY4 and reverses sign in the diagonal PTM elements at strong coupling. Conversely, under identical noise parameters, PhasedXZ Clifford RB exhibits a positive non-Gaussian infidelity shift: RB-HEOM closely matches the analytical Gaussian determinant benchmark of Brillant et al. [Phys. Rev. Lett. 135, 070601 (2025)] for 1/f+OU while revealing clear non-Gaussian deviations for 1/f+RTN. Resetting auxiliary density operators at each layer boundary suppresses this non-Gaussian contrast and eliminates non-exponential decay curvature, showing that cross-gate bath memory governs non-Gaussian error accumulation in randomized circuits.",
-      "pubdate": "Wed, 02 Dec 2026 12:34:19 +0000",
-      "authors": "Yinjia Chen, Qiang Shi"
-    },
-    "bd354c87641ba18a58bb6a62bb154edb": {
-      "id": "bd354c87641ba18a58bb6a62bb154edb",
-      "link": "http://arxiv.org/abs/2612.02594",
-      "title": "Solving quench dynamics one sweep at a time: an efficient algorithm for computing expectation values",
-      "abstract": "We present an efficient algorithm for computing time-dependent expectation values of local observables after a global quench in finite and infinite one-dimensional quantum many-body systems. We visualize the problem as a two-dimensional tensor network and contract it in the spatial direction, building left and right environments as temporal matrix product states, whose overlap yields the expectation value. Rather than compressing these states independently, we truncate over reduced transition matrices that encode information about the whole network contraction. By performing successive spatial sweeps, we iteratively refine the environments through alternating growth and compression. We benchmark our algorithm on a chaotic Ising chain, where it resolves the slow relaxation of local observables towards their thermal values at evolution times for which state-of-the-art tensor network methods are dominated by truncation errors. Our results demonstrate the potential of observable-dependent tensor network contractions to access dynamical regimes beyond the reach of conventional approaches.",
-      "pubdate": "Tue, 01 Dec 2026 19:00:08 +0000",
-      "authors": "Stefano Carignano, Jacopo De Nardis, Luca Tagliacozzo"
     }
   }
 }
