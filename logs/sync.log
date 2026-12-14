@@ -1,55 +1,55 @@
-2026-12-13 04:03:49,333 [INFO] === DMRG RSS Application Initialized ===
-2026-12-13 04:03:49,334 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
-2026-12-13 04:03:49,334 [INFO] All application components initialized successfully
-2026-12-13 04:03:49,334 [INFO] === DMRG RSS Full Sync Started ===
-2026-12-13 04:03:49,334 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
-2026-12-13 04:03:50,607 [INFO] Successfully fetched page, size: 421045 bytes
-2026-12-13 04:03:50,950 [INFO] Found 1655 bold tags to check
-2026-12-13 04:03:50,954 [INFO] Processed 200 bold tags, found 192 arXiv links so far
-2026-12-13 04:03:50,957 [INFO] Processed 400 bold tags, found 392 arXiv links so far
-2026-12-13 04:03:50,960 [INFO] Processed 600 bold tags, found 592 arXiv links so far
-2026-12-13 04:03:50,963 [INFO] Processed 800 bold tags, found 792 arXiv links so far
-2026-12-13 04:03:50,966 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
-2026-12-13 04:03:50,969 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
-2026-12-13 04:03:50,972 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
-2026-12-13 04:03:50,975 [INFO] Processed 1600 bold tags, found 1592 arXiv links so far
-2026-12-13 04:03:50,976 [INFO] Total arXiv entries found: 1646
-2026-12-13 04:03:50,978 [INFO] Source page detected as year 2026
-2026-12-13 04:03:51,003 [INFO] Loaded 1645 entries from cache: docs/entries26.json (last updated: 2026-12-12T05:28:20.158354+00:00)
-2026-12-13 04:03:51,003 [INFO] DMRG page entries: 1645
-2026-12-13 04:03:51,003 [INFO] JSON cache entries: 1645
-2026-12-13 04:03:51,006 [INFO] Entries analysis: 1645 complete, 0 need fetching
-2026-12-13 04:03:51,006 [INFO] All entries are complete, no fetching needed
-2026-12-13 04:03:51,006 [INFO] Final sync result: 1645 total entries
-2026-12-13 04:03:51,006 [INFO] - 1645 existing complete entries
-2026-12-13 04:03:51,006 [INFO] - 0 newly fetched/updated entries
-2026-12-13 04:03:51,033 [INFO] Saved 1645 entries to cache: docs/entries26.json
-2026-12-13 04:03:51,042 [INFO] Generating RSS with 1645 entries (newest first)
-2026-12-13 04:03:53,125 [INFO] Entry 1 date: Thu, 10 Dec 2026 18:59:38
-2026-12-13 04:03:53,127 [INFO] Entry 2 date: Thu, 10 Dec 2026 18:47:06
-2026-12-13 04:03:53,128 [INFO] Entry 3 date: Thu, 10 Dec 2026 17:41:36
-2026-12-13 04:03:55,745 [INFO] RSS successfully written to docs/condmat26.xml
-2026-12-13 04:03:55,745 [INFO] File size: 4339799 bytes, entries added: 1645
-2026-12-13 04:03:55,745 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-13 04:03:55,758 [INFO] Generating RSS with 1645 entries (newest first)
-2026-12-13 04:03:57,834 [INFO] Entry 1 date: Thu, 10 Dec 2026 18:59:38
-2026-12-13 04:03:57,837 [INFO] Entry 2 date: Thu, 10 Dec 2026 18:47:06
-2026-12-13 04:03:57,839 [INFO] Entry 3 date: Thu, 10 Dec 2026 17:41:36
-2026-12-13 04:04:00,516 [INFO] RSS successfully written to docs/condmat.xml
-2026-12-13 04:04:00,516 [INFO] File size: 4339795 bytes, entries added: 1645
-2026-12-13 04:04:00,516 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-13 04:04:00,521 [INFO] Generating HTML with 1645 entries
-2026-12-13 04:04:00,530 [INFO] Sorted 1645 entries by publication date for HTML display
-2026-12-13 04:04:05,166 [INFO] HTML successfully written to docs/condmat26.html (6942339 bytes, RSS link: condmat26.xml)
-2026-12-13 04:04:05,184 [INFO] HTML successfully written to docs/condmat.html (6942337 bytes, RSS link: condmat.xml)
-2026-12-13 04:04:05,185 [INFO] HTML entries processed: 1645 (with LaTeX rendering)
-2026-12-13 04:04:05,188 [INFO] === Sync Statistics ===
-2026-12-13 04:04:05,188 [INFO] Total execution time: 15.85 seconds
-2026-12-13 04:04:05,188 [INFO] Archive year: 2026
-2026-12-13 04:04:05,188 [INFO] Total entries: 1645
-2026-12-13 04:04:05,188 [INFO] Cache entries: 1645
-2026-12-13 04:04:05,188 [INFO] === Full Sync Complete ===
-2026-12-13 04:04:05,188 [INFO] Generated versioned files:
-2026-12-13 04:04:05,188 [INFO]   RSS: docs/condmat26.xml
-2026-12-13 04:04:05,188 [INFO]   HTML: docs/condmat26.html
-2026-12-13 04:04:05,188 [INFO]   Cache: docs/entries26.json
+2026-12-14 03:30:26,394 [INFO] === DMRG RSS Application Initialized ===
+2026-12-14 03:30:26,394 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
+2026-12-14 03:30:26,394 [INFO] All application components initialized successfully
+2026-12-14 03:30:26,394 [INFO] === DMRG RSS Full Sync Started ===
+2026-12-14 03:30:26,394 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
+2026-12-14 03:30:27,339 [INFO] Successfully fetched page, size: 421045 bytes
+2026-12-14 03:30:27,643 [INFO] Found 1655 bold tags to check
+2026-12-14 03:30:27,646 [INFO] Processed 200 bold tags, found 192 arXiv links so far
+2026-12-14 03:30:27,649 [INFO] Processed 400 bold tags, found 392 arXiv links so far
+2026-12-14 03:30:27,652 [INFO] Processed 600 bold tags, found 592 arXiv links so far
+2026-12-14 03:30:27,655 [INFO] Processed 800 bold tags, found 792 arXiv links so far
+2026-12-14 03:30:27,658 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
+2026-12-14 03:30:27,661 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
+2026-12-14 03:30:27,664 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
+2026-12-14 03:30:27,667 [INFO] Processed 1600 bold tags, found 1592 arXiv links so far
+2026-12-14 03:30:27,668 [INFO] Total arXiv entries found: 1646
+2026-12-14 03:30:27,670 [INFO] Source page detected as year 2026
+2026-12-14 03:30:27,694 [INFO] Loaded 1645 entries from cache: docs/entries26.json (last updated: 2026-12-13T04:03:51.006904+00:00)
+2026-12-14 03:30:27,694 [INFO] DMRG page entries: 1645
+2026-12-14 03:30:27,695 [INFO] JSON cache entries: 1645
+2026-12-14 03:30:27,697 [INFO] Entries analysis: 1645 complete, 0 need fetching
+2026-12-14 03:30:27,697 [INFO] All entries are complete, no fetching needed
+2026-12-14 03:30:27,698 [INFO] Final sync result: 1645 total entries
+2026-12-14 03:30:27,698 [INFO] - 1645 existing complete entries
+2026-12-14 03:30:27,698 [INFO] - 0 newly fetched/updated entries
+2026-12-14 03:30:27,724 [INFO] Saved 1645 entries to cache: docs/entries26.json
+2026-12-14 03:30:27,732 [INFO] Generating RSS with 1645 entries (newest first)
+2026-12-14 03:30:29,770 [INFO] Entry 1 date: Thu, 10 Dec 2026 18:59:38
+2026-12-14 03:30:29,772 [INFO] Entry 2 date: Thu, 10 Dec 2026 18:47:06
+2026-12-14 03:30:29,774 [INFO] Entry 3 date: Thu, 10 Dec 2026 17:41:36
+2026-12-14 03:30:32,291 [INFO] RSS successfully written to docs/condmat26.xml
+2026-12-14 03:30:32,291 [INFO] File size: 4339799 bytes, entries added: 1645
+2026-12-14 03:30:32,291 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-14 03:30:32,302 [INFO] Generating RSS with 1645 entries (newest first)
+2026-12-14 03:30:34,327 [INFO] Entry 1 date: Thu, 10 Dec 2026 18:59:38
+2026-12-14 03:30:34,329 [INFO] Entry 2 date: Thu, 10 Dec 2026 18:47:06
+2026-12-14 03:30:34,331 [INFO] Entry 3 date: Thu, 10 Dec 2026 17:41:36
+2026-12-14 03:30:36,858 [INFO] RSS successfully written to docs/condmat.xml
+2026-12-14 03:30:36,858 [INFO] File size: 4339795 bytes, entries added: 1645
+2026-12-14 03:30:36,858 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-14 03:30:36,862 [INFO] Generating HTML with 1645 entries
+2026-12-14 03:30:36,871 [INFO] Sorted 1645 entries by publication date for HTML display
+2026-12-14 03:30:41,405 [INFO] HTML successfully written to docs/condmat26.html (6942339 bytes, RSS link: condmat26.xml)
+2026-12-14 03:30:41,425 [INFO] HTML successfully written to docs/condmat.html (6942337 bytes, RSS link: condmat.xml)
+2026-12-14 03:30:41,425 [INFO] HTML entries processed: 1645 (with LaTeX rendering)
+2026-12-14 03:30:41,427 [INFO] === Sync Statistics ===
+2026-12-14 03:30:41,428 [INFO] Total execution time: 15.03 seconds
+2026-12-14 03:30:41,428 [INFO] Archive year: 2026
+2026-12-14 03:30:41,428 [INFO] Total entries: 1645
+2026-12-14 03:30:41,428 [INFO] Cache entries: 1645
+2026-12-14 03:30:41,428 [INFO] === Full Sync Complete ===
+2026-12-14 03:30:41,428 [INFO] Generated versioned files:
+2026-12-14 03:30:41,428 [INFO]   RSS: docs/condmat26.xml
+2026-12-14 03:30:41,428 [INFO]   HTML: docs/condmat26.html
+2026-12-14 03:30:41,428 [INFO]   Cache: docs/entries26.json
