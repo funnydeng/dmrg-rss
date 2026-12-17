@@ -1,6 +1,118 @@
 {
-  "last_updated": "2026-12-17T05:23:41.557004+00:00",
+  "last_updated": "2026-12-17T17:46:46.697556+00:00",
   "entries": {
+    "d9fa39c20af369909411963b32799010": {
+      "id": "d9fa39c20af369909411963b32799010",
+      "link": "http://arxiv.org/abs/2612.24942",
+      "title": "The Kagome Heisenberg Antiferromagnet May Be a Gapped Spin Liquid: Evidence from Memory-Efficient Parallelized Tensor-Network Calculations",
+      "abstract": "Whether the ground state of spin-$1/2$ kagome Heisenberg antiferromagnet is a gapped $\\mathbb{Z}_2$ or a gapless U(1) Dirac spin liquid is both an open question for condensed matter physics and a touchstone problem for quantum simulation. While two-dimensional tensor networks, such as infinite projected entangled-pair states (iPEPS), can simulate these systems without imposed symmetries or finite-size bias, optimizing iPEPS with their full environment has proven too memory-intensive beyond small, and thus often overly approximate, bond dimensions $D$. We remove this memory bottleneck by slicing the dominant corner-transfer-matrix and full-update contractions, and then computing the slices across multiple GPU nodes without introducing added approximation. We benchmark our simulations up to $D=24$, achieving a ${\\sim}1000$-fold memory reduction and $115\\times$ speedup over traditional iPEPS calculations. Using our efficient simulations and up to 64 NVIDIA GB200 GPUs, we perform the largest full-update iPEPS kagome Heisenberg antiferromagnet simulations ($D=22$) achieved to-date, a dramatic improvement over previous techniques that were limited to $D \\leq 6$. Remarkably, simulations in this extended range of $D$ capture a reorganization of the state at $D\\approx10$, transitioning from a $120^\\circ$ Néel order to a quantum spin liquid with no valence-bond order. At $D\\ge20$, we find that the correlation length nearly saturates. Based on these signatures, we conclude that the kagome Heisenberg antiferromagnet ground state is a gapped $\\mathbb{Z}_2$ spin liquid with a correlation length of $\\approx 2$ unit cells. This work demonstrates that the advancement of classical high-performance computing continues to resolve long-standing questions in the quantum sciences, including those once believed to be intractable for classical processors.",
+      "pubdate": "Tue, 15 Dec 2026 17:31:02 +0000",
+      "authors": "Arpit Arora, Paavai Pari, Addison D. S. Richards, Paul Springer, Daniel Lowell, Prineha Narang, Brucek Khailany, Taylor L. Patti"
+    },
+    "db76f48836d3ab643fd7da7784bd8286": {
+      "id": "db76f48836d3ab643fd7da7784bd8286",
+      "link": "http://arxiv.org/abs/2612.22956",
+      "title": "Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets",
+      "abstract": "We show that an easy-axis impurity in a two-dimensional quantum critical Heisenberg magnet spontaneously breaks its $\\mathbb{Z}_2$ symmetry. We extend the endpoint bootstrap to include domain walls as external operators. Under conservative gap assumptions supported by fuzzy-sphere spectra, we prove that the lowest domain-wall operator is irrelevant. Additionally, we perform fuzzy-sphere and Monte Carlo simulations, which provide a consistent picture of spontaneous symmetry breaking. This provides an experimentally accessible example of spontaneous symmetry breaking by a single impurity in a quantum critical medium.",
+      "pubdate": "Mon, 14 Dec 2026 18:59:31 +0000",
+      "authors": "Meng Cheng, Jiechao Feng, Wei Li, Ian Moult, Gordon Rogelberg, Bo Wang, Taige Wang"
+    },
+    "161175bff8b3a4bac4ad51d5178004c9": {
+      "id": "161175bff8b3a4bac4ad51d5178004c9",
+      "link": "http://arxiv.org/abs/2612.22697",
+      "title": "Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths",
+      "abstract": "Solid-state emitters in waveguides can generate and manipulate individual photons for photonic quantum technologies, but their coupling to lattice vibrations reshapes the quantum state of the outgoing light. To predict this state, we develop a numerically exact tensor-network method that combines a time-bin matrix product representation of the waveguide density matrix with a uniform phonon process tensor. The method resolves the full outgoing state for single- and few-photon inputs and includes time-delayed optical feedback. We use the method to show how the phonon memory time governs both the enhancement of photon emission by delayed feedback and the scattering of few-photon pulses. In a mirror-terminated waveguide, constructive feedback selectively enhances the zero-phonon line when the round-trip delay exceeds the phonon memory time, increasing the photon indistinguishability from 0.81 to 0.90 at 4\\,K without filtering or added loss. For single-photon subtraction from Fock pulses with up to six photons, only the zero-phonon line couples coherently to the pulse, which lengthens the optimal pulse by about 11\\% at 4\\,K and 60\\% at 20\\,K. At 4\\,K, phonon sideband emission and excitation-induced dephasing leave a fidelity error of about 1\\% after pulse optimization, a floor that, unlike the phonon-free error, does not decrease with photon number. For few-photon pulses as short as the phonon memory time, the lattice can no longer follow the field, and the coupling renormalization largely disappears, while the phonon-induced fidelity error remains. The general framework provides a microscopic basis for designing solid-state photonic devices and assessing the errors they pass on to subsequent operations in a quantum circuit.",
+      "pubdate": "Mon, 14 Dec 2026 17:03:54 +0000",
+      "authors": "Matias Bundgaard-Nielsen, Jake Iles-Smith, Stephen Hughes"
+    },
+    "7b79f1cc3cd6a22505a5b5fa29dbe968": {
+      "id": "7b79f1cc3cd6a22505a5b5fa29dbe968",
+      "link": "http://arxiv.org/abs/2612.22653",
+      "title": "Entanglement-based inverse design of chiral topological phases",
+      "abstract": "Identifying microscopic Hamiltonians that realize a desired quantum phase is an inverse problem that becomes costly as the number of tunable parameters grows. We introduce a strategy for inverse designing chiral topological phases by targeting features of their low-lying entanglement spectrum via gradient-free optimization. We illustrate this approach for integer and fractional Chern insulators in an extended Haldane model, employing infinite density-matrix renormalization group calculations. Our work broadens quantum inverse design by turning ground-state entanglement into an objective for phase search.",
+      "pubdate": "Mon, 14 Dec 2026 16:41:12 +0000",
+      "authors": "Gad-David Weiss, André Grossi Fonseca, Taige Wang, Marin Soljačić"
+    },
+    "c5d8526e4d19ed5d8c7dc91089b714e1": {
+      "id": "c5d8526e4d19ed5d8c7dc91089b714e1",
+      "link": "http://arxiv.org/abs/2612.22400",
+      "title": "Lattice realization of the fermion-rotor model",
+      "abstract": "The fermion-rotor model is a simple $(1+1)$-dimensional toy model for monopole-fermion scattering, which was introduced by Polchinski as a continuum theory. Here, we construct a lattice description of the fermion-rotor model. We first show that the interaction term between fermions and a rotor can be mapped to the free fermion Hamiltonian with the Andreev reflection boundary condition, which preserves the axial symmetry. Using the previous lattice realization of Andreev reflection, we obtain the lattice fermion-rotor Hamiltonian. Moreover, we find an exactly conserved charge in the lattice model, corresponding to the combined $U(1)$ symmetry in the continuum theory. Real-time tensor-network simulations show that an incoming fermion produces an outgoing wavepacket with different flavor charges for $N_f=2$, and with fractional flavor charges for $N_f=3$ and $4$. Furthermore, the rotor-dressed propagator supports the interpretation of these excitations as twisted-sector states.",
+      "pubdate": "Mon, 14 Dec 2026 14:54:28 +0000",
+      "authors": "Lento Nagano, Atsushi Ueda, Fumika Suzuki, Koji Terashi, Aaron Chou"
+    },
+    "2f5af047d1e1db1548b6281762a8d629": {
+      "id": "2f5af047d1e1db1548b6281762a8d629",
+      "link": "http://arxiv.org/abs/2612.22328",
+      "title": "Transfer-Matrix Calculus for the One-Dimensional Many-Body Schrödinger Equation in the Continuum",
+      "abstract": "We present an efficient tensor network method for solving the many-body Schrödinger equation in the thermodynamic limit for particles in one dimension that interact through a general pair potential. The method is based on the gap-basis matrix product state (MPS), an ansatz in which we expand the wave function in an orthonormal basis of functions of the gaps between neighboring particles and describe the entanglement between the gaps with an infinite MPS (iMPS). With the transfer-matrix calculus that we developed recently, the energy, the correlations, and the excitations follow from the Laplace transform of the transfer matrix, and the standard iMPS algorithms apply directly to this ansatz. Our approach yields ground-state energies, correlation functions, excitation spectra, and real-frequency dynamical structure factors without analytic continuation. For contact and inverse-square interactions, the results reproduce the exact solutions with high accuracy, and for the Coulomb interaction they agree with quantum Monte Carlo results.",
+      "pubdate": "Mon, 14 Dec 2026 14:19:43 +0000",
+      "authors": "Qi Yang, Philippe Corboz"
+    },
+    "875a0de57e0b6d90bca66481bbc357c0": {
+      "id": "875a0de57e0b6d90bca66481bbc357c0",
+      "link": "http://arxiv.org/abs/2612.21826",
+      "title": "Reading out topology from an infinitely hot chain",
+      "abstract": "At infinite temperature a many-body system has no structure left, and ground-state signatures of topology are gone. We show that one local measurement brings topology back. A particle found on one site of an infinitely hot Su-Schrieffer-Heeger chain carries the winding number in its later motion: for free fermions its chiral displacement averages exactly to half the winding number, and, injected at the chain end, it stays bound to the edge only in the topological phase. With nearest-neighbour interactions, tensor-network simulations show that the bulk signal remains remarkably robust up to $V\\approx 2J$, although it is no longer quantized, while the edge memory persists for long times at weak coupling. We implement the protocol as a Floquet circuit of two-qubit gates, initialized from random bitstrings and requiring no state preparation. On a 16-qubit IBM quantum processor, we observe the bulk and edge signatures of the SSH topology, both with and without interactions. Beyond the static limit, increasing the Floquet time step drives the circuit into anomalous Floquet phases supporting both zero- and $π$-quasienergy edge modes. By measuring the chiral displacement for two different orderings of the gate layers, we resolve the winding numbers of both quasienergy gaps and experimentally distinguish phases that have no static counterpart.",
+      "pubdate": "Mon, 14 Dec 2026 09:23:58 +0000",
+      "authors": "Cătălin Paşcu Moca, Bogdan Ostahie, Balázs Dóra"
+    },
+    "362424e6f725b5294932848c2388bada": {
+      "id": "362424e6f725b5294932848c2388bada",
+      "link": "http://arxiv.org/abs/2612.21762",
+      "title": "Interaction-complete hierarchies of equations of motion for strongly correlated dissipative quantum impurities",
+      "abstract": "Simulating open quantum impurities with strong local interactions and dissipation remains challenging when non-Markovian baths require accurate continuum representations. We introduce closures of the cumulant equation-of-motion hierarchy, which we call the interaction-complete (IC) levels, that keep every on-site two-body term and discard only impurity-bath hopping terms, unlike density-matrix coupled cluster, which breaks down in such baths. Every IC level finds a physical, stable stationary state from weak to very strong interaction, with and without loss, and converges systematically to exact and tensor-network benchmarks with an intrinsic error estimate. Orbital-basis pruning retains less than one percent of the unknowns while preserving interaction completeness. Applied to a Hubbard impurity with pair loss, the IC levels resolve the resonance at the chemical potential across the loss-driven crossover and its time-resolved spectra after sudden loss quenches.",
+      "pubdate": "Mon, 14 Dec 2026 08:34:21 +0000",
+      "authors": "Thomas Blommel, Vojtech Vlcek"
+    },
+    "ebdf61455c3fedb9e31ca8957e637950": {
+      "id": "ebdf61455c3fedb9e31ca8957e637950",
+      "link": "http://arxiv.org/abs/2612.21263",
+      "title": "Fractional Hall drag and counterpropagating edge modes in reverse-flux composite fermion states of lattice bosons",
+      "abstract": "Composite fermion (CF) theories have successfully described a rich family of fractional quantum Hall states in continuum Landau levels, yet realizing multicomponent CF states on lattices at high band fillings remains challenging. Here we show that a chiral triangular lattice of hard-core bosons with shared onsite repulsion stabilizes the entire SU($N$) reverse-flux CF series at $ν=N/(N-1)$ for $N=2, 3, 4$. While $N=2$ recovers the symmetry-protected bosonic integer quantum Hall benchmark, the $N>2$ states exhibit a striking reverse-flux transport signature: a negative diagonal Hall response accompanied by a positive fractional drag. Using exact diagonalization and density-matrix renormalization group calculations, we establish the topological order through quantized torus degeneracies, component-resolved Berry curvatures, and cylinder charge pumping. Furthermore, particle entanglement spectra reveal exact SU($N$) multiplet structures with momentum- and composition-resolved level counts matching those of projected CF trial states below common entanglement gaps, supported by substantial finite-size subspace fidelities. Real-space momentum-resolved entanglement spectra directly visualize the predicted $(1,N-1)$ counterpropagating edge structure and the predicted counting of mixed charge--neutral excitations. These results bridge continuum reverse-flux CF constructions and zero-external-field lattice models, establishing a programmable platform for multicomponent fractional topology.",
+      "pubdate": "Mon, 14 Dec 2026 00:17:02 +0000",
+      "authors": "Tian-Sheng Zeng"
+    },
+    "6a859aaa8fd382950b092f2a61e640eb": {
+      "id": "6a859aaa8fd382950b092f2a61e640eb",
+      "link": "http://arxiv.org/abs/2612.21194",
+      "title": "Hamiltonian-Aware Layout Optimization for 2D-to-1D DMRG Mappings",
+      "abstract": "Simulating two-dimensional quantum lattices with matrix product states requires mapping them onto a one-dimensional chain, and the chosen ordering largely decides the cost of the calculation. Existing layouts are either purely geometric, and thus blind to the couplings, or require a preliminary calculation of the state. We introduce a Hamiltonian-aware layout, obtained by weighting the extension of each Pauli string of the Hamiltonian by its coefficient, which is optimized at negligible cost before any state calculation. It adapts automatically to anisotropy and, crucially, to every realization of quenched disorder: on random-bond triangular-lattice cylinders at strong disorder it reaches, at bond dimension $χ=100$, lower energies than all previously known layouts do at $χ=200$, therefore saving considerable time and memory. Extending the search to entangling Clifford circuits compresses the Hamiltonian further but it makes its ground state harder to represent. \\as{We therefore conclude that operator compression is not state compression: the Hamiltonian should choose the ordering, and the state the entangling transformation.",
+      "pubdate": "Sun, 13 Dec 2026 22:00:19 +0000",
+      "authors": "Jonnathan Pineda-Jiménez, Antonello Scardicchio, Mario Collura"
+    },
+    "b1675c4c2b892133321327a923af8af6": {
+      "id": "b1675c4c2b892133321327a923af8af6",
+      "link": "http://arxiv.org/abs/2612.20993",
+      "title": "The pion decay constant in the two-flavor Schwinger model from matrix product states",
+      "abstract": "We present a determination of the pion decay constant in the two-flavor Schwinger model using matrix product states. We compute the vacuum-to-pion axial-current matrix element directly, with a systematic uncertainty budget accounting for finite bond dimension, finite volume, lattice spacing, and the chiral extrapolation. We obtain the chiral-limit value $F_π=0.3991(41)$ with approximately 1% precision, consistent with the sine-Gordon prediction and the current algebra bound $F_π\\leq1/\\sqrt{2π}$. The pion mass and renormalized condensate also reproduce analytic predictions. By contrast, the Gell-Mann-Oakes-Renner ratio yields $F_{\\rm GMOR}=0.447(20)$. Spectral sum rules explain this difference through contributions from states other than the pion, which remain relevant in the chiral limit. Our results demonstrate controlled, percent-level Hamiltonian calculations of hadronic matrix elements and provide benchmarks for future quantum simulations.",
+      "pubdate": "Sun, 13 Dec 2026 17:37:21 +0000",
+      "authors": "João Barata, Andreas Jüttner, Joseph Moscoso, Enrique Rico"
+    },
+    "8906fa1c67b7a7a871d2fe3b6b3094ca": {
+      "id": "8906fa1c67b7a7a871d2fe3b6b3094ca",
+      "link": "http://arxiv.org/abs/2612.20597",
+      "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform",
+      "abstract": "Under the variable-count form of Weak \\#ETH, we prove that the exact quantum Fourier transform (QFT) on $n$ qubits requires $Ω(n\\sqrt{\\log n})$ two-qubit gates. This counting hypothesis follows from the decision version of Weak ETH. The bound holds for arbitrary two-qubit gates, free one-qubit gates, unrestricted connectivity and any number of clean ancillas. With unit-cost exact rotations, our lower bound and Zhou's upper bound give an optimal total gate count of $n(\\log n)^{1/2+o(1)}$. Thus the optimal exponent of $\\log n$ is $1/2$. We apply OpenAI's geometric methods in the asymptotic spectrum of tensors. Using three copies of a QFT tensor network, we realize every cyclic shift of $\\lfloor n/2\\rfloor$ bits by varying the tensor entries while keeping the wiring fixed. Our extension of the uniform destinations lemma allows the number of equally likely destinations to vary with the input bit. Under Weak \\#ETH, this gives a direct sum lower bound for joint circuits. Transforms of orders $N_i$ together require $Ω(\\sum_i d_i\\sqrt{\\log d_i})$ two-qubit gates, where $d_i=\\lceil\\log_2 N_i\\rceil$. The orders may share factors and gates may connect different registers. For the transform obtained by omitting rotations below $2π/2^L$, we prove a conditional lower bound of $Ω(n\\sqrt{\\log L})$ two-qubit gates for exact synthesis and construct circuits of size $O_δ(n(1+\\log L)^{1/2+δ})$ for every fixed $δ>0$. For planar circuit graphs we prove a tight, unconditional bound of $Θ(nL)$ for $2\\le L\\le n$, including the full QFT at $L=n$, by expressing each cut rank in terms of a maximum matching.",
+      "pubdate": "Sun, 13 Dec 2026 09:49:47 +0000",
+      "authors": "Ziyuan Dong, Xiang Fan"
+    },
+    "451e6d4a83c6e931f07806f8b787ca20": {
+      "id": "451e6d4a83c6e931f07806f8b787ca20",
+      "link": "http://arxiv.org/abs/2612.20433",
+      "title": "MagicQ: a C++ library for studying quantum magic in pure and mixed many-body states",
+      "abstract": "We present MagicQ, a CPU-optimized open-source C++17 library for studying quantum magic, or nonstabilizerness, in pure and mixed many-body states. Its central dense algorithm uses Hermiticity to pair conjugate entries, reducing transform work, and accumulates Pauli moments family by family without storing the full Pauli spectrum. Together with matrix-product methods for long chains, it enables the study of stabilizer Rényi entropies and mixed-state magic witnesses in many-body ground states, dynamics and noisy subsystems.",
+      "pubdate": "Sun, 13 Dec 2026 05:07:56 +0000",
+      "authors": "Han-Ze Li, Xianquan Yan, Yu-Jun Zhao, Yi-Rui Zhang, Shuo Liu, Ching Hua Lee, Jian-Xin Zhong"
+    },
+    "17a4161bf91bb55a5513866c4db4ffb2": {
+      "id": "17a4161bf91bb55a5513866c4db4ffb2",
+      "link": "http://arxiv.org/abs/2612.19084",
+      "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+      "abstract": "Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which outputs they can recover. This survey develops a mathematical account of these choices, emphasizing three-dimensional geometry while connecting Euclidean point clouds to group signals and fields on manifolds. We organize the subject around feature representations, equivariant operators, and readout maps, and use this organization to relate invariant and scalar--vector networks, irreducible and Cartesian tensor networks, group convolutions, local frames, geometric algebras, and implicit directional fields. Throughout, we distinguish equivalent coordinate realizations from restricted operator families, exact continuous constructions from their discretizations, and equivariant outputs from additional physical properties such as conservativity. Low-order decompositions and symmetric configurations expose differences that architectural names can obscure. A common account of angular bandwidth, multiplicity, body order, output size, and numerical error then supplies conditions for meaningful comparisons of expressivity and computational cost. Elementary defect bounds and a reproducible quadrature study illustrate how finite implementations depart from continuous equivariance. The aim is to make the mathematics sufficiently explicit to guide implementation without identifying equivariance alone with information preservation, universality, or efficiency.",
+      "pubdate": "Wed, 04 Nov 2026 14:24:39 +0000",
+      "authors": "Mingzhe Xuan"
+    },
     "c595f518ca02234d9c05d6dba0219989": {
       "id": "c595f518ca02234d9c05d6dba0219989",
       "link": "http://arxiv.org/abs/2612.18673",
@@ -13209,205 +13321,93 @@
       "pubdate": "Sat, 20 Dec 2025 17:24:57 +0000",
       "authors": "Lucas Arenstein, Michael Kastoryano"
     },
-    "d9fa39c20af369909411963b32799010": {
-      "id": "d9fa39c20af369909411963b32799010",
-      "link": "http://arxiv.org/abs/2612.24942",
-      "title": "The Kagome Heisenberg Antiferromagnet May Be a Gapped Spin Liquid: Evidence from Memory-Efficient Parallelized Tensor-Network Calculations",
-      "abstract": "Whether the ground state of spin-$1/2$ kagome Heisenberg antiferromagnet is a gapped $\\mathbb{Z}_2$ or a gapless U(1) Dirac spin liquid is both an open question for condensed matter physics and a touchstone problem for quantum simulation. While two-dimensional tensor networks, such as infinite projected entangled-pair states (iPEPS), can simulate these systems without imposed symmetries or finite-size bias, optimizing iPEPS with their full environment has proven too memory-intensive beyond small, and thus often overly approximate, bond dimensions $D$. We remove this memory bottleneck by slicing the dominant corner-transfer-matrix and full-update contractions, and then computing the slices across multiple GPU nodes without introducing added approximation. We benchmark our simulations up to $D=24$, achieving a ${\\sim}1000$-fold memory reduction and $115\\times$ speedup over traditional iPEPS calculations. Using our efficient simulations and up to 64 NVIDIA GB200 GPUs, we perform the largest full-update iPEPS kagome Heisenberg antiferromagnet simulations ($D=22$) achieved to-date, a dramatic improvement over previous techniques that were limited to $D \\leq 6$. Remarkably, simulations in this extended range of $D$ capture a reorganization of the state at $D\\approx10$, transitioning from a $120^\\circ$ Néel order to a quantum spin liquid with no valence-bond order. At $D\\ge20$, we find that the correlation length nearly saturates. Based on these signatures, we conclude that the kagome Heisenberg antiferromagnet ground state is a gapped $\\mathbb{Z}_2$ spin liquid with a correlation length of $\\approx 2$ unit cells. This work demonstrates that the advancement of classical high-performance computing continues to resolve long-standing questions in the quantum sciences, including those once believed to be intractable for classical processors.",
-      "pubdate": "Tue, 15 Dec 2026 17:31:02 +0000",
-      "authors": "Arpit Arora, Paavai Pari, Addison D. S. Richards, Paul Springer, Daniel Lowell, Prineha Narang, Brucek Khailany, Taylor L. Patti"
-    },
     "ae1f7d9928dfc67d53edfae9b2b41027": {
       "id": "ae1f7d9928dfc67d53edfae9b2b41027",
       "link": "http://arxiv.org/abs/2612.24014",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Universality and decay at an interacting exceptional point",
+      "abstract": "We study one-dimensional fermions with purely imaginary (non-Hermitian) backscattering. In momentum space, second-order exceptional points (EPs) separate a $\\mathcal{PT}$-symmetric region with real energies from a $\\mathcal{PT}$-broken window with imaginary energies, and the free dispersion is that of a tachyon. In the non-interacting case, the EPs produce power-law correlations in the Green's function with the universal exponent $3/2$, reminiscent of a Luttinger liquid. Interactions rotate the EPs into the complex momentum plane, turning the power laws into exponential decay and capping the superluminal group velocity. Bosonization identifies the model as an imaginary sine-Gordon theory, whose semiclassical, strongly interacting limit confirms the exponential decay. Matrix-product-state calculations on the non-Hermitian ionic $t$--$V$ chain corroborate these results, which suggest a universal picture of interacting tachyons.",
+      "pubdate": "Tue, 15 Dec 2026 08:40:38 +0000",
+      "authors": "Balázs Dóra, Cătălin Paşcu Moca"
     },
     "b83e9c8ebde6249f305cd87df8a93eee": {
       "id": "b83e9c8ebde6249f305cd87df8a93eee",
       "link": "http://arxiv.org/abs/2612.23539",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Accurate and scalable simulation of quantum many-body dynamics by pooling across time",
+      "abstract": "Simulating the real-time dynamics of quantum many-body systems is a long-standing challenge, particularly in higher dimensions and at late times, where entanglement can grow rapidly. Neural-network quantum states (NQS) can represent highly entangled states, yet a fundamental obstacle has long persisted: finite-sample noise biases each variational update, and the accumulation of these biases limits the accessible evolution time. Here we introduce lag-corrected moment pooling (LAMP), which suppresses this bias by pooling estimates of the quantum geometric tensor and variational force across successive time steps and correcting for the resulting lag. On the three-dimensional diamond lattices used to claim quantum advantage, LAMP is more accurate than the quantum annealer and reaches a thousand spins with independently cross-validated accuracy. On densely connected bicliques with volume-law entanglement, where traditional tensor networks are no longer efficient, LAMP still outperforms the quantum annealer, reaching sizes beyond the quantum annealer's embedding limit, with polynomial cost scaling over the sizes studied. In time-crystal simulations, LAMP reaches times at which standard neural-network evolution diverges, at an order of magnitude lower cost. Applications to moiré materials and molecules demonstrate its broader scope. These results expand the range of strongly entangled dynamics accessible to classical simulation and raise the bar for demonstrating quantum advantage.",
+      "pubdate": "Fri, 04 Dec 2026 16:04:45 +0000",
+      "authors": "Yi-Ran Xue, Chenan Wei, Yuxuan Zhang, Baigeng Wang, Rui Wang"
     },
     "aee5ffc9c4da5e19581d86a6bee80fe7": {
       "id": "aee5ffc9c4da5e19581d86a6bee80fe7",
       "link": "http://arxiv.org/abs/2612.23537",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Subspace Enrichment for Distributed-Memory Real-Space Parallel DMRG",
+      "abstract": "The density-matrix renormalization group (DMRG) is a leading numerical method for computing ground states of strongly correlated quantum systems, but its inherently sequential sweep structure limits the system sizes and bond dimensions accessible in practice. Real-space parallel DMRG alleviates this bottleneck by partitioning the matrix product state across processors and updating partitions concurrently, distributing both computation and memory. However, increasing the number of partitions slows per-sweep convergence relative to serial DMRG and, in systems with periodic or long-range couplings, two-site updates can stall in local minima. In this work, we extend real-space parallel DMRG with subspace-enrichment methods-including single-site DMRG with density-matrix correction (DMRG1c), strictly single-site DMRG (DMRG3s), controlled bond expansion (CBE), and alternating minimum energy (AMEn)-as well as hybrid variants. We benchmark these algorithms on a 100-site periodic spin-1 Heisenberg chain and a frustrated 12x12 triangular-lattice Heisenberg cylinder up to a bond dimension of 7516, examining stability, per-sweep convergence, and strong scaling. While local subspace enrichment improves convergence in serial and low-rank runs, global-residual methods such as AMEn can oscillate or stagnate at higher partition counts. To mitigate rank dependent convergence degradation on periodic systems, we introduce a global Ritz correction that fits a low-rank approximation of the global residual and combines it with the distributed state via a Rayleigh-Ritz step. Overall, we find the single-site methods with subspace enrichment, particularly DMRG1c, DMRG3s, and CBE, deliver a substantially better mix of parallel scalability and convergence behavior than the distributed two-site DMRG and that our global Ritz correction approach achieves the lowest, nearly rank-independent, error on the periodic chain.",
+      "pubdate": "Tue, 15 Dec 2026 01:27:58 +0000",
+      "authors": "Matthew Blomquist, Gregor Daiß, Alec Dektor, Elijah Pelofske, Philip Fackler, William Godoy, Abhijith Jayakumar, Katherine Klymko, Neil Mehta, Pedro Valero-Lara, Patrick Diehl, Ermal Rrapaj"
     },
     "05df84d80046f4ee0064221f2f7f5cb6": {
       "id": "05df84d80046f4ee0064221f2f7f5cb6",
       "link": "http://arxiv.org/abs/2612.23522",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "MPS Compressed Majorana Propagation",
+      "abstract": "Majorana propagation approximates Trotterized Heisenberg evolution by expanding a fermionic operator in Majorana strings and truncating small contributions. In imaginary time this builds thermal operators $e^{-βH}$, but retained string counts grow rapidly with inverse temperature $β$. On a 37-site triangular-lattice Hubbard model, Rudolph et al.'s simulations reached 500 GB. To curb this growth in imaginary and real time, we compress the tensor of Majorana-string coefficients as an operator-space matrix product state (MPS) rather than an explicit sparse dictionary. A $\\mathbb{Z}_2$ parity block-sparse MPS carries a virtual bond charge that tracks non-local fermionic crossing signs across local, long-range, and linearized two-dimensional couplings. On the triangular-lattice Hubbard model, the MPS energy error is 6-16$\\times$ smaller on 19 sites and 8-11$\\times$ smaller on 37 sites than with the open-source code Rudolph et al. used, on the same first-order Trotter product and with less memory. At a maximum bond dimension of 32, the thermal MPS reached $β=1$ on 1027 sites with 0.22 GiB of peak process memory, although its energy error at fixed bond dimension grows with lattice width.",
+      "pubdate": "Mon, 14 Dec 2026 13:49:37 +0000",
+      "authors": "Hirmay Sandesara, Benjamin Decker, Christian B. Mendl"
     },
     "6405f91e07649dd42bc786a91e90f1de": {
       "id": "6405f91e07649dd42bc786a91e90f1de",
       "link": "http://arxiv.org/abs/2612.23359",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Bond waists: excising obfuscated identity blocks from peaked circuits by two-sided matrix-product-operator absorption",
+      "abstract": "Peaked circuits are proposed as verifiable tests of quantum advantage: the designer knows the most likely output, which a quantum processor can find efficiently and a classical computer is believed unable to. BlueQubit's heuristic peaked circuits target noisy hardware. They take their peak from a shallow trained circuit, which on its own is classically tractable, and their depth from an inserted identity $U^\\dagger U$ disguised by hidden wire relabellings, angle sweeping and gate masking. Two-sided matrix-product-operator (MPO) absorption with greedy unswapping cancels one such identity when it is started at the identity's centre, but a single starting point is not expected to serve several identity blocks. We find that two-sided absorption of a block can pass through short-lived bond waists. At a waist the absorbed operator, in the wire order chosen by unswapping, is a wire permutation times gates on a few qubits. Because unswapping only relabels SWAP layers, the waist can be written back as gates, which gives a shorter circuit with the same output distribution. The block's permutation and a gate set covering it are read from the operator. Only the starting cut and hunt region come from a gate-level estimate. On one 48-qubit circuit with two identity blocks, after a gate-level step that removes inserted CZ couples, a waist of bond dimension 2 replaces 554 of 1294 two-qubit gates by 42 few-qubit factors, 37 of them single-qubit, and standard absorption then cancels the remaining block and returns the peak. An implementation, run without human intervention in the open Hardening Quantum Proof challenge, recovered the peak in each of three blind evaluations on withheld circuits of this class. Circuits of this class can be broken by this attack. Hardened peaked circuits are not ruled out, but future designs will need to account for bond-waist excision.",
+      "pubdate": "Mon, 14 Dec 2026 21:51:24 +0000",
+      "authors": "Alexey Galda, Bob Wold"
     },
     "4e33ccc2e25678f06f49e798e56aa5d7": {
       "id": "4e33ccc2e25678f06f49e798e56aa5d7",
       "link": "http://arxiv.org/abs/2612.23143",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
-    },
-    "db76f48836d3ab643fd7da7784bd8286": {
-      "id": "db76f48836d3ab643fd7da7784bd8286",
-      "link": "http://arxiv.org/abs/2612.22956",
-      "title": "Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets",
-      "abstract": "We show that an easy-axis impurity in a two-dimensional quantum critical Heisenberg magnet spontaneously breaks its $\\mathbb{Z}_2$ symmetry. We extend the endpoint bootstrap to include domain walls as external operators. Under conservative gap assumptions supported by fuzzy-sphere spectra, we prove that the lowest domain-wall operator is irrelevant. Additionally, we perform fuzzy-sphere and Monte Carlo simulations, which provide a consistent picture of spontaneous symmetry breaking. This provides an experimentally accessible example of spontaneous symmetry breaking by a single impurity in a quantum critical medium.",
-      "pubdate": "Mon, 14 Dec 2026 18:59:31 +0000",
-      "authors": "Meng Cheng, Jiechao Feng, Wei Li, Ian Moult, Gordon Rogelberg, Bo Wang, Taige Wang"
+      "title": "Delineating the intermediate phase in the J1-J2 triangular-lattice antiferromagnet with easy-plane anisotropy",
+      "abstract": "The nature of the intermediate phase between the $120^\\circ$ and stripe-ordered states in the spin-1/2 $J_1$-$J_2$ triangular-lattice Heisenberg antiferromagnet remains controversial. While several numerical studies have identified signatures of a U(1) Dirac spin liquid, recent large-scale density matrix renormalization group studies have found a lower-energy competing state with $120^\\circ$-like correlations and possible weak magnetic order. We investigate the evolution of the intermediate regime under easy-plane exchange anisotropy using symmetry-resolved exact diagonalization, variational wavefunctions, and perturbation theory. By tracking the low-energy spectrum from the Heisenberg to the XY limit, we find that this regime progressively narrows with increasing anisotropy, predominantly through the expansion of the stripe-ordered phase. The evolution of the low-energy excitations is quantitatively understood in terms of their distinct responses to anisotropy, governed by symmetry selection rules. From the overlaps of the exact eigenstates with the variational ground state and low-energy excitations of the U(1) Dirac spin liquid, we find that the spin-liquid characteristics remain robust throughout the intermediate regime, weakening appreciably only near the XY limit. We also examine the polarization-resolved dynamical spin structure factor. Our results identify the Heisenberg limit as the most favorable setting for the Dirac spin liquid and demonstrate that easy-plane anisotropy suppresses the regime exhibiting spin-liquid characteristics primarily by stabilizing stripe order rather than by undermining these characteristics. Although our finite-size results cannot distinguish whether the Dirac spin liquid is the true ground state or a proximate competing state, they indicate that, even in the latter scenario, it remains a strong competitor throughout the intermediate regime.",
+      "pubdate": "Mon, 14 Dec 2026 19:00:04 +0000",
+      "authors": "Zachary Touma, Zhengbang Zhou, Yong Baek Kim"
     },
     "73f18a26625c2a1542727da62f2dafa9": {
       "id": "73f18a26625c2a1542727da62f2dafa9",
       "link": "http://arxiv.org/abs/2612.22779",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
-    },
-    "161175bff8b3a4bac4ad51d5178004c9": {
-      "id": "161175bff8b3a4bac4ad51d5178004c9",
-      "link": "http://arxiv.org/abs/2612.22697",
-      "title": "Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths",
-      "abstract": "Solid-state emitters in waveguides can generate and manipulate individual photons for photonic quantum technologies, but their coupling to lattice vibrations reshapes the quantum state of the outgoing light. To predict this state, we develop a numerically exact tensor-network method that combines a time-bin matrix product representation of the waveguide density matrix with a uniform phonon process tensor. The method resolves the full outgoing state for single- and few-photon inputs and includes time-delayed optical feedback. We use the method to show how the phonon memory time governs both the enhancement of photon emission by delayed feedback and the scattering of few-photon pulses. In a mirror-terminated waveguide, constructive feedback selectively enhances the zero-phonon line when the round-trip delay exceeds the phonon memory time, increasing the photon indistinguishability from 0.81 to 0.90 at 4\\,K without filtering or added loss. For single-photon subtraction from Fock pulses with up to six photons, only the zero-phonon line couples coherently to the pulse, which lengthens the optimal pulse by about 11\\% at 4\\,K and 60\\% at 20\\,K. At 4\\,K, phonon sideband emission and excitation-induced dephasing leave a fidelity error of about 1\\% after pulse optimization, a floor that, unlike the phonon-free error, does not decrease with photon number. For few-photon pulses as short as the phonon memory time, the lattice can no longer follow the field, and the coupling renormalization largely disappears, while the phonon-induced fidelity error remains. The general framework provides a microscopic basis for designing solid-state photonic devices and assessing the errors they pass on to subsequent operations in a quantum circuit.",
-      "pubdate": "Mon, 14 Dec 2026 17:03:54 +0000",
-      "authors": "Matias Bundgaard-Nielsen, Jake Iles-Smith, Stephen Hughes"
-    },
-    "7b79f1cc3cd6a22505a5b5fa29dbe968": {
-      "id": "7b79f1cc3cd6a22505a5b5fa29dbe968",
-      "link": "http://arxiv.org/abs/2612.22653",
-      "title": "Entanglement-based inverse design of chiral topological phases",
-      "abstract": "Identifying microscopic Hamiltonians that realize a desired quantum phase is an inverse problem that becomes costly as the number of tunable parameters grows. We introduce a strategy for inverse designing chiral topological phases by targeting features of their low-lying entanglement spectrum via gradient-free optimization. We illustrate this approach for integer and fractional Chern insulators in an extended Haldane model, employing infinite density-matrix renormalization group calculations. Our work broadens quantum inverse design by turning ground-state entanglement into an objective for phase search.",
-      "pubdate": "Mon, 14 Dec 2026 16:41:12 +0000",
-      "authors": "Gad-David Weiss, André Grossi Fonseca, Taige Wang, Marin Soljačić"
-    },
-    "c5d8526e4d19ed5d8c7dc91089b714e1": {
-      "id": "c5d8526e4d19ed5d8c7dc91089b714e1",
-      "link": "http://arxiv.org/abs/2612.22400",
-      "title": "Lattice realization of the fermion-rotor model",
-      "abstract": "The fermion-rotor model is a simple $(1+1)$-dimensional toy model for monopole-fermion scattering, which was introduced by Polchinski as a continuum theory. Here, we construct a lattice description of the fermion-rotor model. We first show that the interaction term between fermions and a rotor can be mapped to the free fermion Hamiltonian with the Andreev reflection boundary condition, which preserves the axial symmetry. Using the previous lattice realization of Andreev reflection, we obtain the lattice fermion-rotor Hamiltonian. Moreover, we find an exactly conserved charge in the lattice model, corresponding to the combined $U(1)$ symmetry in the continuum theory. Real-time tensor-network simulations show that an incoming fermion produces an outgoing wavepacket with different flavor charges for $N_f=2$, and with fractional flavor charges for $N_f=3$ and $4$. Furthermore, the rotor-dressed propagator supports the interpretation of these excitations as twisted-sector states.",
-      "pubdate": "Mon, 14 Dec 2026 14:54:28 +0000",
-      "authors": "Lento Nagano, Atsushi Ueda, Fumika Suzuki, Koji Terashi, Aaron Chou"
-    },
-    "2f5af047d1e1db1548b6281762a8d629": {
-      "id": "2f5af047d1e1db1548b6281762a8d629",
-      "link": "http://arxiv.org/abs/2612.22328",
-      "title": "Transfer-Matrix Calculus for the One-Dimensional Many-Body Schrödinger Equation in the Continuum",
-      "abstract": "We present an efficient tensor network method for solving the many-body Schrödinger equation in the thermodynamic limit for particles in one dimension that interact through a general pair potential. The method is based on the gap-basis matrix product state (MPS), an ansatz in which we expand the wave function in an orthonormal basis of functions of the gaps between neighboring particles and describe the entanglement between the gaps with an infinite MPS (iMPS). With the transfer-matrix calculus that we developed recently, the energy, the correlations, and the excitations follow from the Laplace transform of the transfer matrix, and the standard iMPS algorithms apply directly to this ansatz. Our approach yields ground-state energies, correlation functions, excitation spectra, and real-frequency dynamical structure factors without analytic continuation. For contact and inverse-square interactions, the results reproduce the exact solutions with high accuracy, and for the Coulomb interaction they agree with quantum Monte Carlo results.",
-      "pubdate": "Mon, 14 Dec 2026 14:19:43 +0000",
-      "authors": "Qi Yang, Philippe Corboz"
-    },
-    "875a0de57e0b6d90bca66481bbc357c0": {
-      "id": "875a0de57e0b6d90bca66481bbc357c0",
-      "link": "http://arxiv.org/abs/2612.21826",
-      "title": "Reading out topology from an infinitely hot chain",
-      "abstract": "At infinite temperature a many-body system has no structure left, and ground-state signatures of topology are gone. We show that one local measurement brings topology back. A particle found on one site of an infinitely hot Su-Schrieffer-Heeger chain carries the winding number in its later motion: for free fermions its chiral displacement averages exactly to half the winding number, and, injected at the chain end, it stays bound to the edge only in the topological phase. With nearest-neighbour interactions, tensor-network simulations show that the bulk signal remains remarkably robust up to $V\\approx 2J$, although it is no longer quantized, while the edge memory persists for long times at weak coupling. We implement the protocol as a Floquet circuit of two-qubit gates, initialized from random bitstrings and requiring no state preparation. On a 16-qubit IBM quantum processor, we observe the bulk and edge signatures of the SSH topology, both with and without interactions. Beyond the static limit, increasing the Floquet time step drives the circuit into anomalous Floquet phases supporting both zero- and $π$-quasienergy edge modes. By measuring the chiral displacement for two different orderings of the gate layers, we resolve the winding numbers of both quasienergy gaps and experimentally distinguish phases that have no static counterpart.",
-      "pubdate": "Mon, 14 Dec 2026 09:23:58 +0000",
-      "authors": "Cătălin Paşcu Moca, Bogdan Ostahie, Balázs Dóra"
-    },
-    "362424e6f725b5294932848c2388bada": {
-      "id": "362424e6f725b5294932848c2388bada",
-      "link": "http://arxiv.org/abs/2612.21762",
-      "title": "Interaction-complete hierarchies of equations of motion for strongly correlated dissipative quantum impurities",
-      "abstract": "Simulating open quantum impurities with strong local interactions and dissipation remains challenging when non-Markovian baths require accurate continuum representations. We introduce closures of the cumulant equation-of-motion hierarchy, which we call the interaction-complete (IC) levels, that keep every on-site two-body term and discard only impurity-bath hopping terms, unlike density-matrix coupled cluster, which breaks down in such baths. Every IC level finds a physical, stable stationary state from weak to very strong interaction, with and without loss, and converges systematically to exact and tensor-network benchmarks with an intrinsic error estimate. Orbital-basis pruning retains less than one percent of the unknowns while preserving interaction completeness. Applied to a Hubbard impurity with pair loss, the IC levels resolve the resonance at the chemical potential across the loss-driven crossover and its time-resolved spectra after sudden loss quenches.",
-      "pubdate": "Mon, 14 Dec 2026 08:34:21 +0000",
-      "authors": "Thomas Blommel, Vojtech Vlcek"
-    },
-    "ebdf61455c3fedb9e31ca8957e637950": {
-      "id": "ebdf61455c3fedb9e31ca8957e637950",
-      "link": "http://arxiv.org/abs/2612.21263",
-      "title": "Fractional Hall drag and counterpropagating edge modes in reverse-flux composite fermion states of lattice bosons",
-      "abstract": "Composite fermion (CF) theories have successfully described a rich family of fractional quantum Hall states in continuum Landau levels, yet realizing multicomponent CF states on lattices at high band fillings remains challenging. Here we show that a chiral triangular lattice of hard-core bosons with shared onsite repulsion stabilizes the entire SU($N$) reverse-flux CF series at $ν=N/(N-1)$ for $N=2, 3, 4$. While $N=2$ recovers the symmetry-protected bosonic integer quantum Hall benchmark, the $N>2$ states exhibit a striking reverse-flux transport signature: a negative diagonal Hall response accompanied by a positive fractional drag. Using exact diagonalization and density-matrix renormalization group calculations, we establish the topological order through quantized torus degeneracies, component-resolved Berry curvatures, and cylinder charge pumping. Furthermore, particle entanglement spectra reveal exact SU($N$) multiplet structures with momentum- and composition-resolved level counts matching those of projected CF trial states below common entanglement gaps, supported by substantial finite-size subspace fidelities. Real-space momentum-resolved entanglement spectra directly visualize the predicted $(1,N-1)$ counterpropagating edge structure and the predicted counting of mixed charge--neutral excitations. These results bridge continuum reverse-flux CF constructions and zero-external-field lattice models, establishing a programmable platform for multicomponent fractional topology.",
-      "pubdate": "Mon, 14 Dec 2026 00:17:02 +0000",
-      "authors": "Tian-Sheng Zeng"
-    },
-    "6a859aaa8fd382950b092f2a61e640eb": {
-      "id": "6a859aaa8fd382950b092f2a61e640eb",
-      "link": "http://arxiv.org/abs/2612.21194",
-      "title": "Hamiltonian-Aware Layout Optimization for 2D-to-1D DMRG Mappings",
-      "abstract": "Simulating two-dimensional quantum lattices with matrix product states requires mapping them onto a one-dimensional chain, and the chosen ordering largely decides the cost of the calculation. Existing layouts are either purely geometric, and thus blind to the couplings, or require a preliminary calculation of the state. We introduce a Hamiltonian-aware layout, obtained by weighting the extension of each Pauli string of the Hamiltonian by its coefficient, which is optimized at negligible cost before any state calculation. It adapts automatically to anisotropy and, crucially, to every realization of quenched disorder: on random-bond triangular-lattice cylinders at strong disorder it reaches, at bond dimension $χ=100$, lower energies than all previously known layouts do at $χ=200$, therefore saving considerable time and memory. Extending the search to entangling Clifford circuits compresses the Hamiltonian further but it makes its ground state harder to represent. \\as{We therefore conclude that operator compression is not state compression: the Hamiltonian should choose the ordering, and the state the entangling transformation.",
-      "pubdate": "Sun, 13 Dec 2026 22:00:19 +0000",
-      "authors": "Jonnathan Pineda-Jiménez, Antonello Scardicchio, Mario Collura"
-    },
-    "b1675c4c2b892133321327a923af8af6": {
-      "id": "b1675c4c2b892133321327a923af8af6",
-      "link": "http://arxiv.org/abs/2612.20993",
-      "title": "The pion decay constant in the two-flavor Schwinger model from matrix product states",
-      "abstract": "We present a determination of the pion decay constant in the two-flavor Schwinger model using matrix product states. We compute the vacuum-to-pion axial-current matrix element directly, with a systematic uncertainty budget accounting for finite bond dimension, finite volume, lattice spacing, and the chiral extrapolation. We obtain the chiral-limit value $F_π=0.3991(41)$ with approximately 1% precision, consistent with the sine-Gordon prediction and the current algebra bound $F_π\\leq1/\\sqrt{2π}$. The pion mass and renormalized condensate also reproduce analytic predictions. By contrast, the Gell-Mann-Oakes-Renner ratio yields $F_{\\rm GMOR}=0.447(20)$. Spectral sum rules explain this difference through contributions from states other than the pion, which remain relevant in the chiral limit. Our results demonstrate controlled, percent-level Hamiltonian calculations of hadronic matrix elements and provide benchmarks for future quantum simulations.",
-      "pubdate": "Sun, 13 Dec 2026 17:37:21 +0000",
-      "authors": "João Barata, Andreas Jüttner, Joseph Moscoso, Enrique Rico"
-    },
-    "8906fa1c67b7a7a871d2fe3b6b3094ca": {
-      "id": "8906fa1c67b7a7a871d2fe3b6b3094ca",
-      "link": "http://arxiv.org/abs/2612.20597",
-      "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform",
-      "abstract": "Under the variable-count form of Weak \\#ETH, we prove that the exact quantum Fourier transform (QFT) on $n$ qubits requires $Ω(n\\sqrt{\\log n})$ two-qubit gates. This counting hypothesis follows from the decision version of Weak ETH. The bound holds for arbitrary two-qubit gates, free one-qubit gates, unrestricted connectivity and any number of clean ancillas. With unit-cost exact rotations, our lower bound and Zhou's upper bound give an optimal total gate count of $n(\\log n)^{1/2+o(1)}$. Thus the optimal exponent of $\\log n$ is $1/2$. We apply OpenAI's geometric methods in the asymptotic spectrum of tensors. Using three copies of a QFT tensor network, we realize every cyclic shift of $\\lfloor n/2\\rfloor$ bits by varying the tensor entries while keeping the wiring fixed. Our extension of the uniform destinations lemma allows the number of equally likely destinations to vary with the input bit. Under Weak \\#ETH, this gives a direct sum lower bound for joint circuits. Transforms of orders $N_i$ together require $Ω(\\sum_i d_i\\sqrt{\\log d_i})$ two-qubit gates, where $d_i=\\lceil\\log_2 N_i\\rceil$. The orders may share factors and gates may connect different registers. For the transform obtained by omitting rotations below $2π/2^L$, we prove a conditional lower bound of $Ω(n\\sqrt{\\log L})$ two-qubit gates for exact synthesis and construct circuits of size $O_δ(n(1+\\log L)^{1/2+δ})$ for every fixed $δ>0$. For planar circuit graphs we prove a tight, unconditional bound of $Θ(nL)$ for $2\\le L\\le n$, including the full QFT at $L=n$, by expressing each cut rank in terms of a maximum matching.",
-      "pubdate": "Sun, 13 Dec 2026 09:49:47 +0000",
-      "authors": "Ziyuan Dong, Xiang Fan"
-    },
-    "451e6d4a83c6e931f07806f8b787ca20": {
-      "id": "451e6d4a83c6e931f07806f8b787ca20",
-      "link": "http://arxiv.org/abs/2612.20433",
-      "title": "MagicQ: a C++ library for studying quantum magic in pure and mixed many-body states",
-      "abstract": "We present MagicQ, a CPU-optimized open-source C++17 library for studying quantum magic, or nonstabilizerness, in pure and mixed many-body states. Its central dense algorithm uses Hermiticity to pair conjugate entries, reducing transform work, and accumulates Pauli moments family by family without storing the full Pauli spectrum. Together with matrix-product methods for long chains, it enables the study of stabilizer Rényi entropies and mixed-state magic witnesses in many-body ground states, dynamics and noisy subsystems.",
-      "pubdate": "Sun, 13 Dec 2026 05:07:56 +0000",
-      "authors": "Han-Ze Li, Xianquan Yan, Yu-Jun Zhao, Yi-Rui Zhang, Shuo Liu, Ching Hua Lee, Jian-Xin Zhong"
+      "title": "The half-charge rule: stable and extensive ergotropy storage in an array of quantum emitters",
+      "abstract": "A quantum battery must retain stable extractable work. We show that a battery made of waveguide-coupled emitters can store stable ergotropy after collective decay due to relaxation on bound states in the continuum. For factorized initial states, full charging leads to total discharge, while half charging is optimal, with large arrays retaining nearly all their initial energy. Tensor network simulations show that, although propagation delays trap part of the energy in the field, this rule survives for staggered excitation patterns, providing a design principle for long-lived quantum batteries.",
+      "pubdate": "Mon, 14 Dec 2026 17:46:42 +0000",
+      "authors": "Rosa Lucia Capurso, Giuseppe Magnifico, Maria Maffei, Davide Rossini, Paolo Facchi, Francesco V. Pepe"
     },
     "7ac6ff9967b6dd4a0748044e40535c2e": {
       "id": "7ac6ff9967b6dd4a0748044e40535c2e",
       "link": "http://arxiv.org/abs/2612.19710",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data",
+      "abstract": "Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired methods such as matrix product states (MPS) are emerging as compressors for such data, but the existing MPS encodings inherit a restrictive geometry from their origin in quantum physics, typically requiring power-of-two dimensions. Real measurements rarely have such dimensions and must be padded before they can be compressed this way, which wastes much of what the method saves. Here we overcome this restriction and introduce the Generalized Hierarchical Block Encoding (G-HBE), which factorizes each axis into primes and assembles a balanced hierarchy of blocks, mapping an array of any shape and any number of axes onto an MPS. We benchmark it on 2D, 3D and 4D magnetic resonance data against classical compressors. Compressing a four-dimensional fMRI image as a single tensor reaches compression ratio 21.6 at matched image quality, against 3.1 when the same block is compressed volume by volume, and the gain grows with each axis kept whole. G-HBE passes zfp on all three datasets and SZ3 on the four-dimensional series, while trailing JPEG 2000 in two dimensions and TTHRESH in three and four, at compression ratio 100 by 0.09 in structural similarity in three dimensions and by 0.05 in four, so that the gap nearly halves with the added axis. Quantum-inspired compression therefore becomes available to data of any shape with G-HBE, and the advantage grows with every axis that is in the data.",
+      "pubdate": "Sat, 12 Dec 2026 06:54:13 +0000",
+      "authors": "Max G. Richter, Myron Theocharakis, Alan Piovesana, Aaron Sander"
     },
     "ba21572e2be7a92dc31eb231b7a70145": {
       "id": "ba21572e2be7a92dc31eb231b7a70145",
       "link": "http://arxiv.org/abs/2612.19526",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Full diagonalization scheme for correlated quantum systems based on cluster-projected matrix product state with tree network",
+      "abstract": "We develop a scheme for approximate full-spectrum diagonalization of quantum many-body Hamiltonians on $N$-site systems with local Hilbert-space dimension $d$, based on cluster-projected matrix product states (CPMPS) arranged in a tree tensor network. The Hilbert space is grown hierarchically by adding one site at a time and progressively partitioned into branches. At each branching step, eigenstates with nearby energies are preferentially grouped into the same branch, as they are expected to be more strongly mixed by newly introduced local interactions. This branching scheme keeps the dimension of each subspace bounded by a prescribed bond dimension $D$, limiting each subsequent diagonalization to matrices of dimension at most $dD$. The resulting memory and computational costs scale as $O(NdD^2)$ and $O(d^N D^2)$, substantially reducing those of conventional dense diagonalization, $O(d^{2N})$ and $O(d^{3N})$. We demonstrate the method for a 30-site spin-$1/2$ Heisenberg chain, with a Hilbert-space dimension of $2^{30}\\approx 10^9$. Through a controlled scaling analysis in $\\log D$, we obtain the full profile of the many-body density of states and access real-time dynamics at arbitrarily long times, enabling us to characterize the underlying spectral correlations.",
+      "pubdate": "Sat, 12 Dec 2026 00:56:59 +0000",
+      "authors": "Hidehiro Saito, Chisa Hotta"
     },
     "a1bed6a54e53be76ec011e8be20ed5fb": {
       "id": "a1bed6a54e53be76ec011e8be20ed5fb",
       "link": "http://arxiv.org/abs/2612.19258",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Finite-size corrections to the quantum approximate optimization algorithm on arbitrary order spin glasses",
+      "abstract": "Spin glasses are a central testbed for understanding the performance of the Quantum Approximate Optimization Algorithm (QAOA). Recently, a spin-boson mapping made the algorithm's performance computable in the thermodynamic (infinite-size) limit at high depth. Here we extend this analysis to large but finite system sizes $n$ by expanding the QAOA energy density in powers of $1/n$ to arbitrary order. This expansion rests on the observation that overlaps of spin configurations between any pair of times in the QAOA evolution concentrate in the thermodynamic limit, with their fluctuations determining the finite-size performance. Combining the expansion with a matrix product state (MPS) simulation of the spin-boson system, we compute the leading $1/n$ correction for pure $q$-spin models with $2\\le q\\le8$ through depth $p=40$, corrections up to order $1/n^4$ for the Sherrington--Kirkpatrick (SK) model ($q=2$) through $p=9$, and the exact finite-size energy density at $p=1$ for any spin glass. We find that finite-size effects become much stronger at higher spin order than at lower spin order. Statevector simulations up to $n=30$ confirm the corrected predictions for SK, whereas for higher spin orders the leading-order prediction fails already at shallow depths. In every case we examine, the finite-size energy density is lower than its thermodynamic value even though higher-order coefficients have mixed signs. We conjecture that, at fixed depth and with angles optimized in the thermodynamic limit, finite-size QAOA energy is always below its infinite-size limit.",
+      "pubdate": "Fri, 11 Dec 2026 19:00:05 +0000",
+      "authors": "Abid Khan, Sami Boulebnane, Jeffrey Larson, Ruslan Shaydulin"
     },
     "075486acc352af92a37cdd8ad4a33e8d": {
       "id": "075486acc352af92a37cdd8ad4a33e8d",
       "link": "http://arxiv.org/abs/2612.19248",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
-    },
-    "17a4161bf91bb55a5513866c4db4ffb2": {
-      "id": "17a4161bf91bb55a5513866c4db4ffb2",
-      "link": "http://arxiv.org/abs/2612.19084",
-      "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
-      "abstract": "Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which outputs they can recover. This survey develops a mathematical account of these choices, emphasizing three-dimensional geometry while connecting Euclidean point clouds to group signals and fields on manifolds. We organize the subject around feature representations, equivariant operators, and readout maps, and use this organization to relate invariant and scalar--vector networks, irreducible and Cartesian tensor networks, group convolutions, local frames, geometric algebras, and implicit directional fields. Throughout, we distinguish equivalent coordinate realizations from restricted operator families, exact continuous constructions from their discretizations, and equivariant outputs from additional physical properties such as conservativity. Low-order decompositions and symmetric configurations expose differences that architectural names can obscure. A common account of angular bandwidth, multiplicity, body order, output size, and numerical error then supplies conditions for meaningful comparisons of expressivity and computational cost. Elementary defect bounds and a reproducible quadrature study illustrate how finite implementations depart from continuous equivariance. The aim is to make the mathematics sufficiently explicit to guide implementation without identifying equivariance alone with information preservation, universality, or efficiency.",
-      "pubdate": "Wed, 04 Nov 2026 14:24:39 +0000",
-      "authors": "Mingzhe Xuan"
+      "title": "Tensor Network Methods for Excited States: From Vibrations to Electrons",
+      "abstract": "Computing individual excited states provides direct access to energies and wavefunctions needed to interpret molecular spectra but targeting these states remains challenging in regions with a high density of states. In this Perspective, we discuss tensor network methods for directly computing discrete vibrational, vibronic, and electronic excited states. We compare approaches based on modifications of variational ground-state optimization with adaptations of matrix-vector eigensolvers, emphasizing their capabilities, limitations, and common underlying principles. In particular, we discuss how approximate shift-and-invert transformations combined with subspace methods enable the direct computation of all excited states in a targeted energy window. Using one common eigensolver implementation, we illustrate these approaches with applications to molecular vibrations, vibronic states, and electronic excited-state potential energy curves. We also compare current state-of-the art tensor network eigensolvers, particularly FEAST and inexact Lanczos, propose extensions, and highlight common design philosophies. Finally, we discuss remaining difficulties and outline opportunities to address remaining central challenges of computing excited tensor network states.",
+      "pubdate": "Fri, 11 Dec 2026 19:00:01 +0000",
+      "authors": "Brieuc Le Dé, Julian Stetzler, Madhumita Rano, Henrik R. Larsson"
     }
   }
 }
