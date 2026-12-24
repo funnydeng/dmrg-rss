@@ -1,56 +1,156 @@
-2026-12-23 18:49:05,172 [INFO] === DMRG RSS Application Initialized ===
-2026-12-23 18:49:05,173 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
-2026-12-23 18:49:05,173 [INFO] All application components initialized successfully
-2026-12-23 18:49:05,173 [INFO] === DMRG RSS Full Sync Started ===
-2026-12-23 18:49:05,173 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
-2026-12-23 18:49:06,676 [INFO] Successfully fetched page, size: 441743 bytes
-2026-12-23 18:49:07,031 [INFO] Found 1736 bold tags to check
-2026-12-23 18:49:07,034 [INFO] Processed 200 bold tags, found 192 arXiv links so far
-2026-12-23 18:49:07,038 [INFO] Processed 400 bold tags, found 392 arXiv links so far
-2026-12-23 18:49:07,041 [INFO] Processed 600 bold tags, found 592 arXiv links so far
-2026-12-23 18:49:07,044 [INFO] Processed 800 bold tags, found 792 arXiv links so far
-2026-12-23 18:49:07,047 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
-2026-12-23 18:49:07,050 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
-2026-12-23 18:49:07,054 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
-2026-12-23 18:49:07,057 [INFO] Processed 1600 bold tags, found 1592 arXiv links so far
-2026-12-23 18:49:07,059 [INFO] Total arXiv entries found: 1727
-2026-12-23 18:49:07,061 [INFO] Source page detected as year 2026
-2026-12-23 18:49:07,087 [INFO] Loaded 1710 entries from cache: docs/entries26.json (last updated: 2026-12-23T05:21:44.614576+00:00)
-2026-12-23 18:49:07,088 [INFO] DMRG page entries: 1726
-2026-12-23 18:49:07,088 [INFO] JSON cache entries: 1710
-2026-12-23 18:49:07,091 [INFO] Entries analysis: 1710 complete, 16 need fetching
-2026-12-23 18:49:07,091 [INFO] Fetching arXiv batch 1 (16 ids, attempt 1)
-2026-12-23 18:49:07,494 [INFO] arXiv batch fetch: 16/16 papers retrieved
-2026-12-23 18:49:07,494 [INFO] Final sync result: 1726 total entries
-2026-12-23 18:49:07,494 [INFO] - 1710 existing complete entries
-2026-12-23 18:49:07,494 [INFO] - 16 newly fetched/updated entries
-2026-12-23 18:49:07,523 [INFO] Saved 1726 entries to cache: docs/entries26.json
-2026-12-23 18:49:07,532 [INFO] Generating RSS with 1726 entries (newest first)
-2026-12-23 18:49:09,711 [INFO] Entry 1 date: Mon, 21 Dec 2026 18:59:22
-2026-12-23 18:49:09,713 [INFO] Entry 2 date: Mon, 21 Dec 2026 17:58:50
-2026-12-23 18:49:09,714 [INFO] Entry 3 date: Mon, 21 Dec 2026 16:18:21
-2026-12-23 18:49:12,475 [INFO] RSS successfully written to docs/condmat26.xml
-2026-12-23 18:49:12,475 [INFO] File size: 4566974 bytes, entries added: 1726
-2026-12-23 18:49:12,475 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-23 18:49:12,489 [INFO] Generating RSS with 1726 entries (newest first)
-2026-12-23 18:49:14,707 [INFO] Entry 1 date: Mon, 21 Dec 2026 18:59:22
-2026-12-23 18:49:14,709 [INFO] Entry 2 date: Mon, 21 Dec 2026 17:58:50
-2026-12-23 18:49:14,710 [INFO] Entry 3 date: Mon, 21 Dec 2026 16:18:21
-2026-12-23 18:49:17,446 [INFO] RSS successfully written to docs/condmat.xml
-2026-12-23 18:49:17,446 [INFO] File size: 4566970 bytes, entries added: 1726
-2026-12-23 18:49:17,446 [INFO] RSS entries are ordered from newest to oldest publication date
-2026-12-23 18:49:17,452 [INFO] Generating HTML with 1726 entries
-2026-12-23 18:49:17,461 [INFO] Sorted 1726 entries by publication date for HTML display
-2026-12-23 18:49:22,381 [INFO] HTML successfully written to docs/condmat26.html (7321653 bytes, RSS link: condmat26.xml)
-2026-12-23 18:49:22,400 [INFO] HTML successfully written to docs/condmat.html (7321651 bytes, RSS link: condmat.xml)
-2026-12-23 18:49:22,400 [INFO] HTML entries processed: 1726 (with LaTeX rendering)
-2026-12-23 18:49:22,403 [INFO] === Sync Statistics ===
-2026-12-23 18:49:22,403 [INFO] Total execution time: 17.23 seconds
-2026-12-23 18:49:22,403 [INFO] Archive year: 2026
-2026-12-23 18:49:22,403 [INFO] Total entries: 1726
-2026-12-23 18:49:22,404 [INFO] Cache entries: 1726
-2026-12-23 18:49:22,404 [INFO] === Full Sync Complete ===
-2026-12-23 18:49:22,404 [INFO] Generated versioned files:
-2026-12-23 18:49:22,404 [INFO]   RSS: docs/condmat26.xml
-2026-12-23 18:49:22,404 [INFO]   HTML: docs/condmat26.html
-2026-12-23 18:49:22,404 [INFO]   Cache: docs/entries26.json
+2026-12-24 05:27:07,152 [INFO] === DMRG RSS Application Initialized ===
+2026-12-24 05:27:07,152 [INFO] HTTP session initialized with User-Agent: dmrg-rss-fullsync/1.4
+2026-12-24 05:27:07,152 [INFO] All application components initialized successfully
+2026-12-24 05:27:07,152 [INFO] === DMRG RSS Full Sync Started ===
+2026-12-24 05:27:07,152 [INFO] Fetching page: http://quattro.phys.sci.kobe-u.ac.jp/dmrg/condmat.html
+2026-12-24 05:27:08,337 [INFO] Successfully fetched page, size: 444905 bytes
+2026-12-24 05:27:08,550 [INFO] Found 1748 bold tags to check
+2026-12-24 05:27:08,553 [INFO] Processed 200 bold tags, found 192 arXiv links so far
+2026-12-24 05:27:08,554 [INFO] Processed 400 bold tags, found 392 arXiv links so far
+2026-12-24 05:27:08,556 [INFO] Processed 600 bold tags, found 592 arXiv links so far
+2026-12-24 05:27:08,558 [INFO] Processed 800 bold tags, found 792 arXiv links so far
+2026-12-24 05:27:08,560 [INFO] Processed 1000 bold tags, found 992 arXiv links so far
+2026-12-24 05:27:08,561 [INFO] Processed 1200 bold tags, found 1192 arXiv links so far
+2026-12-24 05:27:08,563 [INFO] Processed 1400 bold tags, found 1392 arXiv links so far
+2026-12-24 05:27:08,565 [INFO] Processed 1600 bold tags, found 1592 arXiv links so far
+2026-12-24 05:27:08,566 [INFO] Total arXiv entries found: 1739
+2026-12-24 05:27:08,568 [INFO] Source page detected as year 2026
+2026-12-24 05:27:08,585 [INFO] Loaded 1726 entries from cache: docs/entries26.json (last updated: 2026-12-23T18:49:07.494941+00:00)
+2026-12-24 05:27:08,585 [INFO] DMRG page entries: 1738
+2026-12-24 05:27:08,586 [INFO] JSON cache entries: 1726
+2026-12-24 05:27:08,587 [INFO] Entries analysis: 1726 complete, 12 need fetching
+2026-12-24 05:27:08,587 [INFO] Fetching arXiv batch 1 (12 ids, attempt 1)
+2026-12-24 05:27:28,725 [WARNING] arXiv batch request failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20); retrying in 3s
+2026-12-24 05:27:31,725 [INFO] Fetching arXiv batch 1 (12 ids, attempt 2)
+2026-12-24 05:27:40,067 [WARNING] arXiv batch request failed: arXiv API returned 429 (rate limited); retrying in 6s
+2026-12-24 05:27:46,067 [INFO] Fetching arXiv batch 1 (12 ids, attempt 3)
+2026-12-24 05:28:06,070 [WARNING] arXiv batch request failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20); retrying in 12s
+2026-12-24 05:28:18,070 [INFO] arXiv batch fetch: 0/12 papers retrieved
+2026-12-24 05:28:18,071 [INFO] Fetching details individually [1/12]: http://arxiv.org/abs/2612.37741
+2026-12-24 05:28:18,071 [INFO] Fetching arXiv details (attempt 1): 2612.37741
+2026-12-24 05:28:38,121 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.37741: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:28:41,121 [INFO] Fetching arXiv details (attempt 2): 2612.37741
+2026-12-24 05:29:01,199 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.37741: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:29:07,200 [INFO] Fetching arXiv details (attempt 3): 2612.37741
+2026-12-24 05:29:07,323 [INFO] Successfully fetched details for 2612.37741: 'Symmetry-Enhanced Detection of Entanglement in Qua...'
+2026-12-24 05:29:10,323 [INFO] Fetching details individually [2/12]: http://arxiv.org/abs/2612.37652
+2026-12-24 05:29:10,324 [INFO] Fetching arXiv details (attempt 1): 2612.37652
+2026-12-24 05:29:25,838 [INFO] Successfully fetched details for 2612.37652: 'Isentropic doping as a cooling resource for Fermi-...'
+2026-12-24 05:29:28,838 [INFO] Fetching details individually [3/12]: http://arxiv.org/abs/2612.37465
+2026-12-24 05:29:28,838 [INFO] Fetching arXiv details (attempt 1): 2612.37465
+2026-12-24 05:29:48,860 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.37465: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:29:51,860 [INFO] Fetching arXiv details (attempt 2): 2612.37465
+2026-12-24 05:30:11,936 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.37465: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:30:17,936 [INFO] Fetching arXiv details (attempt 3): 2612.37465
+2026-12-24 05:30:30,891 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.37465: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:30,891 [ERROR] All attempts failed for http://arxiv.org/abs/2612.37465
+2026-12-24 05:30:33,891 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.37465; will retry next run
+2026-12-24 05:30:33,891 [INFO] Fetching details individually [4/12]: http://arxiv.org/abs/2612.37277
+2026-12-24 05:30:33,891 [INFO] Fetching arXiv details (attempt 1): 2612.37277
+2026-12-24 05:30:33,999 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.37277: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:36,999 [INFO] Fetching arXiv details (attempt 2): 2612.37277
+2026-12-24 05:30:37,107 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.37277: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:43,107 [INFO] Fetching arXiv details (attempt 3): 2612.37277
+2026-12-24 05:30:43,234 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.37277: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:43,234 [ERROR] All attempts failed for http://arxiv.org/abs/2612.37277
+2026-12-24 05:30:46,234 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.37277; will retry next run
+2026-12-24 05:30:46,234 [INFO] Fetching details individually [5/12]: http://arxiv.org/abs/2612.37193
+2026-12-24 05:30:46,234 [INFO] Fetching arXiv details (attempt 1): 2612.37193
+2026-12-24 05:30:46,343 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.37193: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:49,343 [INFO] Fetching arXiv details (attempt 2): 2612.37193
+2026-12-24 05:30:49,449 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.37193: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:55,450 [INFO] Fetching arXiv details (attempt 3): 2612.37193
+2026-12-24 05:30:55,578 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.37193: arXiv API returned 429 (rate limited)
+2026-12-24 05:30:55,578 [ERROR] All attempts failed for http://arxiv.org/abs/2612.37193
+2026-12-24 05:30:58,578 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.37193; will retry next run
+2026-12-24 05:30:58,578 [INFO] Fetching details individually [6/12]: http://arxiv.org/abs/2612.36956
+2026-12-24 05:30:58,578 [INFO] Fetching arXiv details (attempt 1): 2612.36956
+2026-12-24 05:30:58,682 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.36956: arXiv API returned 429 (rate limited)
+2026-12-24 05:31:01,682 [INFO] Fetching arXiv details (attempt 2): 2612.36956
+2026-12-24 05:31:01,811 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.36956: arXiv API returned 429 (rate limited)
+2026-12-24 05:31:07,811 [INFO] Fetching arXiv details (attempt 3): 2612.36956
+2026-12-24 05:31:27,833 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.36956: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:31:27,833 [ERROR] All attempts failed for http://arxiv.org/abs/2612.36956
+2026-12-24 05:31:30,833 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.36956; will retry next run
+2026-12-24 05:31:30,833 [INFO] Fetching details individually [7/12]: http://arxiv.org/abs/2612.36677
+2026-12-24 05:31:30,833 [INFO] Fetching arXiv details (attempt 1): 2612.36677
+2026-12-24 05:31:31,051 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.36677: arXiv API returned 429 (rate limited)
+2026-12-24 05:31:34,052 [INFO] Fetching arXiv details (attempt 2): 2612.36677
+2026-12-24 05:31:34,140 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.36677: arXiv API returned 429 (rate limited)
+2026-12-24 05:31:40,140 [INFO] Fetching arXiv details (attempt 3): 2612.36677
+2026-12-24 05:32:00,162 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.36677: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:32:00,162 [ERROR] All attempts failed for http://arxiv.org/abs/2612.36677
+2026-12-24 05:32:03,162 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.36677; will retry next run
+2026-12-24 05:32:03,162 [INFO] Fetching details individually [8/12]: http://arxiv.org/abs/2612.36491
+2026-12-24 05:32:03,162 [INFO] Fetching arXiv details (attempt 1): 2612.36491
+2026-12-24 05:32:03,314 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.36491: arXiv API returned 429 (rate limited)
+2026-12-24 05:32:06,314 [INFO] Fetching arXiv details (attempt 2): 2612.36491
+2026-12-24 05:32:26,318 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.36491: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:32:32,318 [INFO] Fetching arXiv details (attempt 3): 2612.36491
+2026-12-24 05:32:52,394 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.36491: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:32:52,394 [ERROR] All attempts failed for http://arxiv.org/abs/2612.36491
+2026-12-24 05:32:55,394 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.36491; will retry next run
+2026-12-24 05:32:55,394 [INFO] Fetching details individually [9/12]: http://arxiv.org/abs/2612.36218
+2026-12-24 05:32:55,394 [INFO] Fetching arXiv details (attempt 1): 2612.36218
+2026-12-24 05:32:55,551 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.36218: arXiv API returned 429 (rate limited)
+2026-12-24 05:32:58,551 [INFO] Fetching arXiv details (attempt 2): 2612.36218
+2026-12-24 05:33:18,576 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.36218: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:33:24,576 [INFO] Fetching arXiv details (attempt 3): 2612.36218
+2026-12-24 05:33:28,280 [INFO] Successfully fetched details for 2612.36218: 'Conditional Scale Invariance of a Haar-Random Quan...'
+2026-12-24 05:33:31,281 [INFO] Fetching details individually [10/12]: http://arxiv.org/abs/2612.35990
+2026-12-24 05:33:31,281 [INFO] Fetching arXiv details (attempt 1): 2612.35990
+2026-12-24 05:33:31,363 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.35990: arXiv API returned 429 (rate limited)
+2026-12-24 05:33:34,363 [INFO] Fetching arXiv details (attempt 2): 2612.35990
+2026-12-24 05:33:34,447 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.35990: arXiv API returned 429 (rate limited)
+2026-12-24 05:33:40,447 [INFO] Fetching arXiv details (attempt 3): 2612.35990
+2026-12-24 05:33:40,552 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.35990: arXiv API returned 429 (rate limited)
+2026-12-24 05:33:40,552 [ERROR] All attempts failed for http://arxiv.org/abs/2612.35990
+2026-12-24 05:33:43,552 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.35990; will retry next run
+2026-12-24 05:33:43,552 [INFO] Fetching details individually [11/12]: http://arxiv.org/abs/2612.35617
+2026-12-24 05:33:43,553 [INFO] Fetching arXiv details (attempt 1): 2612.35617
+2026-12-24 05:34:03,556 [WARNING] Attempt 1 failed for http://arxiv.org/abs/2612.35617: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:34:06,557 [INFO] Fetching arXiv details (attempt 2): 2612.35617
+2026-12-24 05:34:26,640 [WARNING] Attempt 2 failed for http://arxiv.org/abs/2612.35617: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)
+2026-12-24 05:34:32,641 [INFO] Fetching arXiv details (attempt 3): 2612.35617
+2026-12-24 05:34:45,046 [WARNING] Attempt 3 failed for http://arxiv.org/abs/2612.35617: arXiv API returned 429 (rate limited)
+2026-12-24 05:34:45,046 [ERROR] All attempts failed for http://arxiv.org/abs/2612.35617
+2026-12-24 05:34:48,047 [WARNING] Could not fetch complete metadata for http://arxiv.org/abs/2612.35617; will retry next run
+2026-12-24 05:34:48,047 [INFO] Fetching details individually [12/12]: http://arxiv.org/abs/2612.35598
+2026-12-24 05:34:48,047 [INFO] Fetching arXiv details (attempt 1): 2612.35598
+2026-12-24 05:35:03,565 [INFO] Successfully fetched details for 2612.35598: 'Quench dynamics of the particle number variance in...'
+2026-12-24 05:35:06,566 [INFO] Final sync result: 1738 total entries
+2026-12-24 05:35:06,566 [INFO] - 1726 existing complete entries
+2026-12-24 05:35:06,566 [INFO] - 12 newly fetched/updated entries
+2026-12-24 05:35:06,587 [INFO] Saved 1738 entries to cache: docs/entries26.json
+2026-12-24 05:35:06,588 [WARNING] RSS: skipping 8 entries with incomplete metadata
+2026-12-24 05:35:06,593 [INFO] Generating RSS with 1730 entries (newest first)
+2026-12-24 05:35:07,835 [INFO] Entry 1 date: Tue, 22 Dec 2026 18:59:02
+2026-12-24 05:35:07,836 [INFO] Entry 2 date: Tue, 22 Dec 2026 18:22:45
+2026-12-24 05:35:07,837 [INFO] Entry 3 date: Tue, 22 Dec 2026 03:39:34
+2026-12-24 05:35:09,368 [INFO] RSS successfully written to docs/condmat26.xml
+2026-12-24 05:35:09,368 [INFO] File size: 4579149 bytes, entries added: 1730
+2026-12-24 05:35:09,368 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-24 05:35:09,373 [WARNING] RSS: skipping 8 entries with incomplete metadata
+2026-12-24 05:35:09,378 [INFO] Generating RSS with 1730 entries (newest first)
+2026-12-24 05:35:10,650 [INFO] Entry 1 date: Tue, 22 Dec 2026 18:59:02
+2026-12-24 05:35:10,651 [INFO] Entry 2 date: Tue, 22 Dec 2026 18:22:45
+2026-12-24 05:35:10,652 [INFO] Entry 3 date: Tue, 22 Dec 2026 03:39:34
+2026-12-24 05:35:12,193 [INFO] RSS successfully written to docs/condmat.xml
+2026-12-24 05:35:12,193 [INFO] File size: 4579145 bytes, entries added: 1730
+2026-12-24 05:35:12,193 [INFO] RSS entries are ordered from newest to oldest publication date
+2026-12-24 05:35:12,198 [INFO] Generating HTML with 1738 entries
+2026-12-24 05:35:12,200 [WARNING] HTML generation using 1730 complete entries, skipping 8 incomplete entries
+2026-12-24 05:35:12,203 [INFO] Sorted 1730 entries by publication date for HTML display
+2026-12-24 05:35:14,967 [INFO] HTML successfully written to docs/condmat26.html (7339756 bytes, RSS link: condmat26.xml)
+2026-12-24 05:35:14,996 [INFO] HTML successfully written to docs/condmat.html (7339754 bytes, RSS link: condmat.xml)
+2026-12-24 05:35:14,996 [INFO] HTML entries processed: 1730 (with LaTeX rendering)
+2026-12-24 05:35:14,999 [INFO] === Sync Statistics ===
+2026-12-24 05:35:14,999 [INFO] Total execution time: 487.85 seconds
+2026-12-24 05:35:14,999 [INFO] Archive year: 2026
+2026-12-24 05:35:14,999 [INFO] Total entries: 1738
+2026-12-24 05:35:14,999 [INFO] Cache entries: 1738
+2026-12-24 05:35:14,999 [INFO] === Full Sync Complete ===
+2026-12-24 05:35:14,999 [INFO] Generated versioned files:
+2026-12-24 05:35:14,999 [INFO]   RSS: docs/condmat26.xml
+2026-12-24 05:35:14,999 [INFO]   HTML: docs/condmat26.html
+2026-12-24 05:35:14,999 [INFO]   Cache: docs/entries26.json
