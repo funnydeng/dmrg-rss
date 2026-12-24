@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-24T05:35:06.566659+00:00",
+  "last_updated": "2026-12-24T18:28:13.740994+00:00",
   "entries": {
+    "3f4695a0cd1635a69677a527219d2e57": {
+      "id": "3f4695a0cd1635a69677a527219d2e57",
+      "link": "http://arxiv.org/abs/2612.37741",
+      "title": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
+      "abstract": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter, we focus on ways to improve the QFI bounds on entanglement depth by imposing the symmetries that are known to be already present in the system, such as the $SU(2)$ symmetry or $U(1)$ symmetry. To certify entanglement depth at zero temperature, we consider QFI bounds for pure states carrying a definite representation of the symmetry. At wave vector $k=π$, the $SU(2)$-singlet bound on QFI density to detect depth-($L$+1) in spin-$1/2$ systems is reduced from the conventional result of $L$ to $(L+4)/3$, turning a depth-6 witness into a depth-12 witness in a representative example. Moreover the symmetry-informed bounds allow one to use a much wider range of a measured spectral function, where the small-$k$ region in which the spin response is weakest can provide large estimates on the material's entanglement depth. To certify entanglement depth at finite temperature, we further develop bounds for $SU(2)$-symmetric or $U(1)$-symmetric mixed-states. Applying the $U(1)$-constrained bound to the quasi-1D quantum magnet YbAlO$_3$ below its magnetic transition temperature, we certify a consecutive depth of 4 while the standard bound only certifies the trivial depth of 1.",
+      "pubdate": "Tue, 22 Dec 2026 18:59:02 +0000",
+      "authors": "Fei Yan, Andreas Weichselbaum, Lazar Kish, Igor Zaliznyak, Robert Konik"
+    },
+    "1482ed3281b3807c54ae7eeaf6980326": {
+      "id": "1482ed3281b3807c54ae7eeaf6980326",
+      "link": "http://arxiv.org/abs/2612.37652",
+      "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+      "abstract": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge. Because these systems are isolated, adiabatic manipulation conserves entropy rather than temperature. Here we show that isentropic doping itself provides a powerful cooling resource for Fermi-Hubbard quantum simulators. Using thermal tensor networks, we compute the entropy landscape of the doped Hubbard model, establishing a quantitative framework for predicting and optimising state preparation. At fixed temperature, entropy rises steeply upon doping. At fixed entropy, temperature therefore drops rapidly, reaching a minimum near $1/8$ doping. Stripe correlations there emerge at roughly the same entropy scale as strong antiferromagnetic correlations at half filling, which is already accessible experimentally. This doping-induced cooling persists across a broad range of interactions and next-nearest-neighbour hopping. We validate the isentropic picture experimentally using a lithium quantum gas microscope. The measured spin correlations across doping are described by a common entropy per particle, but not by a common temperature. Guided by this landscape, we implement a system--reservoir protocol that conserves particle number and entropy, which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
+      "pubdate": "Tue, 22 Dec 2026 18:22:45 +0000",
+      "authors": "Dai-Wei Qu, Liyang Qiu, Luca Muscarella, Sayantan Roy, Robin Groth, Andreas von Haaren, Titus Franz, Philipp M. Preiss, Immanuel Bloch, Jan von Delft"
+    },
+    "15ba0468fe108ba23204718ad3f4c28b": {
+      "id": "15ba0468fe108ba23204718ad3f4c28b",
+      "link": "http://arxiv.org/abs/2612.36218",
+      "title": "Conditional Scale Invariance of a Haar-Random Quantum State",
+      "abstract": "We prove that the post-measurement state of a Haar-random pure state is itself Haar-random on the reduced Hilbert space, independently of the subsystem measurement outcome. This quantum-state-level conditional scale invariance lifts the Born probability result of [Oh, arXiv:2602.19448] to the amplitude level, retaining phase information inaccessible to probability distributions alone. From this theorem, we derive three structural consequences. First, sequential conditioning defines a binary tree in which the states at each fixed depth are mutually independent Haar-random vectors. A single Haar-random state thus gives rise to a tree tensor network with independent branching probabilities and independent one-qubit leaf vectors. Second, the rescaled squared Schmidt coefficients of the conditional states obey the Marchenko--Pastur law in the limit of large subsystem dimensions at fixed aspect ratio. Third, the mean entanglement entropy within each conditional state obeys Page's formula at the remaining dimensions. These results suggest a renormalization-group interpretation in which conditioning preserves the form of the Haar measure as the system size decreases.",
+      "pubdate": "Tue, 22 Dec 2026 03:39:34 +0000",
+      "authors": "Sangchul Oh"
+    },
+    "d3ac4f37e9fa8af2fbc43f8bd9ae9332": {
+      "id": "d3ac4f37e9fa8af2fbc43f8bd9ae9332",
+      "link": "http://arxiv.org/abs/2612.35598",
+      "title": "Quench dynamics of the particle number variance in gapless one-dimensional systems",
+      "abstract": "We show that in a quantum one-dimensional gapless lattice model exposed to a global quantum quench the particle number variance (PNV) features a peculiar dynamical behavior. Although the quench dynamics always injects a finite energy into the system, the PNV can either increase or decrease after the quench, depending on the quench protocol parameters. This reveals a striking departure from the expected correspondence between particle number fluctuations and entanglement entropy, which is found to always grow linearly in time. Furthermore, we show that Luttinger liquid theory provides the appropriate hydrodynamic description of the dynamics of the PNV, which exhibits a crossover between an intermediate time regime where the PNV magnitude grows logarithmically and a long-time regime where it saturates to a value scaling logarithmically with the subsystem size. This indicates that thermalization is significantly slowed down and can only occur at much longer time scales. The effects are robust against variations of the filling factor and do not depend on whether the underlying lattice model is integrable or chaotic.",
+      "pubdate": "Mon, 21 Dec 2026 19:00:01 +0000",
+      "authors": "Giuliano Artale, Lorenzo Rossi, Fabrizio Dolcini"
+    },
     "4b9a31d0ed9aae9585ce898b140aaddf": {
       "id": "4b9a31d0ed9aae9585ce898b140aaddf",
       "link": "http://arxiv.org/abs/2612.35517",
@@ -13809,101 +13841,69 @@
       "pubdate": "Sat, 20 Dec 2025 17:24:57 +0000",
       "authors": "Lucas Arenstein, Michael Kastoryano"
     },
-    "3f4695a0cd1635a69677a527219d2e57": {
-      "id": "3f4695a0cd1635a69677a527219d2e57",
-      "link": "http://arxiv.org/abs/2612.37741",
-      "title": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
-      "abstract": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter, we focus on ways to improve the QFI bounds on entanglement depth by imposing the symmetries that are known to be already present in the system, such as the $SU(2)$ symmetry or $U(1)$ symmetry. To certify entanglement depth at zero temperature, we consider QFI bounds for pure states carrying a definite representation of the symmetry. At wave vector $k=π$, the $SU(2)$-singlet bound on QFI density to detect depth-($L$+1) in spin-$1/2$ systems is reduced from the conventional result of $L$ to $(L+4)/3$, turning a depth-6 witness into a depth-12 witness in a representative example. Moreover the symmetry-informed bounds allow one to use a much wider range of a measured spectral function, where the small-$k$ region in which the spin response is weakest can provide large estimates on the material's entanglement depth. To certify entanglement depth at finite temperature, we further develop bounds for $SU(2)$-symmetric or $U(1)$-symmetric mixed-states. Applying the $U(1)$-constrained bound to the quasi-1D quantum magnet YbAlO$_3$ below its magnetic transition temperature, we certify a consecutive depth of 4 while the standard bound only certifies the trivial depth of 1.",
-      "pubdate": "Tue, 22 Dec 2026 18:59:02 +0000",
-      "authors": "Fei Yan, Andreas Weichselbaum, Lazar Kish, Igor Zaliznyak, Robert Konik"
-    },
-    "1482ed3281b3807c54ae7eeaf6980326": {
-      "id": "1482ed3281b3807c54ae7eeaf6980326",
-      "link": "http://arxiv.org/abs/2612.37652",
-      "title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
-      "abstract": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge. Because these systems are isolated, adiabatic manipulation conserves entropy rather than temperature. Here we show that isentropic doping itself provides a powerful cooling resource for Fermi-Hubbard quantum simulators. Using thermal tensor networks, we compute the entropy landscape of the doped Hubbard model, establishing a quantitative framework for predicting and optimising state preparation. At fixed temperature, entropy rises steeply upon doping. At fixed entropy, temperature therefore drops rapidly, reaching a minimum near $1/8$ doping. Stripe correlations there emerge at roughly the same entropy scale as strong antiferromagnetic correlations at half filling, which is already accessible experimentally. This doping-induced cooling persists across a broad range of interactions and next-nearest-neighbour hopping. We validate the isentropic picture experimentally using a lithium quantum gas microscope. The measured spin correlations across doping are described by a common entropy per particle, but not by a common temperature. Guided by this landscape, we implement a system--reservoir protocol that conserves particle number and entropy, which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
-      "pubdate": "Tue, 22 Dec 2026 18:22:45 +0000",
-      "authors": "Dai-Wei Qu, Liyang Qiu, Luca Muscarella, Sayantan Roy, Robin Groth, Andreas von Haaren, Titus Franz, Philipp M. Preiss, Immanuel Bloch, Jan von Delft"
-    },
     "a7a738ebb3cf7ffdea37e6802ba7396d": {
       "id": "a7a738ebb3cf7ffdea37e6802ba7396d",
       "link": "http://arxiv.org/abs/2612.37465",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Subdiffusion and density profiles in folded XXZ and $t$-$J_z$ models on a chain",
+      "abstract": "Integrable models, such as the one-dimensional XXZ spin model and the $t$-model representing the fermionic Hubbard model in the $U \\to \\infty$ limit, in general exhibit anomalous (mostly ballistic) transport even at high temperatures. In a generic scenario, it is expected that the transport will be reduced from ballistic to diffusive when a finite integrability-breaking perturbation (IBP) is introduced. However, in some cases, the IBP can lead to a nonstandard diffusion. E.g., adding perturbation which retains the impenetrability of electrons in the $t$-model or preserves the number of the domain walls in the XXZ model in the easy-axis $Δ> 1$ regime turns the transport into a subdiffusive one. We numerically investigate such a scenario within the folded ($Δ\\to \\infty$) XXZ and $t$-$J_z$ models, calculating the evolution of the corresponding density profiles. We show that they reveal strong deviations from Gaussian profiles, expected for normal diffusion. In particular, in the perturbed folded model, the profile appears exponential which can be made compatible with subdiffusive dynamical spin conductivity.",
+      "pubdate": "Tue, 22 Dec 2026 16:52:03 +0000",
+      "authors": "S. Morys, J. Herbrych, M. Mierzejewski, P. Prelovšek"
     },
     "b32b4b1cd517afd97d82a54859d29c6f": {
       "id": "b32b4b1cd517afd97d82a54859d29c6f",
       "link": "http://arxiv.org/abs/2612.37277",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Newton standing on the shoulders of DMRG: quadratically convergent tensor network algorithms",
+      "abstract": "We construct a quadratically convergent algorithm for contracting two-dimensional tensor networks. At the heart of our method lies a natural fixed-point condition that characterizes the optimal boundary MPS approximation to the leading eigenvector of the transfer matrix, which we solve directly with Newton's method rather than a variational optimization. Its quadratic convergence leads to a fundamental speed-up when starting from a partially converged starting point compared to other algorithms such as iDMRG, VUMPS, CTMRG and Riemannian optimization. Our variant converges the full variational wavefunction to machine precision, yielding the same precision for energies as for all other observables. The main technical tool is the construction of a preconditioner that resolves two natural scales which set the convergence of the optimization problem: the inverse correlation length, and the gap between the smallest kept Schmidt coefficient and the largest discarded one.",
+      "pubdate": "Tue, 22 Dec 2026 15:21:58 +0000",
+      "authors": "Lander Burgelman, Luke Hodgkiss, Michael P. Zaletel, Jutho Haegeman, Frank Verstraete"
     },
     "2531944f4e1f94d595b3cda6739c463a": {
       "id": "2531944f4e1f94d595b3cda6739c463a",
       "link": "http://arxiv.org/abs/2612.37193",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Spin-density functional for alternating Heisenberg spin-chains",
+      "abstract": "Using the Density Matrix Renormalization Group (DMRG) procedure for the one-dimensional Heisenberg model, we obtain the ground-state energies for antiferromagnetic open chains with spins 1/2, 1, and 3/2 with alternating bond interactions. We propose an approximate analytical expression for the ground-state energy as a function of the dimerization parameter, which reproduces the DMRG data within the accuracy $1\\%$ for chains in the thermodynamic limit. Furthermore, by incorporating this function into Density Functional Theory (DFT) via a local-spin approximation (LSA) for the correlation energy, we derive a compact and analytical expression that yields good estimates for the ground-state energy of finite inhomogeneous chains. We also applied the functional to estimate the ground-state energy of an island of spin-1 surround by chains of spin-1/2. Our DMRG results for this highly inhomogeneous system support the functional approach.",
+      "pubdate": "Tue, 22 Dec 2026 14:41:05 +0000",
+      "authors": "Felipe D. Picoli, Rinaldo W. Montalvão, Valter L. Libero"
     },
     "ac818a77ed244185611ce5f3ff9124a5": {
       "id": "ac818a77ed244185611ce5f3ff9124a5",
       "link": "http://arxiv.org/abs/2612.36956",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators",
+      "abstract": "Photonic tensor train AI accelerators promise to reduce the energy demand and computation cost of inference for AI models. However, hardware non-idealities introduce errors that significantly deteriorate model accuracy when deployed on photonic accelerators, especially for large models. While errors can be partly mitigated by characterizing all non-idealities, this requires time- and cost-intensive calibration for each individual accelerator chip. We demonstrate a digital twin framework for training error-robust AI models in a hardware-aware way for zero-touch deployment, i.e., without individual chip calibration. For machine vision tasks assuming typical non-idealities, we demonstrate in simulation tensor train models corresponding to multilayer perceptrons with up to 1.3 million parameters deployed on photonic accelerators without any calibration. For Fashion-MNIST, 90% of simulated photonic chips achieve an accuracy within 2 percentage points of the corresponding model running on a digital computer.",
+      "pubdate": "Tue, 22 Dec 2026 12:54:26 +0000",
+      "authors": "Anferney Walther, Matěj Hejda, Thomas Van Vaerenbergh, Fabian Böhm"
     },
     "58f10857403e09b17f62212730666262": {
       "id": "58f10857403e09b17f62212730666262",
       "link": "http://arxiv.org/abs/2612.36677",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "GPU Infrastructure for Variational Monte Carlo of Tensor Network States",
+      "abstract": "We develop a set of Python-level programming practices that substantially improve the GPU efficiency of variational Monte Carlo (VMC) calculations for tensor network states (TNS). We further show how AI agents can assist in translating and optimizing these implementations in CUDA C++. Compared with previously reported calculations, the resulting implementations reduce the wall time per update by factors of 8.8 and 8.1 for the ground-state optimization of an $8\\times8$ Hofstadter Hubbard model and the real-time dynamics of a $12\\times12$ bosonic fractional Chern insulator, respectively. As a further benchmark, we apply the workflow to the spin-$\\frac{1}{2}$ $J_1$-$J_2$ Heisenberg model with $J_2/J_1=0.5$ and open boundaries on $8\\times8$ and $16\\times16$ lattices. Our work extends the practical applicability of tensor-network VMC to strongly correlated lattice systems.",
+      "pubdate": "Tue, 22 Dec 2026 09:55:09 +0000",
+      "authors": "Jia-Lin Chen, Jiahang Hu, Jiajun Yu, Tao Xiang, Yantao Wu"
     },
     "3ab9f3681548ea22a83eb61d556d2fc6": {
       "id": "3ab9f3681548ea22a83eb61d556d2fc6",
       "link": "http://arxiv.org/abs/2612.36491",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
-    },
-    "15ba0468fe108ba23204718ad3f4c28b": {
-      "id": "15ba0468fe108ba23204718ad3f4c28b",
-      "link": "http://arxiv.org/abs/2612.36218",
-      "title": "Conditional Scale Invariance of a Haar-Random Quantum State",
-      "abstract": "We prove that the post-measurement state of a Haar-random pure state is itself Haar-random on the reduced Hilbert space, independently of the subsystem measurement outcome. This quantum-state-level conditional scale invariance lifts the Born probability result of [Oh, arXiv:2602.19448] to the amplitude level, retaining phase information inaccessible to probability distributions alone. From this theorem, we derive three structural consequences. First, sequential conditioning defines a binary tree in which the states at each fixed depth are mutually independent Haar-random vectors. A single Haar-random state thus gives rise to a tree tensor network with independent branching probabilities and independent one-qubit leaf vectors. Second, the rescaled squared Schmidt coefficients of the conditional states obey the Marchenko--Pastur law in the limit of large subsystem dimensions at fixed aspect ratio. Third, the mean entanglement entropy within each conditional state obeys Page's formula at the remaining dimensions. These results suggest a renormalization-group interpretation in which conditioning preserves the form of the Haar measure as the system size decreases.",
-      "pubdate": "Tue, 22 Dec 2026 03:39:34 +0000",
-      "authors": "Sangchul Oh"
+      "title": "A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs",
+      "abstract": "Tensor neural networks (TNNs) have proved effective for high-dimensional partial differential equations (PDEs), particularly by reducing the integrals over tensor-product domains to one-dimensional Gaussian quadratures without Monte Carlo sampling. However, the underlying canonical polyadic (CP) representations may require large ranks, and best approximations of prescribed CP rank may not exist. Here we introduce a new tensor-train tensor neural network (TT-TNN) Galerkin architecture to enhance the approximation capability, stability, and accuracy of TNNs for solving high-dimensional second-order elliptic boundary-value and eigenvalue problems. We parameterize the TT cores by one-dimensional neural networks and then incorporate a matrix $C$ of linear parameters to form a TT-TNN with parameters $(θ,C)$. Such a parameterization naturally suggests an alternating training procedure. For fixed $θ$, we determine $C$ by Galerkin projection, while for fixed $C$, we update $θ$ using the residual loss, as in TNN methods. In the Galerkin step, the unknown matrix $C$ (whose size is determined by the bond rank of two neighboring TT cores) is typically small, so we directly solve the resulting linear systems or eigenvalue problems with proper orthogonal decomposition (POD) stabilization. To handle general variable coefficients and non-separable data, we employ TT-cross approximation to construct highly accurate TT representations tailored to the proposed architecture and training procedure. Numerical experiments on Dirichlet, Neumann, variable-coefficient, and eigenvalue problems up to $d = 20$, including oscillatory solutions with high wave numbers, demonstrate its accuracy.",
+      "pubdate": "Tue, 22 Dec 2026 07:51:37 +0000",
+      "authors": "Tong Wang, Li-Lian Wang, Sheng Chen, Tao Tang"
     },
     "9b661608e228e752a5cf300bc2fb0ba8": {
       "id": "9b661608e228e752a5cf300bc2fb0ba8",
       "link": "http://arxiv.org/abs/2612.35990",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
+      "title": "Tensor Train Transport Sweeps for Implicit Multigroup Thermal Radiation Transport",
+      "abstract": "Deterministic multigroup thermal radiation transport (TRT) simulations require substantial memory to store the high-dimensional angular intensity. We develop an implicit multigroup TRT approach that combines an element-local tensor train representation of the intensity with the parallel transport sweeps and second moment acceleration used by robust implicit $S_N$ codes. The method retains the structure of a classical sweep-based high-order/low-order method. On each element and each sector of directions with a common sweep ordering, the intensity is stored as a tensor train over angular indices, element-local nodal degrees of freedom, and energy groups. A parallel transport sweep solves the direction--group transport problem on each element, applies a standard local positivity fixup, and compresses the result before advancing downstream. This ordering allows the tensor ranks to adapt independently on each element while retaining the full local transport solves and parallelism of the spatial sweep. The tensor trains supply closures to an uncompressed second moment system for the coupled radiation and material energy balance. To make the truncation robust for multigroup problems, we scale the energy groups using their global norms to reduce the loss of weak spectral contributions, clip selected tensor reads, and tie the nonlinear tolerance to the truncation tolerance, with safeguarded Anderson acceleration. On two-dimensional multigroup, multimaterial benchmarks, the temperature error relative to the uncompressed method follows the truncation tolerance approximately linearly over most of the tested range. Compared with a state-of-the-art uncompressed sweep-based moment method in the same code, the method reduces peak memory by up to $25\\times$ and, at equal iteration counts, is up to $1.6\\times$ faster per time step, scaling to 896 cores.",
+      "pubdate": "Mon, 21 Dec 2026 23:08:15 +0000",
+      "authors": "Ben S. Southworth, Steven Walton, Pierson Guthrey, William A. Sands"
     },
     "ba5f46bdcf7d9833c3c33d4cfb373706": {
       "id": "ba5f46bdcf7d9833c3c33d4cfb373706",
       "link": "http://arxiv.org/abs/2612.35617",
-      "title": "",
-      "abstract": "",
-      "pubdate": null,
-      "authors": ""
-    },
-    "d3ac4f37e9fa8af2fbc43f8bd9ae9332": {
-      "id": "d3ac4f37e9fa8af2fbc43f8bd9ae9332",
-      "link": "http://arxiv.org/abs/2612.35598",
-      "title": "Quench dynamics of the particle number variance in gapless one-dimensional systems",
-      "abstract": "We show that in a quantum one-dimensional gapless lattice model exposed to a global quantum quench the particle number variance (PNV) features a peculiar dynamical behavior. Although the quench dynamics always injects a finite energy into the system, the PNV can either increase or decrease after the quench, depending on the quench protocol parameters. This reveals a striking departure from the expected correspondence between particle number fluctuations and entanglement entropy, which is found to always grow linearly in time. Furthermore, we show that Luttinger liquid theory provides the appropriate hydrodynamic description of the dynamics of the PNV, which exhibits a crossover between an intermediate time regime where the PNV magnitude grows logarithmically and a long-time regime where it saturates to a value scaling logarithmically with the subsystem size. This indicates that thermalization is significantly slowed down and can only occur at much longer time scales. The effects are robust against variations of the filling factor and do not depend on whether the underlying lattice model is integrable or chaotic.",
-      "pubdate": "Mon, 21 Dec 2026 19:00:01 +0000",
-      "authors": "Giuliano Artale, Lorenzo Rossi, Fabrizio Dolcini"
+      "title": "Error correction from sequentially emitted random matrix product codes",
+      "abstract": "We study the protection of quantum information encoded into matrix product states (MPS), as generated by sequential photon generation from a register of quantum emitters. Alternating random unitaries on the emitter register with photon emissions, the protocol encodes k logical qubits into an entangled MPS of n photons, with bond dimension set by the total number of emitters. We characterize the robustness of this encoding against heralded qubit loss, the dominant error in photonic communication, combining efficient stabilizer simulations and decoding of Clifford encoders, with an analytical statistical-mechanics description, which maps the problem onto a chain of domain walls and reproduces quantitatively the results. Despite the limitations imposed by sequential emission, a protected phase extends up to the quantum capacity threshold. While a subextensive but finite information residual prevents perfect recovery at finite size, the deficit can be suppressed exponentially with the number of auxiliary emitters, allowing asymptotically reliable transmission.",
+      "pubdate": "Mon, 21 Dec 2026 19:00:02 +0000",
+      "authors": "Luca Lumia, Arman Sauliere, Guido Pupillo, Jacopo De Nardis, Guglielmo Lami"
     }
   }
 }
